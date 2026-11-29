@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-29T19:00:36.409875+00:00",
+  "generado": "2026-11-29T20:01:01.499170+00:00",
   "total": 397,
   "productos": [
     {
@@ -8436,7 +8436,7 @@
           "talle": "39 / Negro",
           "precio": 67425.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -15504,7 +15504,7 @@
           "talle": "39 / Negro",
           "precio": 67425.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -18303,7 +18303,7 @@
           "talle": "39 / Negro",
           "precio": 77935.0,
           "precio_tachado": 119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
