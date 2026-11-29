@@ -1,6 +1,6 @@
 {
-  "generado": "2026-11-29T02:57:43.130572+00:00",
-  "total": 400,
+  "generado": "2026-11-29T04:03:50.374026+00:00",
+  "total": 399,
   "productos": [
     {
       "product_id": 15551139315755,
@@ -23731,40 +23731,6 @@
           "variant_id": 44042952015915,
           "sku": "GDF-CARTERA-DINA-C1-NEGRO",
           "talle": "Talla única / Negro",
-          "precio": 149900.0,
-          "precio_tachado": null,
-          "disponible": true,
-          "imagen": null
-        }
-      ]
-    },
-    {
-      "product_id": 7911980400683,
-      "handle": "cartera-mujer-dina-cafe",
-      "url": "https://gianidafirenze.cl/products/cartera-mujer-dina-cafe",
-      "nombre": "Cartera Mujer / Dina Café",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "CARTERAS",
-      "descripcion": "La cartera Dina C2 en color café está confeccionada en cuero natural y pensada para acompañar el día a día con funcionalidad y un estilo cálido y atemporal. Su formato amplio y cómodo permite organizar lo esencial con practicidad, manteniendo una estética versátil fácil de combinar en distintos contextos cotidianos.\n\nEste accesorio de cuero, hecho en Chile, destaca por su materialidad noble y diseño equilibrado, ideal para quienes buscan durabilidad y uso cotidiano en una pieza de líneas simples. Una cartera de cuero mujer perfecta para la temporada Otoño Invierno 2026 y para complementar looks urbanos con naturalidad.\n\nColección Terra\n\nHecho en Chile",
-      "caracteristicas": {
-        "Nombre del producto": "Dina C2",
-        "Color": "Café",
-        "Material": "Cuero",
-        "Profundidad": "10 cm aprox",
-        "Altura": "23 cm aprox",
-        "Ancho": "40 cm aprox",
-        "Temporada": "Otoño Invierno 2026"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/cartera-mujer-dina-cafe-carteras-giani-dafirenze-750864.jpg?v=1778205826",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/cartera-mujer-dina-cafe-carteras-giani-dafirenze-816986.jpg?v=1778205882",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/cartera-mujer-dina-cafe-carteras-giani-dafirenze-331189.jpg?v=1778205819"
-      ],
-      "variantes": [
-        {
-          "variant_id": 44042955554859,
-          "sku": "GDF-CARTERA-DINA-C2-CAFE",
-          "talle": "Talla única / Marrón",
           "precio": 149900.0,
           "precio_tachado": null,
           "disponible": true,
