@@ -1,6 +1,6 @@
 {
-  "generado": "2026-11-30T20:14:29.399527+00:00",
-  "total": 405,
+  "generado": "2026-11-30T20:59:29.419381+00:00",
+  "total": 404,
   "productos": [
     {
       "product_id": 7711661752363,
@@ -4334,7 +4334,7 @@
           "talle": "39 / Negro",
           "precio": 67425.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -11971,7 +11971,7 @@
           "talle": "39 / Beige",
           "precio": 67425.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -12113,7 +12113,7 @@
           "talle": "35 / Marrón",
           "precio": 74925.0,
           "precio_tachado": 99900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -13593,7 +13593,7 @@
           "talle": "39 / Beige",
           "precio": 67425.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -13733,7 +13733,7 @@
           "talle": "35 / Negro",
           "precio": 67425.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -16257,94 +16257,6 @@
           "precio": 74925.0,
           "precio_tachado": 99900.0,
           "disponible": true,
-          "imagen": null
-        }
-      ]
-    },
-    {
-      "product_id": 8035541745707,
-      "handle": "babucha-mujer-guindo-negro",
-      "url": "https://gianidafirenze.cl/products/babucha-mujer-guindo-negro",
-      "nombre": "Babucha Mujer / Guindo Negro",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "BABUCHAS",
-      "descripcion": "Un clásico imprescindible de carácter sofisticado, esta babucha de cuero para mujer destaca por su atemporal tono negro y su estilizada silueta en punta. Su correa regulable con hebilla bajo el tobillo otorga una sujeción firme y un calce personalizado, mientras que el forro interior y la plantilla confeccionados en cuero natural protegen la piel, asegurando suavidad, adaptación y óptima transpirabilidad durante las jornadas cálidas.\n\nSu estructura se apoya sobre una suela de goma antiderrapante y un taco de madera de 3 cm pintado a mano, garantizando una pisada ligera, estable y con excelente tracción. Un calzado femenino de cuero elaborado artesanalmente en Chile, perfecto para aportar sobriedad, elegancia y funcionalidad a tus combinaciones de Primavera-Verano.",
-      "caracteristicas": {
-        "Nombre": "Guindo C5",
-        "Color": "Negro",
-        "Capellada (material exterior)": "Cuero",
-        "Forro (material interior)": "Cuero",
-        "Plantilla": "Cuero",
-        "Suela": "Goma",
-        "Taco": "Madera Pintado a mano",
-        "Altura taco": "3 cm",
-        "Punta": "En punta",
-        "Horma": "Normal",
-        "Cierre": "Hebilla",
-        "Altura": "Bajo el tobillo",
-        "Estilo": "Babucha",
-        "Procedencia": "Hecho en Chile",
-        "Temporada": "Primavera Verano 2027"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-guindo-negro-babuchas-giani-dafirenze-648125.jpg?v=1794856518",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-guindo-negro-babuchas-giani-dafirenze-337936.jpg?v=1794856608",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-guindo-negro-zapatos-giani-dafirenze-897921.jpg?v=1786461249",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-guindo-negro-zapatos-giani-dafirenze-121727.jpg?v=1786461112"
-      ],
-      "variantes": [
-        {
-          "variant_id": 44657076928555,
-          "sku": "GDF-PV27-GUINDO-C5-35",
-          "talle": "35 / Negro",
-          "precio": 67425.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 44657076961323,
-          "sku": "GDF-PV27-GUINDO-C5-36",
-          "talle": "36 / Negro",
-          "precio": 67425.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 44657076994091,
-          "sku": "GDF-PV27-GUINDO-C5-37",
-          "talle": "37 / Negro",
-          "precio": 67425.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 44657077026859,
-          "sku": "GDF-PV27-GUINDO-C5-38",
-          "talle": "38 / Negro",
-          "precio": 67425.0,
-          "precio_tachado": 89900.0,
-          "disponible": true,
-          "imagen": null
-        },
-        {
-          "variant_id": 44657077059627,
-          "sku": "GDF-PV27-GUINDO-C5-39",
-          "talle": "39 / Negro",
-          "precio": 67425.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 44657077092395,
-          "sku": "GDF-PV27-GUINDO-C5-40",
-          "talle": "40 / Negro",
-          "precio": 67425.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
           "imagen": null
         }
       ]
