@@ -5,6 +5,29 @@
     <link>https://gianidafirenze.cl</link>
     <description>Catalogo completo de productos</description>
     <item>
+      <g:id>GDF-ESTUCHE-MAGNOLIA-C85-CAFÉ</g:id>
+      <g:title>Estuche Mujer / Magnolia Café</g:title>
+      <g:description>Estuche Giani Dafirenze: Estuche Mujer / Magnolia Café. Talles disponibles: Marrón / Unica.
+
+Clásico y sofisticado. El Estuche Magnolia Café fue hecho a mano en Chile con cuero natural, destacando su textura suave y tono cálido. Perfecto para uso diario, combina estilo y practicidad con una estética natural y elegante.
+
+Características del producto:
+- Nombre del producto: Magnolia C85
+- Color: Café
+- Material: Cuero
+- Largo (Profundidad): 2,5 cm
+- Ancho: 15 cm
+- Alto: 10 cm</g:description>
+      <g:link>https://gianidafirenze.cl/products/estuche-mujer-magnolia-cafe-1</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/2596/0882/files/estuche-mujer-magnolia-cafe-billetera-giani-dafirenze-203484.jpg?v=1765828910</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>24900 CLP</g:price>
+      <g:brand>Giani Dafirenze</g:brand>
+      <g:product_type>Estuche</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>GDF-MOCHILA-SAUCE-C133-PRINT</g:id>
       <g:title>Mochila Mujer / Sauce Print</g:title>
       <g:description>Mochila Giani Dafirenze: Mochila Mujer / Sauce Print. Talles disponibles: Marrón / Única.
@@ -63,7 +86,7 @@ Características del producto:
     <item>
       <g:id>GDF-PV26-VELE-C2-37</g:id>
       <g:title>Zapatilla Mujer / Vele Plata</g:title>
-      <g:description>Zapatilla Giani Dafirenze: Zapatilla Mujer / Vele Plata. Talles disponibles: 37 / Plateado.
+      <g:description>Zapatilla Giani Dafirenze: Zapatilla Mujer / Vele Plata. Talles disponibles: 37 / Plateado, 39 / Plateado.
 
 La zapatilla Vele Plata aporta un toque moderno y luminoso a tu outfit. Su acabado metalizado está en plena tendencia, combinando frescura y elegancia en cada paso. Cómoda y versátil, es una zapatilla urbana perfecta para acompañar desde el día a la noche, sumando un brillo sofisticado a cualquier look.
 
@@ -3725,7 +3748,7 @@ Características del producto:
     <item>
       <g:id>GDF-PV27-PINO-C7-35</g:id>
       <g:title>Sandalia Mujer / Pino Café Leopardo</g:title>
-      <g:description>Sandalia Giani Dafirenze: Sandalia Mujer / Pino Café Leopardo. Talles disponibles: 35 / Marrón, 36 / Marrón, 37 / Marrón, 38 / Marrón, 39 / Marrón, 40 / Marrón.
+      <g:description>Sandalia Giani Dafirenze: Sandalia Mujer / Pino Café Leopardo. Talles disponibles: 35 / Marrón, 36 / Marrón, 37 / Marrón, 38 / Marrón, 39 / Marrón.
 
 Pensado para sumar un toque silvestre y lleno de carácter al vestuario cotidiano, este zapato plano de cuero para mujer destaca por su estampado café leopardo y su silueta suave de punta redonda. Su formato de calce directo estilo slip on junto al interior forrado completamente en cuero natural aseguran un ajuste suave, fresco y sin fricciones durante las jornadas cálidas.
 
@@ -4598,29 +4621,6 @@ Características del producto:
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>GDF-ESTUCHE-MAGNOLIA-C85-CAFÉ</g:id>
-      <g:title>Estuche Mujer / Magnolia Café</g:title>
-      <g:description>Estuche Giani Dafirenze: Estuche Mujer / Magnolia Café. Talles disponibles: Marrón / Unica.
-
-Clásico y sofisticado. El Estuche Magnolia Café fue hecho a mano en Chile con cuero natural, destacando su textura suave y tono cálido. Perfecto para uso diario, combina estilo y practicidad con una estética natural y elegante.
-
-Características del producto:
-- Nombre del producto: Magnolia C85
-- Color: Café
-- Material: Cuero
-- Largo (Profundidad): 2,5 cm
-- Ancho: 15 cm
-- Alto: 10 cm</g:description>
-      <g:link>https://gianidafirenze.cl/products/estuche-mujer-magnolia-cafe-1</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/2596/0882/files/estuche-mujer-magnolia-cafe-billetera-giani-dafirenze-203484.jpg?v=1765828910</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>24900 CLP</g:price>
-      <g:brand>Giani Dafirenze</g:brand>
-      <g:product_type>Estuche</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>GDF-ESTUCHE-MAGNOLIA-C80-VERDE</g:id>
       <g:title>Estuche Mujer / Magnolia Verde</g:title>
       <g:description>Estuche Giani Dafirenze: Estuche Mujer / Magnolia Verde. Talles disponibles: Verde / Unica.
@@ -5396,7 +5396,7 @@ Características del producto:
     <item>
       <g:id>GDF-PV27-UMBRAL-C3-35</g:id>
       <g:title>Babucha Mujer / Umbral Niquel Beige</g:title>
-      <g:description>Babucha Giani Dafirenze: Babucha Mujer / Umbral Niquel Beige. Talles disponibles: 35 / Beige, 36 / Beige, 37 / Beige, 40 / Beige.
+      <g:description>Babucha Giani Dafirenze: Babucha Mujer / Umbral Niquel Beige. Talles disponibles: 35 / Beige, 36 / Beige, 37 / Beige, 39 / Beige, 40 / Beige.
 
 Una propuesta luminosa y versátil que equilibra sofisticación moderna y riqueza de texturas, esta babucha para mujer destaca por su delicada combinación de cuero y gamuza en tonos níquel y beige. Su estilizado diseño en punta y silueta bajo el tobillo con práctico calce slip on ofrece una estética refinada y atemporal. En su interior, el forro y la plantilla en cuero natural aseguran máxima respirabilidad, suavidad al contacto y un confort superior durante todo el día.
 
@@ -6207,7 +6207,7 @@ Características del producto:
     <item>
       <g:id>GDF-PV27-AMAPOLA-C3-36</g:id>
       <g:title>Zapatilla Mujer / Amapola Beige</g:title>
-      <g:description>Zapatilla Giani Dafirenze: Zapatilla Mujer / Amapola Beige. Talles disponibles: 36 / Beige, 37 / Beige, 38 / Beige, 39 / Beige, 40 / Beige.
+      <g:description>Zapatilla Giani Dafirenze: Zapatilla Mujer / Amapola Beige. Talles disponibles: 36 / Beige, 37 / Beige, 38 / Beige, 40 / Beige.
 
 Amapola C3 es una zapatilla para mujer con capellada de pelo en color beige, forro y plantilla de cuero. Su punta redonda, cordones y taco de goma de 2,5 cm crean un diseño cómodo y versátil para el uso diario. La suela de goma aporta practicidad y completa una propuesta de calzado femenino fácil de combinar en Primavera Verano.
 
@@ -9211,7 +9211,7 @@ Características del producto:
     <item>
       <g:id>GDF-OI25-BETSY-C1-36</g:id>
       <g:title>Zapato Barbie / Betsy Negro Blanco</g:title>
-      <g:description>Zapato Barbie Giani Dafirenze: Zapato Barbie / Betsy Negro Blanco. Talles disponibles: 36 / negro.
+      <g:description>Zapato Barbie Giani Dafirenze: Zapato Barbie / Betsy Negro Blanco. Talles disponibles: 36 / negro, 39 / negro.
 
 Hecho en Chile
 
