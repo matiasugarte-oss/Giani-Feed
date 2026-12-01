@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-01T09:50:35.832387+00:00",
-  "total": 400,
+  "generado": "2026-12-01T12:22:44.114940+00:00",
+  "total": 398,
   "productos": [
     {
       "product_id": 7428165009451,
@@ -4145,7 +4145,7 @@
           "talle": "37 / Negro",
           "precio": 67425.0,
           "precio_tachado": 89900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -7373,94 +7373,6 @@
       ]
     },
     {
-      "product_id": 7911690207275,
-      "handle": "botin-mujer-roquero-negro",
-      "url": "https://gianidafirenze.cl/products/botin-mujer-roquero-negro",
-      "nombre": "Botin Mujer / Roquero Negro",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "BOTINES",
-      "descripcion": "El botín Roquero C12 en color negro está confeccionado en cuero natural y pensado para acompañar el día a día con un estilo definido y atemporal. Su interior y plantilla de cuero entregan comodidad y flexibilidad, mientras la silueta sobre el tobillo y la punta en punta aportan una apariencia estilizada y versátil.\n\nEste botín de cuero mujer, hecho en Chile, incorpora cierre lateral, suela de goma Amo Mis Giani y un taco de madera pintado a mano de 5 cm que realza su carácter artesanal. Un calzado femenino de cuero ideal para la temporada Otoño Invierno 2026 y para complementar distintos looks cotidianos con equilibrio y personalidad.\n\nColección Favoritos. Temporada Otoño Invierno 2026. Hecho en Chile.",
-      "caracteristicas": {
-        "Nombre del modelo": "Roquero C12",
-        "Color": "Negro",
-        "Capellada (material exterior)": "Cuero Forro",
-        "(material interior)": "Cuero",
-        "Plantilla": "Cuero",
-        "Suela": "Goma Amo Mis Giani",
-        "Taco": "Madera pintado a mano",
-        "Altura taco": "5 cm",
-        "Punta": "En punta",
-        "Horma": "Normal",
-        "Cierre": "Cierre lateral",
-        "Altura": "Sobre el tobillo",
-        "Procedencia": "Hecho en Chile"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botin-mujer-roquero-negro-botines-giani-dafirenze-391133.jpg?v=1778532270",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botin-mujer-roquero-negro-botines-giani-dafirenze-887086.jpg?v=1778532105",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botin-mujer-roquero-negro-botines-giani-dafirenze-723668.jpg?v=1778532294",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botin-mujer-roquero-negro-botines-giani-dafirenze-893771.jpg?v=1778532038",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botin-mujer-roquero-negro-botines-giani-dafirenze-430485.jpg?v=1778532127",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botin-mujer-roquero-negro-botines-giani-dafirenze-148544.jpg?v=1778707490"
-      ],
-      "variantes": [
-        {
-          "variant_id": 44042469539883,
-          "sku": "GDF-OI26-ROQUERO-C12-35",
-          "talle": "35 / Negro",
-          "precio": 65945.0,
-          "precio_tachado": 119900.0,
-          "disponible": true,
-          "imagen": null
-        },
-        {
-          "variant_id": 44042482778155,
-          "sku": "GDF-OI26-ROQUERO-C12-36",
-          "talle": "36 / Negro",
-          "precio": 65945.0,
-          "precio_tachado": 119900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 44042482810923,
-          "sku": "GDF-OI26-ROQUERO-C12-37",
-          "talle": "37 / Negro",
-          "precio": 65945.0,
-          "precio_tachado": 119900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 44042482843691,
-          "sku": "GDF-OI26-ROQUERO-C12-38",
-          "talle": "38 / Negro",
-          "precio": 65945.0,
-          "precio_tachado": 119900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 44042482876459,
-          "sku": "GDF-OI26-ROQUERO-C12-39",
-          "talle": "39 / Negro",
-          "precio": 65945.0,
-          "precio_tachado": 119900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 44042482909227,
-          "sku": "GDF-OI26-ROQUERO-C12-40",
-          "talle": "40 / Negro",
-          "precio": 65945.0,
-          "precio_tachado": 119900.0,
-          "disponible": false,
-          "imagen": null
-        }
-      ]
-    },
-    {
       "product_id": 8087695228971,
       "handle": "sandalia-mujer-nilo-cafe",
       "url": "https://gianidafirenze.cl/products/sandalia-mujer-nilo-cafe",
@@ -9698,7 +9610,7 @@
           "talle": "40 / Fucsia",
           "precio": 67425.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -15633,7 +15545,7 @@
           "talle": "40 / Negro",
           "precio": 67425.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -16070,7 +15982,7 @@
           "talle": "38 / Púrpura",
           "precio": 67425.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -16534,7 +16446,7 @@
           "talle": "40 / Negro",
           "precio": 74925.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -27712,96 +27624,6 @@
           "precio": 82445.0,
           "precio_tachado": 149900.0,
           "disponible": true,
-          "imagen": null
-        }
-      ]
-    },
-    {
-      "product_id": 7819323867179,
-      "handle": "botin-mujer-angu-print-camel",
-      "url": "https://gianidafirenze.cl/products/botin-mujer-angu-print-camel",
-      "nombre": "Botin Mujer / Angu Print Camel",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "BOTINES",
-      "descripcion": "El botín de cuero para mujer Angu en print camel combina texturas en cuero y reno, logrando un diseño con carácter y fácil de integrar al uso diario. Su horma normal y forro interior de cuero natural ofrecen un calce cómodo y adaptable, ideal para acompañar distintas rutinas.\n\nLa punta puntiaguda estiliza la silueta, mientras el taco de madera pintado a mano de 2 cm aporta estabilidad sutil. Con elástico lateral y suela de goma Amo Mis Giani, es un botín femenino de cuero pensado para equilibrar diseño, materialidad y funcionalidad cotidiana.\n\nTemporada Otoño Invierno 2026. Hecho en Chile",
-      "caracteristicas": {
-        "Nombre": "Angu C14",
-        "Color": "Print Camel",
-        "Capellada (material exterior)": "Cuero y reno",
-        "Forro (material interior)": "Cuero",
-        "Plantilla": "Cuero",
-        "Planta (suela)": "Goma Amo Mis Giani",
-        "Taco": "Madera pintado a mano",
-        "Altura del taco": "2 cm",
-        "Punta": "Puntiaguda",
-        "Horma": "Normal",
-        "Tipo de cierre": "Elástico",
-        "Altura de la caña": "Sobre el tobillo",
-        "Estilo": "Botin"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botin-mujer-angu-print-camel-botines-giani-dafirenze-234386.jpg?v=1773072685",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botin-mujer-angu-print-camel-botines-giani-dafirenze-713476.jpg?v=1773068197",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botin-mujer-angu-print-camel-botines-giani-dafirenze-647324.jpg?v=1773072670",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botin-mujer-angu-print-camel-botines-giani-dafirenze-920890.jpg?v=1773068165",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botin-mujer-angu-print-camel-botines-giani-dafirenze-946607.jpg?v=1773068165",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botin-mujer-angu-print-camel-botines-giani-dafirenze-310884.jpg?v=1773072661",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botin-mujer-angu-print-camel-botines-giani-dafirenze-550589.jpg?v=1773072677",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botin-mujer-angu-print-camel-botines-giani-dafirenze-461579.jpg?v=1773068165"
-      ],
-      "variantes": [
-        {
-          "variant_id": 43268010672171,
-          "sku": "GDF-OI26-ANGU-C14-35",
-          "talle": "35 / Marrón",
-          "precio": 65945.0,
-          "precio_tachado": 119900.0,
-          "disponible": true,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268235526187,
-          "sku": "GDF-OI26-ANGU-C14-36",
-          "talle": "36 / Marrón",
-          "precio": 65945.0,
-          "precio_tachado": 119900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268235558955,
-          "sku": "GDF-OI26-ANGU-C14-37",
-          "talle": "37 / Marrón",
-          "precio": 65945.0,
-          "precio_tachado": 119900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268235591723,
-          "sku": "GDF-OI26-ANGU-C14-38",
-          "talle": "38 / Marrón",
-          "precio": 65945.0,
-          "precio_tachado": 119900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268235624491,
-          "sku": "GDF-OI26-ANGU-C14-39",
-          "talle": "39 / Marrón",
-          "precio": 65945.0,
-          "precio_tachado": 119900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268235657259,
-          "sku": "GDF-OI26-ANGU-C14-40",
-          "talle": "40 / Marrón",
-          "precio": 65945.0,
-          "precio_tachado": 119900.0,
-          "disponible": false,
           "imagen": null
         }
       ]
