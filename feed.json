@@ -1,83 +1,7 @@
 {
-  "generado": "2026-12-01T22:02:41.712142+00:00",
-  "total": 398,
+  "generado": "2026-12-01T23:51:58.134161+00:00",
+  "total": 397,
   "productos": [
-    {
-      "product_id": 7322305921067,
-      "handle": "botin-mujer-alca-negro-1",
-      "url": "https://gianidafirenze.cl/products/botin-mujer-alca-negro-1",
-      "nombre": "Botin Mujer / Alca Negro",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "BOTINES",
-      "descripcion": "El Alca Negro de Giani Dafirenze es la definición de sofisticación discreta. Su acabado negro y su diseño minimalista lo convierten en el calzado perfecto para cualquier ocasión, desde el día a día hasta eventos más formales. Su estilo limpio y elegante se adapta con facilidad a diferentes looks, brindando un toque de distinción sin esfuerzo. Además, su estructura cuidadosamente diseñada garantiza comodidad y estabilidad, permitiéndote disfrutar de todo el día con total confianza. Un básico esencial que nunca pasa de moda, ideal para quienes buscan un zapato funcional y con mucho estilo.\n\nTemporada Otoño Invierno 2026.",
-      "caracteristicas": {
-        "Nombre": "Alca C9",
-        "Color": "Negro",
-        "Capellada": "(material exterior): Cuero",
-        "Forro (material interior)": "Cuero",
-        "Plantilla": "Cuero",
-        "Planta (suela)": "Goma",
-        "Taco": "Madera",
-        "Altura del Taco": "4 cm",
-        "Punta": "Puntiagudo",
-        "Altura de la caña": "Sobre el tobillo",
-        "Tipo de cierre": "Cierre lateral",
-        "Estilo": "Botines",
-        "Procedencia": "Importado"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botines-mujer-alca-negro-botines-giani-dafirenze-294466.jpg?v=1772215244",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botines-mujer-alca-negro-botines-giani-dafirenze-664247.jpg?v=1772211450",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botines-mujer-alca-negro-botines-giani-dafirenze-641702.jpg?v=1772215460"
-      ],
-      "variantes": [
-        {
-          "variant_id": 43268146823211,
-          "sku": "GDF-OI26-ALCA-C9-36",
-          "talle": "36 / Negro",
-          "precio": 53940.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268146855979,
-          "sku": "GDF-OI26-ALCA-C9-37",
-          "talle": "37 / Negro",
-          "precio": 53940.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268146888747,
-          "sku": "GDF-OI26-ALCA-C9-38",
-          "talle": "38 / Negro",
-          "precio": 53940.0,
-          "precio_tachado": 89900.0,
-          "disponible": true,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268146921515,
-          "sku": "GDF-OI26-ALCA-C9-39",
-          "talle": "39 / Negro",
-          "precio": 53940.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268146954283,
-          "sku": "GDF-OI26-ALCA-C9-40",
-          "talle": "40 / Negro",
-          "precio": 53940.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        }
-      ]
-    },
     {
       "product_id": 15532613632043,
       "handle": "zapato-mujer-penon-celeste-plata",
@@ -553,7 +477,7 @@
           "talle": "36 / Celeste",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -4152,7 +4076,7 @@
           "talle": "39 / Negro",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -9001,7 +8925,7 @@
           "talle": "36 / Negro",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -13403,7 +13327,7 @@
           "talle": "38 / Negro",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
