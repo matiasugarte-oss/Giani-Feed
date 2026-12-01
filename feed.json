@@ -1,6 +1,6 @@
 {
-  "generado": "2026-11-30T23:20:55.658010+00:00",
-  "total": 402,
+  "generado": "2026-12-01T01:54:02.484480+00:00",
+  "total": 401,
   "productos": [
     {
       "product_id": 7428165009451,
@@ -6921,7 +6921,7 @@
           "talle": "40 / Celeste",
           "precio": 74925.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -7624,7 +7624,7 @@
           "talle": "39 / Beige",
           "precio": 67425.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -9317,7 +9317,7 @@
           "talle": "37 / Azul",
           "precio": 67425.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -12031,7 +12031,7 @@
           "talle": "35 / Negro",
           "precio": 74925.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -16486,7 +16486,7 @@
           "talle": "35 / Marrón",
           "precio": 74925.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -18608,7 +18608,7 @@
           "talle": "39 / Marrón",
           "precio": 84435.0,
           "precio_tachado": 129900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -18795,96 +18795,6 @@
           "precio": 84435.0,
           "precio_tachado": 129900.0,
           "disponible": true,
-          "imagen": null
-        }
-      ]
-    },
-    {
-      "product_id": 7993235472427,
-      "handle": "botin-mujer-chirigue-negro",
-      "url": "https://gianidafirenze.cl/products/botin-mujer-chirigue-negro",
-      "nombre": "Botin Mujer / Chirigue Negro",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "BOTINES",
-      "descripcion": "El botín cut-out Chirgue C33 en color negro está confeccionado en cuero natural y combina un diseño contemporáneo con una estética versátil y atemporal. Su interior y plantilla de cuero entregan una sensación cómoda y flexible, mientras la punta en punta estiliza la silueta y el diseño abierto aporta un detalle moderno para el uso cotidiano.\n\nEste botín de cuero para mujer, hecho en Chile, incorpora diseño slip on, suela de goma y un taco de madera pintado a mano de 4 cm que resalta su carácter artesanal. Un calzado femenino ideal para la temporada Primavera Verano 2027, pensado para quienes buscan botines cut-out cómodos, auténticos y fáciles de combinar con distintos estilos.",
-      "caracteristicas": {
-        "Nombre": "Chirgue C33",
-        "Color": "Negro",
-        "Capellada (material exterior)": "Cuero",
-        "Forro (material interior)": "Cuero",
-        "Plantilla": "Cuero",
-        "Suela": "Goma",
-        "Taco": "Madera Pintado a mano",
-        "Altura taco": "4 cm",
-        "Punta": "En punta",
-        "Horma": "Normal",
-        "Cierre": "Slip on",
-        "Altura": "Bajo el tobillo",
-        "Estilo": "Cutout",
-        "Procedencia": "Hecho en Chile",
-        "Temporada": "Primavera Verano 2027"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botin-mujer-chirigue-negro-botines-giani-dafirenze-367134.jpg?v=1783980295",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botin-mujer-chirigue-negro-botines-giani-dafirenze-266596.jpg?v=1783980252",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botin-mujer-chirigue-negro-botines-giani-dafirenze-209677.jpg?v=1783980396",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botin-mujer-chirigue-negro-botines-giani-dafirenze-646848.jpg?v=1783980595",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botin-mujer-chirigue-negro-botines-giani-dafirenze-399948.jpg?v=1783980536",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botin-mujer-chirigue-negro-botines-giani-dafirenze-406142.jpg?v=1783980658"
-      ],
-      "variantes": [
-        {
-          "variant_id": 44339358040107,
-          "sku": "GDF-PV27-CHIRIGUE-C33-35",
-          "talle": "35 / Negro",
-          "precio": 77935.0,
-          "precio_tachado": 119900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 44339369705515,
-          "sku": "GDF-PV27-CHIRIGUE-C33-36",
-          "talle": "36 / Negro",
-          "precio": 77935.0,
-          "precio_tachado": 119900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 44339369738283,
-          "sku": "GDF-PV27-CHIRIGUE-C33-37",
-          "talle": "37 / Negro",
-          "precio": 77935.0,
-          "precio_tachado": 119900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 44339369771051,
-          "sku": "GDF-PV27-CHIRIGUE-C33-38",
-          "talle": "38 / Negro",
-          "precio": 77935.0,
-          "precio_tachado": 119900.0,
-          "disponible": true,
-          "imagen": null
-        },
-        {
-          "variant_id": 44339369803819,
-          "sku": "GDF-PV27-CHIRIGUE-C33-39",
-          "talle": "39 / Negro",
-          "precio": 77935.0,
-          "precio_tachado": 119900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 44339369836587,
-          "sku": "GDF-PV27-CHIRIGUE-C33-40",
-          "talle": "40 / Negro",
-          "precio": 77935.0,
-          "precio_tachado": 119900.0,
-          "disponible": false,
           "imagen": null
         }
       ]
@@ -22507,7 +22417,7 @@
           "talle": "38 / Azul",
           "precio": 74925.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -28203,7 +28113,7 @@
           "talle": "38 / Gris",
           "precio": 49445.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
