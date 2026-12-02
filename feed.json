@@ -1,7 +1,263 @@
 {
-  "generado": "2026-12-02T16:27:27.384702+00:00",
-  "total": 397,
+  "generado": "2026-12-02T19:08:20.273611+00:00",
+  "total": 400,
   "productos": [
+    {
+      "product_id": 8035505930283,
+      "handle": "babucha-mujer-guindo-cafe",
+      "url": "https://gianidafirenze.cl/products/babucha-mujer-guindo-cafe",
+      "nombre": "Babucha Mujer / Guindo Café",
+      "marca": "Giani Dafirenze",
+      "tipo_shopify": "BABUCHAS",
+      "descripcion": "Una pieza de elegancia atemporal y tonos cálidos, esta babucha de cuero para mujer destaca por su acabado en color café y su estilizada silueta de punta pronunciada. Su correa con hebilla ajustable bajo el tobillo otorga un calce contundente y a la medida, en tanto que el forro y la plantilla de cuero natural resguardan la piel ofreciendo suavidad, flexibilidad y una fresca respirabilidad a lo largo del día.\n\nSu base combina una suela de goma antiderrapante con un taco de madera de 3 cm pintado a mano, entregando estabilidad, ligereza y excelente tracción en cada paso. Un calzado femenino de cuero elaborado a mano en Chile con dedicación artesanal, idóneo para enriquecer tus propuestas de Primavera-Verano con versatilidad y distinción.",
+      "caracteristicas": {
+        "Nombre": "Guindo C20",
+        "Color": "Café",
+        "Capellada (material exterior)": "Cuero",
+        "Forro (material interior)": "Cuero",
+        "Plantilla": "Cuero",
+        "Suela": "Goma",
+        "Taco": "Madera Pintado a mano",
+        "Altura taco": "3 cm",
+        "Punta": "En punta",
+        "Horma": "Normal",
+        "Cierre": "Hebilla",
+        "Altura": "Bajo el tobillo",
+        "Estilo": "Babucha",
+        "Procedencia": "Hecho en Chile",
+        "Temporada": "Primavera Verano 2027"
+      },
+      "imagenes": [
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-guindo-cafe-babuchas-giani-dafirenze-253443.jpg?v=1794856474",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-guindo-cafe-babuchas-giani-dafirenze-122538.jpg?v=1794856563",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-guindo-cafe-zapatos-giani-dafirenze-592736.jpg?v=1786461213",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-guindo-cafe-zapatos-giani-dafirenze-495400.jpg?v=1786461205"
+      ],
+      "variantes": [
+        {
+          "variant_id": 44654451916843,
+          "sku": "GDF-PV27-GUINDO-C20-35",
+          "talle": "35 / Marrón",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44654451949611,
+          "sku": "GDF-PV27-GUINDO-C20-36",
+          "talle": "36 / Marrón",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44654451982379,
+          "sku": "GDF-PV27-GUINDO-C20-37",
+          "talle": "37 / Marrón",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": true,
+          "imagen": null
+        },
+        {
+          "variant_id": 44654452015147,
+          "sku": "GDF-PV27-GUINDO-C20-38",
+          "talle": "38 / Marrón",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44654452047915,
+          "sku": "GDF-PV27-GUINDO-C20-39",
+          "talle": "39 / Marrón",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44654452080683,
+          "sku": "GDF-PV27-GUINDO-C20-40",
+          "talle": "40 / Marrón",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": false,
+          "imagen": null
+        }
+      ]
+    },
+    {
+      "product_id": 7760028729387,
+      "handle": "sandalia-mujer-salteador-fucsia-1",
+      "url": "https://gianidafirenze.cl/products/sandalia-mujer-salteador-fucsia-1",
+      "nombre": "Sandalia Mujer / Salteador Fucsia",
+      "marca": "Giani Dafirenze",
+      "tipo_shopify": "SANDALIAS",
+      "descripcion": "Audaz y llena de energía, Salteador Fucsia transforma cualquier look en una declaración veraniega. Hecha a mano en Chile en 100% cuero, su diseño liviano y su color vibrante acompañan tus días con comodidad y mucha personalidad.\n\nPrimavera Verano 2026. Hecho en Chile.",
+      "caracteristicas": {
+        "Capellada (material exterior)": "Cuero",
+        "Forro (material interior)": "Cuero",
+        "Plantilla": "Cuero",
+        "Planta (suela)": "Goma",
+        "Taco": "Taco pintado a mano",
+        "Altura del taco": "3,5 cm aprox",
+        "Punta": "Abierta",
+        "Altura de la caña": "Al tobillo",
+        "Tipo de cierre": "Hebilla"
+      },
+      "imagenes": [
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-salteador-fucsia-sandalias-giani-dafirenze-521171.jpg?v=1767635693",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-salteador-fucsia-sandalias-giani-dafirenze-546682.jpg?v=1767734970",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-salteador-fucsia-sandalias-giani-dafirenze-408850.jpg?v=1767730764"
+      ],
+      "variantes": [
+        {
+          "variant_id": 43268053073963,
+          "sku": "GDF-PV26-SALTEADOR-C27-35",
+          "talle": "35 / Fucsia",
+          "precio": 59940.0,
+          "precio_tachado": 99900.0,
+          "disponible": true,
+          "imagen": null
+        },
+        {
+          "variant_id": 43268053106731,
+          "sku": "GDF-PV26-SALTEADOR-C27-36",
+          "talle": "36 / Fucsia",
+          "precio": 59940.0,
+          "precio_tachado": 99900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 43268053139499,
+          "sku": "GDF-PV26-SALTEADOR-C27-37",
+          "talle": "37 / Fucsia",
+          "precio": 59940.0,
+          "precio_tachado": 99900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 43268053172267,
+          "sku": "GDF-PV26-SALTEADOR-C27-38",
+          "talle": "38 / Fucsia",
+          "precio": 59940.0,
+          "precio_tachado": 99900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 43268053205035,
+          "sku": "GDF-PV26-SALTEADOR-C27-39",
+          "talle": "39 / Fucsia",
+          "precio": 59940.0,
+          "precio_tachado": 99900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 43268053237803,
+          "sku": "GDF-PV26-SALTEADOR-C27-40",
+          "talle": "40 / Fucsia",
+          "precio": 59940.0,
+          "precio_tachado": 99900.0,
+          "disponible": false,
+          "imagen": null
+        }
+      ]
+    },
+    {
+      "product_id": 7428165009451,
+      "handle": "zapato-mujer-pomarino-verde-niquel",
+      "url": "https://gianidafirenze.cl/products/zapato-mujer-pomarino-verde-niquel",
+      "nombre": "Zapato Mujer / Pomarino Verde Niquel",
+      "marca": "Giani Dafirenze",
+      "tipo_shopify": "ZAPATOS",
+      "descripcion": "Pomarino Verde Níquel ofrece un toque fresco y sofisticado con su acabado metalizado. Elaborado en cuero natural chileno y fabricado artesanalmente, es ideal para quienes quieren sumar color y elegancia a sus looks sin perder confort. Un zapato versátil que acompaña del día a la noche.\n\nHecho en Chile",
+      "caracteristicas": {
+        "Nombre": "Pomarino C19",
+        "Color": "Verde Niquel",
+        "Capellada (material exterior)": "Cuero",
+        "Forro (material interior)": "Cuero",
+        "Plantilla": "Cuero",
+        "Planta (suela)": "Goma Amo Mis Giani",
+        "Taco": "Madera pintada a mano",
+        "Altura del Taco": "2 cm",
+        "Punta": "Puntiaguda",
+        "Altura de la caña": "En el tobillo",
+        "Estilo": "Zapato"
+      },
+      "imagenes": [
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-pomarino-verde-niquel-zapatos-giani-dafirenze-669648.jpg?v=1754943290",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-pomarino-verde-niquel-zapatos-giani-dafirenze-187423.jpg?v=1754928380",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-pomarino-verde-niquel-zapatos-giani-dafirenze-786816.jpg?v=1754928380",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-pomarino-verde-niquel-zapatos-giani-dafirenze-639907.jpg?v=1754928380",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-pomarino-verde-niquel-zapatos-giani-dafirenze-753266.jpg?v=1754928380",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-pomarino-verde-niquel-zapatos-giani-dafirenze-724093.jpg?v=1754928380",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-pomarino-verde-niquel-zapatos-giani-dafirenze-707841.jpg?v=1756151411"
+      ],
+      "variantes": [
+        {
+          "variant_id": 43268125491243,
+          "sku": "GDF-PV26-POMARINO-C19-35",
+          "talle": "35 / Verde",
+          "precio": 49950.0,
+          "precio_tachado": 99900.0,
+          "disponible": true,
+          "imagen": null
+        },
+        {
+          "variant_id": 43268125524011,
+          "sku": "GDF-PV26-POMARINO-C19-36",
+          "talle": "36 / Verde",
+          "precio": 49950.0,
+          "precio_tachado": 99900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 43268125556779,
+          "sku": "GDF-PV26-POMARINO-C19-37",
+          "talle": "37 / Verde",
+          "precio": 49950.0,
+          "precio_tachado": 99900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 43268125589547,
+          "sku": "GDF-PV26-POMARINO-C19-38",
+          "talle": "38 / Verde",
+          "precio": 49950.0,
+          "precio_tachado": 99900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 43268125622315,
+          "sku": "GDF-PV26-POMARINO-C19-39",
+          "talle": "39 / Verde",
+          "precio": 49950.0,
+          "precio_tachado": 99900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 43268125655083,
+          "sku": "GDF-PV26-POMARINO-C19-40",
+          "talle": "40 / Verde",
+          "precio": 49950.0,
+          "precio_tachado": 99900.0,
+          "disponible": false,
+          "imagen": null
+        }
+      ]
+    },
     {
       "product_id": 15532613632043,
       "handle": "zapato-mujer-penon-celeste-plata",
@@ -805,7 +1061,7 @@
         {
           "variant_id": 41057846525995,
           "sku": "",
-          "talle": "50000",
+          "talle": "50.000",
           "precio": 50000.0,
           "precio_tachado": null,
           "disponible": true,
@@ -11769,7 +12025,7 @@
           "talle": "35 / Negro",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -12720,7 +12976,7 @@
         {
           "variant_id": 41057846493227,
           "sku": "",
-          "talle": "75000",
+          "talle": "75.000",
           "precio": 75000.0,
           "precio_tachado": null,
           "disponible": true,
@@ -13160,7 +13416,7 @@
           "talle": "39 / Beige",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -18399,7 +18655,7 @@
           "talle": "35 / Negro",
           "precio": 97425.0,
           "precio_tachado": 129900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
