@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-06T14:57:37.212649+00:00",
-  "total": 400,
+  "generado": "2026-12-06T15:55:21.617879+00:00",
+  "total": 399,
   "productos": [
     {
       "product_id": 8007411105835,
@@ -418,7 +418,7 @@
           "talle": "39 / Celeste",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -8864,7 +8864,7 @@
           "talle": "40 / Negro",
           "precio": 84915.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -16167,7 +16167,7 @@
           "talle": "40 / Púrpura",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -29300,97 +29300,6 @@
           "precio": 6900.0,
           "precio_tachado": null,
           "disponible": true,
-          "imagen": null
-        }
-      ]
-    },
-    {
-      "product_id": 7412645691435,
-      "handle": "mocasin-mujer-elba-rojo-fucsia",
-      "url": "https://gianidafirenze.cl/products/mocasin-mujer-elba-rojo-fucsia",
-      "nombre": "Mocasin Mujer / Elba Rojo Fucsia",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "MOCASINES",
-      "descripcion": "Elba Rojo Fucsia es pura intensidad. Su color vibrante y su forma firme se unen en un mocasín hecho en cuero natural, diseñado y fabricado en Chile. Es un par que destaca, pero siempre con elegancia.\n\nPerfecto para levantar cualquier look con un gesto de fuerza y estilo. Porque a veces, caminar con color también es una declaración.\n\nHecho en Chile",
-      "caracteristicas": {
-        "Nombre del producto": "Elba C3",
-        "Color": "Rojo Fucsia",
-        "Capellada (material exterior)": "Cuero",
-        "Forro (material interior)": "Cuero",
-        "Plantilla": "Cuero",
-        "Planta (suela)": "Goma Amo Mis Giani",
-        "Taco": "Rematado negro",
-        "Altura del taco": "2 cm aprox",
-        "Punta": "Redonda",
-        "Horma": "Normal",
-        "Altura de la caña": "Bajo el tobillo",
-        "Tipo de cierre": "Slip On",
-        "Estilo del calzado": "Mocasín",
-        "Temporada": "Primavera Verano 2026"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/mocasin-mujer-elba-rojo-fucsia-mocasines-giani-dafirenze-747233.jpg?v=1753223959",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/mocasin-mujer-elba-rojo-fucsia-mocasines-giani-dafirenze-497706.jpg?v=1754943092",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/mocasin-mujer-elba-rojo-fucsia-mocasines-giani-dafirenze-646749.jpg?v=1754943274",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/mocasin-mujer-elba-rojo-fucsia-mocasines-giani-dafirenze-391059.jpg?v=1754943090",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/mocasin-mujer-elba-rojo-fucsia-mocasines-giani-dafirenze-511478.jpg?v=1754943195",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/mocasin-mujer-elba-rojo-fucsia-mocasines-giani-dafirenze-359978.jpg?v=1754943308",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/mocasin-mujer-elba-rojo-fucsia-mocasines-giani-dafirenze-209777.jpg?v=1754922745",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/mocasin-mujer-elba-rojo-fucsia-mocasines-giani-dafirenze-387616.jpg?v=1754922745"
-      ],
-      "variantes": [
-        {
-          "variant_id": 43268130570283,
-          "sku": "GDF-PV26-ELBA-C3-35",
-          "talle": "35 / Rojo",
-          "precio": 49950.0,
-          "precio_tachado": 99900.0,
-          "disponible": true,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268130603051,
-          "sku": "GDF-PV26-ELBA-C3-36",
-          "talle": "36 / Rojo",
-          "precio": 49950.0,
-          "precio_tachado": 99900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268130635819,
-          "sku": "GDF-PV26-ELBA-C3-37",
-          "talle": "37 / Rojo",
-          "precio": 49950.0,
-          "precio_tachado": 99900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268130668587,
-          "sku": "GDF-PV26-ELBA-C3-38",
-          "talle": "38 / Rojo",
-          "precio": 49950.0,
-          "precio_tachado": 99900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268130701355,
-          "sku": "GDF-PV26-ELBA-C3-39",
-          "talle": "39 / Rojo",
-          "precio": 49950.0,
-          "precio_tachado": 99900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268130734123,
-          "sku": "GDF-PV26-ELBA-C3-40",
-          "talle": "40 / Rojo",
-          "precio": 49950.0,
-          "precio_tachado": 99900.0,
-          "disponible": false,
           "imagen": null
         }
       ]
