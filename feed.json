@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-06T02:58:37.928080+00:00",
-  "total": 401,
+  "generado": "2026-12-06T04:05:29.017984+00:00",
+  "total": 400,
   "productos": [
     {
       "product_id": 8007411105835,
@@ -173,94 +173,6 @@
           "talle": "40 / Marrón",
           "precio": 95920.0,
           "precio_tachado": 119900.0,
-          "disponible": false,
-          "imagen": null
-        }
-      ]
-    },
-    {
-      "product_id": 8035505930283,
-      "handle": "babucha-mujer-guindo-cafe",
-      "url": "https://gianidafirenze.cl/products/babucha-mujer-guindo-cafe",
-      "nombre": "Babucha Mujer / Guindo Café",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "BABUCHAS",
-      "descripcion": "Una pieza de elegancia atemporal y tonos cálidos, esta babucha de cuero para mujer destaca por su acabado en color café y su estilizada silueta de punta pronunciada. Su correa con hebilla ajustable bajo el tobillo otorga un calce contundente y a la medida, en tanto que el forro y la plantilla de cuero natural resguardan la piel ofreciendo suavidad, flexibilidad y una fresca respirabilidad a lo largo del día.\n\nSu base combina una suela de goma antiderrapante con un taco de madera de 3 cm pintado a mano, entregando estabilidad, ligereza y excelente tracción en cada paso. Un calzado femenino de cuero elaborado a mano en Chile con dedicación artesanal, idóneo para enriquecer tus propuestas de Primavera-Verano con versatilidad y distinción.",
-      "caracteristicas": {
-        "Nombre": "Guindo C20",
-        "Color": "Café",
-        "Capellada (material exterior)": "Cuero",
-        "Forro (material interior)": "Cuero",
-        "Plantilla": "Cuero",
-        "Suela": "Goma",
-        "Taco": "Madera Pintado a mano",
-        "Altura taco": "3 cm",
-        "Punta": "En punta",
-        "Horma": "Normal",
-        "Cierre": "Hebilla",
-        "Altura": "Bajo el tobillo",
-        "Estilo": "Babucha",
-        "Procedencia": "Hecho en Chile",
-        "Temporada": "Primavera Verano 2027"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-guindo-cafe-babuchas-giani-dafirenze-253443.jpg?v=1794856474",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-guindo-cafe-babuchas-giani-dafirenze-122538.jpg?v=1794856563",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-guindo-cafe-zapatos-giani-dafirenze-592736.jpg?v=1786461213",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-guindo-cafe-zapatos-giani-dafirenze-495400.jpg?v=1786461205"
-      ],
-      "variantes": [
-        {
-          "variant_id": 44654451916843,
-          "sku": "GDF-PV27-GUINDO-C20-35",
-          "talle": "35 / Marrón",
-          "precio": 89900.0,
-          "precio_tachado": null,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 44654451949611,
-          "sku": "GDF-PV27-GUINDO-C20-36",
-          "talle": "36 / Marrón",
-          "precio": 89900.0,
-          "precio_tachado": null,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 44654451982379,
-          "sku": "GDF-PV27-GUINDO-C20-37",
-          "talle": "37 / Marrón",
-          "precio": 89900.0,
-          "precio_tachado": null,
-          "disponible": true,
-          "imagen": null
-        },
-        {
-          "variant_id": 44654452015147,
-          "sku": "GDF-PV27-GUINDO-C20-38",
-          "talle": "38 / Marrón",
-          "precio": 89900.0,
-          "precio_tachado": null,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 44654452047915,
-          "sku": "GDF-PV27-GUINDO-C20-39",
-          "talle": "39 / Marrón",
-          "precio": 89900.0,
-          "precio_tachado": null,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 44654452080683,
-          "sku": "GDF-PV27-GUINDO-C20-40",
-          "talle": "40 / Marrón",
-          "precio": 89900.0,
-          "precio_tachado": null,
           "disponible": false,
           "imagen": null
         }
