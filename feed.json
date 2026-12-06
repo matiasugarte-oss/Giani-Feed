@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-06T17:54:15.215742+00:00",
-  "total": 399,
+  "generado": "2026-12-06T19:00:26.934618+00:00",
+  "total": 398,
   "productos": [
     {
       "product_id": 8007411105835,
@@ -15623,7 +15623,7 @@
           "talle": "40 / Beige",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -18257,102 +18257,6 @@
           "talle": "45 / Azul",
           "precio": 64950.0,
           "precio_tachado": 129900.0,
-          "disponible": false,
-          "imagen": null
-        }
-      ]
-    },
-    {
-      "product_id": 7113809100843,
-      "handle": "botines-nicanor-c7-1",
-      "url": "https://gianidafirenze.cl/products/botines-nicanor-c7-1",
-      "nombre": "Botines Hombre / Nicanor Verde",
-      "marca": "Dafirenze",
-      "tipo_shopify": "BOTINES",
-      "descripcion": "Hecho en Chile\n\nDESCRIPCIÓN\n\nNuestro proceso de manufactura artesanal garantiza la atención meticulosa a cada detalle. Desde la selección de los mejores materiales hasta el último acabado, cada paso se lleva a cabo con precisión y dedicación. El resultado es un zapato de cuero de calidad incomparable, que refleja la tradición y pasión de nuestros artesanos.",
-      "caracteristicas": {
-        "Nombre del modelo": "Nicanor C7",
-        "Color": "Verde",
-        "Capellada (material exterior)": "Cuero y reno",
-        "Forro (material interior)": "Cuero",
-        "Plantilla": "Cuero",
-        "Planta (suela)": "Goma",
-        "Taco": "Forrado",
-        "Altura del taco": "2,5 cm aprox",
-        "Punta": "Redonda",
-        "Altura de la caña": "Sobre el tobillo",
-        "Cierre": "Cordón",
-        "Estilo": "Botín"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botines-hombre-nicanor-verde-botines-dafirenze-918660.jpg?v=1711688693",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botines-hombre-nicanor-verde-botines-dafirenze-445784.jpg?v=1711688698",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botines-hombre-nicanor-verde-botines-dafirenze-726427.jpg?v=1711688131",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botines-hombre-nicanor-verde-botines-dafirenze-287070.jpg?v=1711688634",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botines-hombre-nicanor-verde-botines-dafirenze-769515.jpg?v=1711688726",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/botines-hombre-nicanor-verde-botines-dafirenze-651242.jpg?v=1711688303"
-      ],
-      "variantes": [
-        {
-          "variant_id": 40795004010539,
-          "sku": "DF-OI23-NICANOR-C7-40",
-          "talle": "40",
-          "precio": 54950.0,
-          "precio_tachado": 109900.0,
-          "disponible": true,
-          "imagen": null
-        },
-        {
-          "variant_id": 40795004043307,
-          "sku": "DF-OI23-NICANOR-C7-41",
-          "talle": "41",
-          "precio": 54950.0,
-          "precio_tachado": 109900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 40795004076075,
-          "sku": "DF-OI23-NICANOR-C7-42",
-          "talle": "42",
-          "precio": 54950.0,
-          "precio_tachado": 109900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 40795004108843,
-          "sku": "DF-OI23-NICANOR-C7-43",
-          "talle": "43",
-          "precio": 54950.0,
-          "precio_tachado": 109900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 40795004141611,
-          "sku": "DF-OI23-NICANOR-C7-44",
-          "talle": "44",
-          "precio": 54950.0,
-          "precio_tachado": 109900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 40795004174379,
-          "sku": "DF-OI23-NICANOR-C7-45",
-          "talle": "45",
-          "precio": 54950.0,
-          "precio_tachado": 109900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 40798023417899,
-          "sku": "DF-OI23-NICANOR-C7-46",
-          "talle": "46",
-          "precio": 54950.0,
-          "precio_tachado": 109900.0,
           "disponible": false,
           "imagen": null
         }
