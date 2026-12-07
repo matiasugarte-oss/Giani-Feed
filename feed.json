@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-07T01:24:33.734417+00:00",
+  "generado": "2026-12-07T03:08:25.727129+00:00",
   "total": 398,
   "productos": [
     {
@@ -4217,7 +4217,7 @@
           "talle": "36 / Dorado",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
