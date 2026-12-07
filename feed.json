@@ -1,7 +1,271 @@
 {
-  "generado": "2026-12-07T15:17:14.966052+00:00",
-  "total": 398,
+  "generado": "2026-12-07T17:11:57.845460+00:00",
+  "total": 401,
   "productos": [
+    {
+      "product_id": 8035541745707,
+      "handle": "babucha-mujer-guindo-negro",
+      "url": "https://gianidafirenze.cl/products/babucha-mujer-guindo-negro",
+      "nombre": "Babucha Mujer / Guindo Negro",
+      "marca": "Giani Dafirenze",
+      "tipo_shopify": "BABUCHAS",
+      "descripcion": "Un clásico imprescindible de carácter sofisticado, esta babucha de cuero para mujer destaca por su atemporal tono negro y su estilizada silueta en punta. Su correa regulable con hebilla bajo el tobillo otorga una sujeción firme y un calce personalizado, mientras que el forro interior y la plantilla confeccionados en cuero natural protegen la piel, asegurando suavidad, adaptación y óptima transpirabilidad durante las jornadas cálidas.\n\nSu estructura se apoya sobre una suela de goma antiderrapante y un taco de madera de 3 cm pintado a mano, garantizando una pisada ligera, estable y con excelente tracción. Un calzado femenino de cuero elaborado artesanalmente en Chile, perfecto para aportar sobriedad, elegancia y funcionalidad a tus combinaciones de Primavera-Verano.",
+      "caracteristicas": {
+        "Nombre": "Guindo C5",
+        "Color": "Negro",
+        "Capellada (material exterior)": "Cuero",
+        "Forro (material interior)": "Cuero",
+        "Plantilla": "Cuero",
+        "Suela": "Goma",
+        "Taco": "Madera Pintado a mano",
+        "Altura taco": "3 cm",
+        "Punta": "En punta",
+        "Horma": "Normal",
+        "Cierre": "Hebilla",
+        "Altura": "Bajo el tobillo",
+        "Estilo": "Babucha",
+        "Procedencia": "Hecho en Chile",
+        "Temporada": "Primavera Verano 2027"
+      },
+      "imagenes": [
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-guindo-negro-babuchas-giani-dafirenze-648125.jpg?v=1794856518",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-guindo-negro-babuchas-giani-dafirenze-337936.jpg?v=1794856608",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-guindo-negro-zapatos-giani-dafirenze-897921.jpg?v=1786461249",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-guindo-negro-zapatos-giani-dafirenze-121727.jpg?v=1786461112"
+      ],
+      "variantes": [
+        {
+          "variant_id": 44657076928555,
+          "sku": "GDF-PV27-GUINDO-C5-35",
+          "talle": "35 / Negro",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44657076961323,
+          "sku": "GDF-PV27-GUINDO-C5-36",
+          "talle": "36 / Negro",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": true,
+          "imagen": null
+        },
+        {
+          "variant_id": 44657076994091,
+          "sku": "GDF-PV27-GUINDO-C5-37",
+          "talle": "37 / Negro",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44657077026859,
+          "sku": "GDF-PV27-GUINDO-C5-38",
+          "talle": "38 / Negro",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44657077059627,
+          "sku": "GDF-PV27-GUINDO-C5-39",
+          "talle": "39 / Negro",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44657077092395,
+          "sku": "GDF-PV27-GUINDO-C5-40",
+          "talle": "40 / Negro",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": false,
+          "imagen": null
+        }
+      ]
+    },
+    {
+      "product_id": 7993235472427,
+      "handle": "botin-mujer-chirigue-negro",
+      "url": "https://gianidafirenze.cl/products/botin-mujer-chirigue-negro",
+      "nombre": "Botin Mujer / Chirigue Negro",
+      "marca": "Giani Dafirenze",
+      "tipo_shopify": "BOTINES",
+      "descripcion": "El botín cut-out Chirgue C33 en color negro está confeccionado en cuero natural y combina un diseño contemporáneo con una estética versátil y atemporal. Su interior y plantilla de cuero entregan una sensación cómoda y flexible, mientras la punta en punta estiliza la silueta y el diseño abierto aporta un detalle moderno para el uso cotidiano.\n\nEste botín de cuero para mujer, hecho en Chile, incorpora diseño slip on, suela de goma y un taco de madera pintado a mano de 4 cm que resalta su carácter artesanal. Un calzado femenino ideal para la temporada Primavera Verano 2027, pensado para quienes buscan botines cut-out cómodos, auténticos y fáciles de combinar con distintos estilos.",
+      "caracteristicas": {
+        "Nombre": "Chirgue C33",
+        "Color": "Negro",
+        "Capellada (material exterior)": "Cuero",
+        "Forro (material interior)": "Cuero",
+        "Plantilla": "Cuero",
+        "Suela": "Goma",
+        "Taco": "Madera Pintado a mano",
+        "Altura taco": "4 cm",
+        "Punta": "En punta",
+        "Horma": "Normal",
+        "Cierre": "Slip on",
+        "Altura": "Bajo el tobillo",
+        "Estilo": "Cutout",
+        "Procedencia": "Hecho en Chile",
+        "Temporada": "Primavera Verano 2027"
+      },
+      "imagenes": [
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/botin-mujer-chirigue-negro-botines-giani-dafirenze-367134.jpg?v=1783980295",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/botin-mujer-chirigue-negro-botines-giani-dafirenze-266596.jpg?v=1783980252",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/botin-mujer-chirigue-negro-botines-giani-dafirenze-209677.jpg?v=1783980396",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/botin-mujer-chirigue-negro-botines-giani-dafirenze-646848.jpg?v=1783980595",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/botin-mujer-chirigue-negro-botines-giani-dafirenze-399948.jpg?v=1783980536",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/botin-mujer-chirigue-negro-botines-giani-dafirenze-406142.jpg?v=1783980658"
+      ],
+      "variantes": [
+        {
+          "variant_id": 44339358040107,
+          "sku": "GDF-PV27-CHIRIGUE-C33-35",
+          "talle": "35 / Negro",
+          "precio": 89925.0,
+          "precio_tachado": 119900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44339369705515,
+          "sku": "GDF-PV27-CHIRIGUE-C33-36",
+          "talle": "36 / Negro",
+          "precio": 89925.0,
+          "precio_tachado": 119900.0,
+          "disponible": true,
+          "imagen": null
+        },
+        {
+          "variant_id": 44339369738283,
+          "sku": "GDF-PV27-CHIRIGUE-C33-37",
+          "talle": "37 / Negro",
+          "precio": 89925.0,
+          "precio_tachado": 119900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44339369771051,
+          "sku": "GDF-PV27-CHIRIGUE-C33-38",
+          "talle": "38 / Negro",
+          "precio": 89925.0,
+          "precio_tachado": 119900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44339369803819,
+          "sku": "GDF-PV27-CHIRIGUE-C33-39",
+          "talle": "39 / Negro",
+          "precio": 89925.0,
+          "precio_tachado": 119900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44339369836587,
+          "sku": "GDF-PV27-CHIRIGUE-C33-40",
+          "talle": "40 / Negro",
+          "precio": 89925.0,
+          "precio_tachado": 119900.0,
+          "disponible": true,
+          "imagen": null
+        }
+      ]
+    },
+    {
+      "product_id": 7298761556011,
+      "handle": "babucha-mujer-gaviota-negro-1",
+      "url": "https://gianidafirenze.cl/products/babucha-mujer-gaviota-negro-1",
+      "nombre": "Babucha Mujer / Gaviota Negro",
+      "marca": "Giani Dafirenze",
+      "tipo_shopify": "BABUCHAS",
+      "descripcion": "La babucha Gaviota negro es uno de los modelos más elegidos del taller y no es casualidad. Una babucha hecha a mano en cuero natural, flexible y cómoda, pensada para acompañar el día a día con diseño simple y carácter atemporal. Un verdadero infaltable de Giani.\n\nTemporada Otoño Invierno 2026. Hecho en Chile",
+      "caracteristicas": {
+        "Modelo": "Gaviota C46",
+        "Capellada (material exterior)": "Cuero estilo reno",
+        "Forro (material interior)": "Cuero",
+        "Plantilla": "Cuero",
+        "Suela": "Goma",
+        "Taco": "Madera Pintado a mano",
+        "Altura taco": "3 cm",
+        "Punta": "En punta",
+        "Horma": "Normal",
+        "Cierre": "Slip on",
+        "Altura": "Bajo el tobillo",
+        "Procedencia": "Hecho en Chile"
+      },
+      "imagenes": [
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-gaviota-negro-babuchas-giani-dafirenze-965580.jpg?v=1770731659",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-gaviota-negro-babuchas-giani-dafirenze-834341.jpg?v=1772115486",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-gaviota-negro-babuchas-giani-dafirenze-458563.jpg?v=1772115486",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-gaviota-negro-babuchas-giani-dafirenze-610453.jpg?v=1772115486",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-gaviota-negro-babuchas-giani-dafirenze-735512.jpg?v=1772115486"
+      ],
+      "variantes": [
+        {
+          "variant_id": 43830819553323,
+          "sku": "GDF-OI26-GAVIOTA-C46-35",
+          "talle": "35 / Negro",
+          "precio": 44950.0,
+          "precio_tachado": 89900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 43830819586091,
+          "sku": "GDF-OI26-GAVIOTA-C46-36",
+          "talle": "36 / Negro",
+          "precio": 44950.0,
+          "precio_tachado": 89900.0,
+          "disponible": true,
+          "imagen": null
+        },
+        {
+          "variant_id": 43830819618859,
+          "sku": "GDF-OI26-GAVIOTA-C46-37",
+          "talle": "37 / Negro",
+          "precio": 44950.0,
+          "precio_tachado": 89900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 43830819651627,
+          "sku": "GDF-OI26-GAVIOTA-C46-38",
+          "talle": "38 / Negro",
+          "precio": 44950.0,
+          "precio_tachado": 89900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 43830819684395,
+          "sku": "GDF-OI26-GAVIOTA-C46-39",
+          "talle": "39 / Negro",
+          "precio": 44950.0,
+          "precio_tachado": 89900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 43830819717163,
+          "sku": "GDF-OI26-GAVIOTA-C46-40",
+          "talle": "40 / Negro",
+          "precio": 44950.0,
+          "precio_tachado": 89900.0,
+          "disponible": false,
+          "imagen": null
+        }
+      ]
+    },
     {
       "product_id": 8007411105835,
       "handle": "mocasin-mujer-coligue-beige",
@@ -839,7 +1103,7 @@
           "talle": "38 / Celeste",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -7160,7 +7424,7 @@
           "talle": "38 / Celeste",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -9004,7 +9268,7 @@
           "talle": "36 / Beige",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -12476,7 +12740,7 @@
           "talle": "36 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
