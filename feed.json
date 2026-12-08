@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08T19:10:48.330048+00:00",
+  "generado": "2026-12-08T20:15:29.054549+00:00",
   "total": 400,
   "productos": [
     {
@@ -9216,7 +9216,7 @@
           "talle": "40 / Beige",
           "precio": 71920.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -11977,7 +11977,7 @@
           "talle": "40 / Beige",
           "precio": 71920.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -17946,7 +17946,7 @@
           "talle": "39 / Marrón",
           "precio": 76415.0,
           "precio_tachado": 89900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
