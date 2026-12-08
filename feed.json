@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-08T21:05:25.081279+00:00",
-  "total": 400,
+  "generado": "2026-12-08T22:04:21.791106+00:00",
+  "total": 399,
   "productos": [
     {
       "product_id": 7993235472427,
@@ -13837,7 +13837,7 @@
           "talle": "37 / Azul",
           "precio": 71920.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -24346,39 +24346,6 @@
           "talle": "Talla única / Marrón",
           "precio": 169900.0,
           "precio_tachado": null,
-          "disponible": true,
-          "imagen": null
-        }
-      ]
-    },
-    {
-      "product_id": 7805813194795,
-      "handle": "monedero-mujer-cleo-verde-claro",
-      "url": "https://gianidafirenze.cl/products/monedero-mujer-cleo-verde-claro",
-      "nombre": "Monedero Mujer / Cleo Verde Claro",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "MONEDERO",
-      "descripcion": "El Monedero Cleo Verde combina diseño artesanal y practicidad en una pieza hecha a mano en Chile con cuero natural. Ideal para quienes prefieren lo simple y auténtico, con un toque de color que transmite calma y equilibrio.\n\nTemporada Otoño Invierno 2026. Hecho en Chile",
-      "caracteristicas": {
-        "Nombre del producto": "Cleo C21",
-        "Color": "Verde Claro",
-        "Material": "Cuero",
-        "Largo (Profundidad)": "0,3 cm",
-        "Ancho": "12,5 cm",
-        "Alto": "9,5 cm"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/monedero-mujer-cleo-verde-claro-monedero-giani-dafirenze-197954.jpg?v=1777578997",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/monedero-mujer-cleo-verde-claro-monedero-giani-dafirenze-496045.jpg?v=1777578941",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/monedero-mujer-cleo-verde-claro-monedero-giani-dafirenze-503755.jpg?v=1777578970"
-      ],
-      "variantes": [
-        {
-          "variant_id": 43053368344619,
-          "sku": "GDF-MONEDERO-CLEO-C21-VERDE",
-          "talle": "Unica / Verde",
-          "precio": 9900.0,
-          "precio_tachado": 0.0,
           "disponible": true,
           "imagen": null
         }
