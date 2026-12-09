@@ -1,7 +1,180 @@
 {
-  "generado": "2026-12-09T20:31:57.550978+00:00",
-  "total": 403,
+  "generado": "2026-12-09T22:22:18.295560+00:00",
+  "total": 405,
   "productos": [
+    {
+      "product_id": 8035541745707,
+      "handle": "babucha-mujer-guindo-negro",
+      "url": "https://gianidafirenze.cl/products/babucha-mujer-guindo-negro",
+      "nombre": "Babucha Mujer / Guindo Negro",
+      "marca": "Giani Dafirenze",
+      "tipo_shopify": "BABUCHAS",
+      "descripcion": "Un clásico imprescindible de carácter sofisticado, esta babucha de cuero para mujer destaca por su atemporal tono negro y su estilizada silueta en punta. Su correa regulable con hebilla bajo el tobillo otorga una sujeción firme y un calce personalizado, mientras que el forro interior y la plantilla confeccionados en cuero natural protegen la piel, asegurando suavidad, adaptación y óptima transpirabilidad durante las jornadas cálidas.\n\nSu estructura se apoya sobre una suela de goma antiderrapante y un taco de madera de 3 cm pintado a mano, garantizando una pisada ligera, estable y con excelente tracción. Un calzado femenino de cuero elaborado artesanalmente en Chile, perfecto para aportar sobriedad, elegancia y funcionalidad a tus combinaciones de Primavera-Verano.",
+      "caracteristicas": {
+        "Nombre": "Guindo C5",
+        "Color": "Negro",
+        "Capellada (material exterior)": "Cuero",
+        "Forro (material interior)": "Cuero",
+        "Plantilla": "Cuero",
+        "Suela": "Goma",
+        "Taco": "Madera Pintado a mano",
+        "Altura taco": "3 cm",
+        "Punta": "En punta",
+        "Horma": "Normal",
+        "Cierre": "Hebilla",
+        "Altura": "Bajo el tobillo",
+        "Estilo": "Babucha",
+        "Procedencia": "Hecho en Chile",
+        "Temporada": "Primavera Verano 2027"
+      },
+      "imagenes": [
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-guindo-negro-babuchas-giani-dafirenze-648125.jpg?v=1794856518",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-guindo-negro-babuchas-giani-dafirenze-337936.jpg?v=1794856608",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-guindo-negro-zapatos-giani-dafirenze-897921.jpg?v=1786461249",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-guindo-negro-zapatos-giani-dafirenze-121727.jpg?v=1786461112"
+      ],
+      "variantes": [
+        {
+          "variant_id": 44657076928555,
+          "sku": "GDF-PV27-GUINDO-C5-35",
+          "talle": "35 / Negro",
+          "precio": 71920.0,
+          "precio_tachado": 89900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44657076961323,
+          "sku": "GDF-PV27-GUINDO-C5-36",
+          "talle": "36 / Negro",
+          "precio": 71920.0,
+          "precio_tachado": 89900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44657076994091,
+          "sku": "GDF-PV27-GUINDO-C5-37",
+          "talle": "37 / Negro",
+          "precio": 71920.0,
+          "precio_tachado": 89900.0,
+          "disponible": true,
+          "imagen": null
+        },
+        {
+          "variant_id": 44657077026859,
+          "sku": "GDF-PV27-GUINDO-C5-38",
+          "talle": "38 / Negro",
+          "precio": 71920.0,
+          "precio_tachado": 89900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44657077059627,
+          "sku": "GDF-PV27-GUINDO-C5-39",
+          "talle": "39 / Negro",
+          "precio": 71920.0,
+          "precio_tachado": 89900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44657077092395,
+          "sku": "GDF-PV27-GUINDO-C5-40",
+          "talle": "40 / Negro",
+          "precio": 71920.0,
+          "precio_tachado": 89900.0,
+          "disponible": false,
+          "imagen": null
+        }
+      ]
+    },
+    {
+      "product_id": 15532675924011,
+      "handle": "sandalia-mujer-nogal-niquel-beige",
+      "url": "https://gianidafirenze.cl/products/sandalia-mujer-nogal-niquel-beige",
+      "nombre": "Sandalia Mujer / Nogal Niquel Beige",
+      "marca": "Giani Dafirenze",
+      "tipo_shopify": "SANDALIAS",
+      "descripcion": "Una propuesta luminosa y sofisticada que fusiona destellos sutiles con naturalidad artesanal, esta sandalia para mujer destaca por su refinada capellada en cuero bicolor de tonos níquel y beige. Su diseño de punta redonda y silueta bajo el tobillo se complementan con un práctico cierre de hebilla que aporta un ajuste seguro y un toque clásico. En su interior, el forro y la plantilla en cuero natural aseguran máxima respirabilidad, suavidad al contacto y un confort superior durante todo el día.\n\nSu estructura se apoya sobre una suela de goma flexible y adherente, acompañada por un taco de madera de 4 cm pintado a mano que aporta la elevación ideal y un sello artesanal inconfundible. Un calzado femenino de cuero elaborado a mano en Chile, perfecto para aportar distinción, frescura y versatilidad a tus conjuntos de la temporada Primavera-Verano.\n\nTemp orada Primavera Verano 2027",
+      "caracteristicas": {
+        "Nombre": "Nogal C10",
+        "Color": "Niquel Beige",
+        "Capellada (material exterior)": "Cuero",
+        "Forro (material interior)": "Cuero",
+        "Plantilla": "Cuero",
+        "Suela": "Goma",
+        "Taco": "Madera pintado a mano",
+        "Altura taco": "4 cm",
+        "Punta": "Redonda",
+        "Horma": "Normal",
+        "Cierre": "Hebilla",
+        "Altura": "Bajo el tobillo",
+        "Estilo": "Sandalia",
+        "Procedencia": "Hecho en Chile"
+      },
+      "imagenes": [
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-nogal-niquel-beige-sandalias-giani-dafirenze-582022.jpg?v=1795206192",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-nogal-niquel-beige-sandalias-giani-dafirenze-369538.jpg?v=1795206233"
+      ],
+      "variantes": [
+        {
+          "variant_id": 68318993612843,
+          "sku": "GDF-PV27-NOGAL-C10-35",
+          "talle": "35 / Beige",
+          "precio": 99900.0,
+          "precio_tachado": null,
+          "disponible": true,
+          "imagen": null
+        },
+        {
+          "variant_id": 68318993645611,
+          "sku": "GDF-PV27-NOGAL-C10-36",
+          "talle": "36 / Beige",
+          "precio": 99900.0,
+          "precio_tachado": null,
+          "disponible": true,
+          "imagen": null
+        },
+        {
+          "variant_id": 68318993678379,
+          "sku": "GDF-PV27-NOGAL-C10-37",
+          "talle": "37 / Beige",
+          "precio": 99900.0,
+          "precio_tachado": null,
+          "disponible": true,
+          "imagen": null
+        },
+        {
+          "variant_id": 68318993711147,
+          "sku": "GDF-PV27-NOGAL-C10-38",
+          "talle": "38 / Beige",
+          "precio": 99900.0,
+          "precio_tachado": null,
+          "disponible": true,
+          "imagen": null
+        },
+        {
+          "variant_id": 68318993743915,
+          "sku": "GDF-PV27-NOGAL-C10-39",
+          "talle": "39 / Beige",
+          "precio": 99900.0,
+          "precio_tachado": null,
+          "disponible": true,
+          "imagen": null
+        },
+        {
+          "variant_id": 68318993776683,
+          "sku": "GDF-PV27-NOGAL-C10-40",
+          "talle": "40 / Beige",
+          "precio": 99900.0,
+          "precio_tachado": null,
+          "disponible": true,
+          "imagen": null
+        }
+      ]
+    },
     {
       "product_id": 15534772191275,
       "handle": "sandalia-mujer-halieto-leopardo-fucsia",
@@ -37,7 +210,7 @@
           "talle": "35 / Fucsia",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -46,7 +219,7 @@
           "talle": "36 / Fucsia",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -55,7 +228,7 @@
           "talle": "37 / Fucsia",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -64,7 +237,7 @@
           "talle": "38 / Fucsia",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -122,7 +295,7 @@
           "talle": "35 / Dorado",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -158,7 +331,7 @@
           "talle": "39 / Dorado",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -167,7 +340,7 @@
           "talle": "40 / Dorado",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -206,7 +379,7 @@
           "talle": "35 / Marrón",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -215,7 +388,7 @@
           "talle": "36 / Marrón",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -224,7 +397,7 @@
           "talle": "37 / Marrón",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -242,7 +415,7 @@
           "talle": "39 / Marrón",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -300,7 +473,7 @@
           "talle": "36 / Dorado",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -309,7 +482,7 @@
           "talle": "37 / Dorado",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -318,7 +491,7 @@
           "talle": "38 / Dorado",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -327,7 +500,7 @@
           "talle": "39 / Dorado",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -336,7 +509,7 @@
           "talle": "40 / Dorado",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -377,7 +550,7 @@
           "talle": "35 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -386,7 +559,7 @@
           "talle": "36 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -404,7 +577,7 @@
           "talle": "38 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -413,7 +586,7 @@
           "talle": "39 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -483,7 +656,7 @@
           "talle": "36 / Amarillo",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -501,7 +674,7 @@
           "talle": "38 / Amarillo",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -510,7 +683,7 @@
           "talle": "39 / Amarillo",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -655,7 +828,7 @@
           "talle": "35 / Fucsia",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -664,7 +837,7 @@
           "talle": "36 / Fucsia",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -691,7 +864,7 @@
           "talle": "39 / Fucsia",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -709,7 +882,7 @@
           "talle": "41 / Fucsia",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -1524,7 +1697,7 @@
           "talle": "35 / Celeste",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -1533,7 +1706,7 @@
           "talle": "36 / Celeste",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -1542,7 +1715,7 @@
           "talle": "37 / Celeste",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -1551,7 +1724,7 @@
           "talle": "38 / Celeste",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -1569,7 +1742,7 @@
           "talle": "40 / Celeste",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -1609,7 +1782,7 @@
           "talle": "35 / Amarillo",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -1627,7 +1800,7 @@
           "talle": "37 / Amarillo",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -1636,7 +1809,7 @@
           "talle": "38 / Amarillo",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -1654,7 +1827,7 @@
           "talle": "40 / Amarillo",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -1663,7 +1836,7 @@
           "talle": "41 / Amarillo",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -4850,7 +5023,7 @@
           "talle": "37 / Beige",
           "precio": 79920.0,
           "precio_tachado": 99900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -10471,7 +10644,7 @@
           "talle": "38 / Marrón",
           "precio": 71920.0,
           "precio_tachado": 89900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -13989,7 +14162,7 @@
           "talle": "37 / Beige",
           "precio": 71920.0,
           "precio_tachado": 89900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -14165,7 +14338,7 @@
           "talle": "37 / Negro",
           "precio": 71920.0,
           "precio_tachado": 89900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -15694,7 +15867,7 @@
           "talle": "40 / Negro",
           "precio": 84915.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
