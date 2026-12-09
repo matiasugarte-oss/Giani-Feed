@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-09T13:49:03.299295+00:00",
-  "total": 399,
+  "generado": "2026-12-09T15:49:56.852353+00:00",
+  "total": 398,
   "productos": [
     {
       "product_id": 7993235472427,
@@ -7534,7 +7534,7 @@
           "talle": "40 / Negro",
           "precio": 79920.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -9301,94 +9301,6 @@
           "variant_id": 45376658702379,
           "sku": "GDF-PV27-HALIETO-C15-40",
           "talle": "40 / Azul",
-          "precio": 71920.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        }
-      ]
-    },
-    {
-      "product_id": 8112990191659,
-      "handle": "sandalia-mujer-halieto-negro",
-      "url": "https://gianidafirenze.cl/products/sandalia-mujer-halieto-negro",
-      "nombre": "Sandalia Mujer / Halieto Negro",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "SANDALIAS",
-      "descripcion": "Pensada para acompañarte en jornadas dinámicas con un toque de sobriedad y distinción, esta sandalia de cuero para mujer destaca por su atemporal color negro y su clásica silueta de punta redonda. Su ingenioso ajuste con elástico integrado permite un calce firme que se adapta con soltura al empeine, mientras que el interior y la plantilla forrados en cuero natural aseguran transpirabilidad y frescura en los días de calor.\n\nSu suela de goma antiderrapante y el taco de madera de 4 cm pintado a mano entregan una caminata equilibrada, ligera y estable a lo largo de toda la jornada. Un calzado femenino de cuero elaborado a mano en Chile con dedicación artesanal, indispensable para crear atuendos de Primavera-Verano versátiles y funcionales.\n\nTemp orada Primavera Verano 2027",
-      "caracteristicas": {
-        "Nombre": "Halieto C14",
-        "Color": "Negro",
-        "Capellada (material exterior)": "Cuero",
-        "Forro (material interior)": "Cuero",
-        "Plantilla": "Cuero",
-        "Suela": "Goma",
-        "Taco": "Madera pintado a mano",
-        "Altura taco": "4 cm",
-        "Punta": "Redonda",
-        "Horma": "Normal",
-        "Cierre": "Elástico",
-        "Altura": "Bajo el tobillo",
-        "Procedencia": "Hecho en Chile"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-halieto-negro-sandalias-giani-dafirenze-777211.jpg?v=1790032053",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-halieto-negro-sandalias-giani-dafirenze-408599.jpg?v=1790032065",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-halieto-negro-sandalias-giani-dafirenze-462810.jpg?v=1790031994",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-halieto-negro-sandalias-giani-dafirenze-768232.jpg?v=1790031936",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-halieto-negro-sandalias-giani-dafirenze-545735.jpg?v=1790032083",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-halieto-negro-sandalias-giani-dafirenze-857935.jpg?v=1790031948"
-      ],
-      "variantes": [
-        {
-          "variant_id": 45376566919211,
-          "sku": "GDF-PV27-HALIETO-C14-35",
-          "talle": "35 / Negro",
-          "precio": 71920.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 45376607223851,
-          "sku": "GDF-PV27-HALIETO-C14-36",
-          "talle": "36 / Negro",
-          "precio": 71920.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 45376607256619,
-          "sku": "GDF-PV27-HALIETO-C14-37",
-          "talle": "37 / Negro",
-          "precio": 71920.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 45376607289387,
-          "sku": "GDF-PV27-HALIETO-C14-38",
-          "talle": "38 / Negro",
-          "precio": 71920.0,
-          "precio_tachado": 89900.0,
-          "disponible": true,
-          "imagen": null
-        },
-        {
-          "variant_id": 45376607322155,
-          "sku": "GDF-PV27-HALIETO-C14-39",
-          "talle": "39 / Negro",
-          "precio": 71920.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 45376607354923,
-          "sku": "GDF-PV27-HALIETO-C14-40",
-          "talle": "40 / Negro",
           "precio": 71920.0,
           "precio_tachado": 89900.0,
           "disponible": false,
@@ -12866,7 +12778,7 @@
           "talle": "40 / Marrón",
           "precio": 71920.0,
           "precio_tachado": 89900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
