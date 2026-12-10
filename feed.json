@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-10T19:36:49.316167+00:00",
+  "generado": "2026-12-10T21:28:06.103463+00:00",
   "total": 406,
   "productos": [
     {
@@ -564,7 +564,7 @@
           "talle": "35 / Fucsia",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -1870,7 +1870,7 @@
           "talle": "35 / Celeste",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -14408,7 +14408,7 @@
           "talle": "35 / Negro",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -14453,7 +14453,7 @@
           "talle": "40 / Negro",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
