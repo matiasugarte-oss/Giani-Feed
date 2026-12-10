@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-10T13:57:07.690505+00:00",
-  "total": 403,
+  "generado": "2026-12-10T15:56:01.089238+00:00",
+  "total": 402,
   "productos": [
     {
       "product_id": 8035541745707,
@@ -4060,91 +4060,6 @@
       ]
     },
     {
-      "product_id": 7711730597931,
-      "handle": "sandalia-mujer-costa-negro",
-      "url": "https://gianidafirenze.cl/products/sandalia-mujer-costa-negro",
-      "nombre": "Sandalia Mujer / Costa Negro",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "SANDALIAS",
-      "descripcion": "Costa Negro es un clásico cómodo y elegante. Su planta acolchada y cuero suave ofrecen una pisada firme y estable, ideal para caminar durante todo el día con estilo. Hecha en Chile con dedicación artesanal, une confort y diseño en una pieza infaltable.\n\nCosta C1\n\nPrimavera Verano 2026. Hecho en Chile.",
-      "caracteristicas": {
-        "Capellada (material exterior)": "Cuero",
-        "Forro (material interior)": "Cuero",
-        "Plantilla": "Cuero",
-        "Planta (suela)": "Goma",
-        "Taco": "Goma",
-        "Altura del taco": "2 cm aprox",
-        "Punta": "Punta abierta",
-        "Horma": "Normal",
-        "Tipo de cierre": "Slip On"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-costa-negro-sandalias-giani-dafirenze-644912.jpg?v=1765822218",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-costa-negro-sandalias-giani-dafirenze-408009.jpg?v=1765821579",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-costa-negro-sandalias-giani-dafirenze-841376.jpg?v=1765821579",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-costa-negro-sandalias-giani-dafirenze-834665.jpg?v=1765821579",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-costa-negro-sandalias-giani-dafirenze-178115.jpg?v=1765821579",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-costa-negro-sandalias-giani-dafirenze-854149.jpg?v=1765821579",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-costa-negro-sandalias-giani-dafirenze-198519.jpg?v=1765821579"
-      ],
-      "variantes": [
-        {
-          "variant_id": 43268106092587,
-          "sku": "GDF-PV26-COSTA-C1-35",
-          "talle": "35 / Negro",
-          "precio": 44950.0,
-          "precio_tachado": 89900.0,
-          "disponible": true,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268106125355,
-          "sku": "GDF-PV26-COSTA-C1-36",
-          "talle": "36 / Negro",
-          "precio": 44950.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268106158123,
-          "sku": "GDF-PV26-COSTA-C1-37",
-          "talle": "37 / Negro",
-          "precio": 44950.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268106190891,
-          "sku": "GDF-PV26-COSTA-C1-38",
-          "talle": "38 / Negro",
-          "precio": 44950.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268106223659,
-          "sku": "GDF-PV26-COSTA-C1-39",
-          "talle": "39 / Negro",
-          "precio": 44950.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268106256427,
-          "sku": "GDF-PV26-COSTA-C1-40",
-          "talle": "40 / Negro",
-          "precio": 44950.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        }
-      ]
-    },
-    {
       "product_id": 15442334613547,
       "handle": "cartera-mujer-renata-azul",
       "url": "https://gianidafirenze.cl/products/cartera-mujer-renata-azul",
@@ -5009,7 +4924,7 @@
           "talle": "36 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -5222,7 +5137,7 @@
           "talle": "40 / Negro",
           "precio": 79900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -8062,7 +7977,7 @@
           "talle": "40 / Negro",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -8745,7 +8660,7 @@
           "talle": "37 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -9744,7 +9659,7 @@
           "talle": "40 / Beige",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -12108,7 +12023,7 @@
           "talle": "39 / Dorado",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -12439,7 +12354,7 @@
           "talle": "36 / Amarillo",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -13911,7 +13826,7 @@
           "talle": "39 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -13963,7 +13878,7 @@
           "talle": "35 / Beige",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
