@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-10T09:20:52.689095+00:00",
-  "total": 404,
+  "generado": "2026-12-10T11:53:40.496117+00:00",
+  "total": 403,
   "productos": [
     {
       "product_id": 8035541745707,
@@ -693,101 +693,6 @@
           "precio": 89900.0,
           "precio_tachado": null,
           "disponible": true,
-          "imagen": null
-        }
-      ]
-    },
-    {
-      "product_id": 15515342241835,
-      "handle": "babucha-mujer-gaviota-celeste-menta",
-      "url": "https://gianidafirenze.cl/products/babucha-mujer-gaviota-celeste-menta",
-      "nombre": "Babucha Mujer / Gaviota Celeste Menta",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "BABUCHAS",
-      "descripcion": "Una propuesta fresca y delicada de aire artesanal, esta babucha para mujer destaca por su pulcra capellada en cuero de tono celeste menta. Su refinado diseño en punta y silueta bajo el tobillo con práctico calce slip on ofrece un estilo chic y distinguido. En su interior, el forro y la plantilla en cuero natural garantizan una suavidad excepcional, alta respirabilidad y confort prolongado a lo largo del día.\n\nSu base se apoya sobre una suela de goma flexible y duradera, acompañada por un taco de madera de 3 cm pintado a mano que añade la altura precisa con un toque artesanal inconfundible. Un calzado femenino de cuero elaborado a mano en Chile, ideal para aportar luminosidad, sofisticación y estilo sutil a tus conjuntos de la temporada Primavera-Verano.\n\nTemp orada Primavera Verano 2027",
-      "caracteristicas": {
-        "Nombre": "Gaviota C57",
-        "Color": "Celeste menta",
-        "Capellada (material exterior)": "Cuero",
-        "Forro (material interior)": "Cuero",
-        "Plantilla": "Cuero",
-        "Suela": "Goma",
-        "Taco": "Madera Pintado a mano",
-        "Altura taco": "3 cm",
-        "Punta": "En punta",
-        "Horma": "Normal",
-        "Cierre": "Slip on",
-        "Altura": "Bajo el tobillo",
-        "Estilo": "Babucha",
-        "Procedencia": "Hecho en Chile"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-gaviota-celeste-menta-babuchas-giani-dafirenze-557177.jpg?v=1796825861",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-gaviota-celeste-menta-babuchas-giani-dafirenze-439669.jpg?v=1796825842",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-gaviota-celeste-menta-babuchas-giani-dafirenze-140063.jpg?v=1796826021"
-      ],
-      "variantes": [
-        {
-          "variant_id": 68243740917803,
-          "sku": "GDF-PV27-GAVIOTA-C57-35",
-          "talle": "35 / Celeste",
-          "precio": 89900.0,
-          "precio_tachado": null,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 68243751665707,
-          "sku": "GDF-PV27-GAVIOTA-C57-36",
-          "talle": "36 / Celeste",
-          "precio": 89900.0,
-          "precio_tachado": null,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 68243751698475,
-          "sku": "GDF-PV27-GAVIOTA-C57-37",
-          "talle": "37 / Celeste",
-          "precio": 89900.0,
-          "precio_tachado": null,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 68243751731243,
-          "sku": "GDF-PV27-GAVIOTA-C57-38",
-          "talle": "38 / Celeste",
-          "precio": 89900.0,
-          "precio_tachado": null,
-          "disponible": true,
-          "imagen": null
-        },
-        {
-          "variant_id": 68243751764011,
-          "sku": "GDF-PV27-GAVIOTA-C57-39",
-          "talle": "39 / Celeste",
-          "precio": 89900.0,
-          "precio_tachado": null,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 68243751796779,
-          "sku": "GDF-PV27-GAVIOTA-C57-40",
-          "talle": "40 / Celeste",
-          "precio": 89900.0,
-          "precio_tachado": null,
-          "disponible": true,
-          "imagen": null
-        },
-        {
-          "variant_id": 68266090627115,
-          "sku": "GDF-PV27-GAVIOTA-C57-41",
-          "talle": "41 / Celeste",
-          "precio": 89900.0,
-          "precio_tachado": null,
-          "disponible": false,
           "imagen": null
         }
       ]
