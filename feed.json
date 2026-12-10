@@ -1,7 +1,361 @@
 {
-  "generado": "2026-12-10T15:56:01.089238+00:00",
-  "total": 402,
+  "generado": "2026-12-10T17:45:31.053108+00:00",
+  "total": 406,
   "productos": [
+    {
+      "product_id": 8035546365995,
+      "handle": "babucha-mujer-guindo-beige",
+      "url": "https://gianidafirenze.cl/products/babucha-mujer-guindo-beige",
+      "nombre": "Babucha Mujer / Guindo Beige",
+      "marca": "Giani Dafirenze",
+      "tipo_shopify": "BABUCHAS",
+      "descripcion": "Diseñada para construir estilismos luminosos, sobrios y altamente versátiles, esta babucha de cuero para mujer resalta por su suave tonalidad beige y su refinada silueta en punta. Su correa regulable con hebilla bajo el tobillo proporciona una sujeción firme y adaptada a la anatomía del pie, mientras que el forro y la plantilla de cuero natural cuidan la piel, ofreciendo suavidad, flexibilidad y máxima respirabilidad en jornadas cálidas.\n\nSu base se compone de una suela de goma antiderrapante y un taco de madera de 3 cm pintado a mano, entregando ligereza, absorción del impacto y un soporte estable en todo momento. Un calzado femenino de cuero elaborado artesanalmente en Chile, perfecto para complementar vestidos, faldas y pantalones neutros durante la temporada Primavera-Verano.",
+      "caracteristicas": {
+        "Nombre": "Guindo C21",
+        "Color": "Beige",
+        "Capellada (material exterior)": "Cuero",
+        "Forro (material interior)": "Cuero",
+        "Plantilla": "Cuero",
+        "Suela": "Goma",
+        "Taco": "Madera Pintado a mano",
+        "Altura taco": "3 cm",
+        "Punta": "En punta",
+        "Horma": "Normal",
+        "Cierre": "Hebilla",
+        "Altura": "Bajo el tobillo",
+        "Estilo": "Babucha",
+        "Procedencia": "Hecho en Chile",
+        "Temporada": "Primavera Verano 2027"
+      },
+      "imagenes": [
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-guindo-beige-babuchas-giani-dafirenze-681761.jpg?v=1794868866",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-guindo-beige-babuchas-giani-dafirenze-716043.jpg?v=1794868748",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-guindo-beige-zapatos-giani-dafirenze-662508.jpg?v=1786461209",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-guindo-beige-zapatos-giani-dafirenze-788112.jpg?v=1786461241"
+      ],
+      "variantes": [
+        {
+          "variant_id": 44657315905579,
+          "sku": "GDF-PV27-GUINDO-C21-35",
+          "talle": "35 / Beige",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44657466540075,
+          "sku": "GDF-PV27-GUINDO-C21-36",
+          "talle": "36 / Beige",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44657466572843,
+          "sku": "GDF-PV27-GUINDO-C21-37",
+          "talle": "37 / Beige",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": true,
+          "imagen": null
+        },
+        {
+          "variant_id": 44657466605611,
+          "sku": "GDF-PV27-GUINDO-C21-38",
+          "talle": "38 / Beige",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44657466638379,
+          "sku": "GDF-PV27-GUINDO-C21-39",
+          "talle": "39 / Beige",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44657466671147,
+          "sku": "GDF-PV27-GUINDO-C21-40",
+          "talle": "40 / Beige",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": false,
+          "imagen": null
+        }
+      ]
+    },
+    {
+      "product_id": 8035505930283,
+      "handle": "babucha-mujer-guindo-cafe",
+      "url": "https://gianidafirenze.cl/products/babucha-mujer-guindo-cafe",
+      "nombre": "Babucha Mujer / Guindo Café",
+      "marca": "Giani Dafirenze",
+      "tipo_shopify": "BABUCHAS",
+      "descripcion": "Una pieza de elegancia atemporal y tonos cálidos, esta babucha de cuero para mujer destaca por su acabado en color café y su estilizada silueta de punta pronunciada. Su correa con hebilla ajustable bajo el tobillo otorga un calce contundente y a la medida, en tanto que el forro y la plantilla de cuero natural resguardan la piel ofreciendo suavidad, flexibilidad y una fresca respirabilidad a lo largo del día.\n\nSu base combina una suela de goma antiderrapante con un taco de madera de 3 cm pintado a mano, entregando estabilidad, ligereza y excelente tracción en cada paso. Un calzado femenino de cuero elaborado a mano en Chile con dedicación artesanal, idóneo para enriquecer tus propuestas de Primavera-Verano con versatilidad y distinción.",
+      "caracteristicas": {
+        "Nombre": "Guindo C20",
+        "Color": "Café",
+        "Capellada (material exterior)": "Cuero",
+        "Forro (material interior)": "Cuero",
+        "Plantilla": "Cuero",
+        "Suela": "Goma",
+        "Taco": "Madera Pintado a mano",
+        "Altura taco": "3 cm",
+        "Punta": "En punta",
+        "Horma": "Normal",
+        "Cierre": "Hebilla",
+        "Altura": "Bajo el tobillo",
+        "Estilo": "Babucha",
+        "Procedencia": "Hecho en Chile",
+        "Temporada": "Primavera Verano 2027"
+      },
+      "imagenes": [
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-guindo-cafe-babuchas-giani-dafirenze-253443.jpg?v=1794856474",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-guindo-cafe-babuchas-giani-dafirenze-122538.jpg?v=1794856563",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-guindo-cafe-zapatos-giani-dafirenze-592736.jpg?v=1786461213",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-guindo-cafe-zapatos-giani-dafirenze-495400.jpg?v=1786461205"
+      ],
+      "variantes": [
+        {
+          "variant_id": 44654451916843,
+          "sku": "GDF-PV27-GUINDO-C20-35",
+          "talle": "35 / Marrón",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44654451949611,
+          "sku": "GDF-PV27-GUINDO-C20-36",
+          "talle": "36 / Marrón",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44654451982379,
+          "sku": "GDF-PV27-GUINDO-C20-37",
+          "talle": "37 / Marrón",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44654452015147,
+          "sku": "GDF-PV27-GUINDO-C20-38",
+          "talle": "38 / Marrón",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": true,
+          "imagen": null
+        },
+        {
+          "variant_id": 44654452047915,
+          "sku": "GDF-PV27-GUINDO-C20-39",
+          "talle": "39 / Marrón",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44654452080683,
+          "sku": "GDF-PV27-GUINDO-C20-40",
+          "talle": "40 / Marrón",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": false,
+          "imagen": null
+        }
+      ]
+    },
+    {
+      "product_id": 8007411105835,
+      "handle": "mocasin-mujer-coligue-beige",
+      "url": "https://gianidafirenze.cl/products/mocasin-mujer-coligue-beige",
+      "nombre": "Mocasin Mujer / Coligue Beige",
+      "marca": "Giani Dafirenze",
+      "tipo_shopify": "MOCASINES",
+      "descripcion": "El mocasín de cuero Coligue C26 en color beige combina un diseño atemporal con la calidad del cuero natural y una confección hecha en Chile. Su forro y plantilla de cuero brindan una sensación confortable, mientras que la suela de goma y el taco de madera pintado a mano aportan estabilidad y un acabado artesanal que realza cada detalle.\n\nPensado para acompañar el día a día, este calzado femenino de cuero de horma normal y diseño slip on se adapta con facilidad a distintos estilos. Su punta redonda y perfil bajo el tobillo lo convierten en una opción versátil para la temporada Primavera Verano 2027, ideal para quienes buscan mocasines de cuero con un estilo clásico y funcional.",
+      "caracteristicas": {
+        "Nombre": "Coligue C26",
+        "Color": "Beige",
+        "Capellada (material exterior)": "Cuero",
+        "Forro (material interior)": "Cuero",
+        "Plantilla": "Cuero",
+        "Suela": "Goma",
+        "Taco": "Madera Pintado a mano",
+        "Altura taco": "1 cm",
+        "Punta": "Redonda",
+        "Horma": "Normal",
+        "Cierre": "Slip on",
+        "Altura": "Bajo el tobillo",
+        "Estilo": "Mocasin",
+        "Procedencia": "Hecho en Chile",
+        "Temporada": "Primavera Verano 2027"
+      },
+      "imagenes": [
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/mocasin-mujer-coligue-beige-mocasines-giani-dafirenze-666174.jpg?v=1785787727",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/mocasin-mujer-coligue-beige-mocasines-giani-dafirenze-152765.jpg?v=1785787674",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/mocasin-mujer-coligue-beige-mocasines-giani-dafirenze-491007.jpg?v=1785787691",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/mocasin-mujer-coligue-beige-mocasines-giani-dafirenze-414575.jpg?v=1785787689",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/mocasin-mujer-coligue-beige-mocasines-giani-dafirenze-594733.jpg?v=1785787706",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/mocasin-mujer-coligue-beige-mocasines-giani-dafirenze-612343.jpg?v=1785787687"
+      ],
+      "variantes": [
+        {
+          "variant_id": 44406976970795,
+          "sku": "GDF-PV27-COLIGUE-C26-35",
+          "talle": "35 / Beige",
+          "precio": 76415.0,
+          "precio_tachado": 89900.0,
+          "disponible": true,
+          "imagen": null
+        },
+        {
+          "variant_id": 44406986735659,
+          "sku": "GDF-PV27-COLIGUE-C26-36",
+          "talle": "36 / Beige",
+          "precio": 76415.0,
+          "precio_tachado": 89900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44406986768427,
+          "sku": "GDF-PV27-COLIGUE-C26-37",
+          "talle": "37 / Beige",
+          "precio": 76415.0,
+          "precio_tachado": 89900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44406986801195,
+          "sku": "GDF-PV27-COLIGUE-C26-38",
+          "talle": "38 / Beige",
+          "precio": 76415.0,
+          "precio_tachado": 89900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44406986833963,
+          "sku": "GDF-PV27-COLIGUE-C26-39",
+          "talle": "39 / Beige",
+          "precio": 76415.0,
+          "precio_tachado": 89900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 44406986866731,
+          "sku": "GDF-PV27-COLIGUE-C26-40",
+          "talle": "40 / Beige",
+          "precio": 76415.0,
+          "precio_tachado": 89900.0,
+          "disponible": false,
+          "imagen": null
+        }
+      ]
+    },
+    {
+      "product_id": 8112990191659,
+      "handle": "sandalia-mujer-halieto-negro",
+      "url": "https://gianidafirenze.cl/products/sandalia-mujer-halieto-negro",
+      "nombre": "Sandalia Mujer / Halieto Negro",
+      "marca": "Giani Dafirenze",
+      "tipo_shopify": "SANDALIAS",
+      "descripcion": "Pensada para acompañarte en jornadas dinámicas con un toque de sobriedad y distinción, esta sandalia de cuero para mujer destaca por su atemporal color negro y su clásica silueta de punta redonda. Su ingenioso ajuste con elástico integrado permite un calce firme que se adapta con soltura al empeine, mientras que el interior y la plantilla forrados en cuero natural aseguran transpirabilidad y frescura en los días de calor.\n\nSu suela de goma antiderrapante y el taco de madera de 4 cm pintado a mano entregan una caminata equilibrada, ligera y estable a lo largo de toda la jornada. Un calzado femenino de cuero elaborado a mano en Chile con dedicación artesanal, indispensable para crear atuendos de Primavera-Verano versátiles y funcionales.\n\nTemp orada Primavera Verano 2027",
+      "caracteristicas": {
+        "Nombre": "Halieto C14",
+        "Color": "Negro",
+        "Capellada (material exterior)": "Cuero",
+        "Forro (material interior)": "Cuero",
+        "Plantilla": "Cuero",
+        "Suela": "Goma",
+        "Taco": "Madera pintado a mano",
+        "Altura taco": "4 cm",
+        "Punta": "Redonda",
+        "Horma": "Normal",
+        "Cierre": "Elástico",
+        "Altura": "Bajo el tobillo",
+        "Procedencia": "Hecho en Chile"
+      },
+      "imagenes": [
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-halieto-negro-sandalias-giani-dafirenze-777211.jpg?v=1790032053",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-halieto-negro-sandalias-giani-dafirenze-408599.jpg?v=1790032065",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-halieto-negro-sandalias-giani-dafirenze-462810.jpg?v=1790031994",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-halieto-negro-sandalias-giani-dafirenze-768232.jpg?v=1790031936",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-halieto-negro-sandalias-giani-dafirenze-545735.jpg?v=1790032083",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-halieto-negro-sandalias-giani-dafirenze-857935.jpg?v=1790031948"
+      ],
+      "variantes": [
+        {
+          "variant_id": 45376566919211,
+          "sku": "GDF-PV27-HALIETO-C14-35",
+          "talle": "35 / Negro",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 45376607223851,
+          "sku": "GDF-PV27-HALIETO-C14-36",
+          "talle": "36 / Negro",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 45376607256619,
+          "sku": "GDF-PV27-HALIETO-C14-37",
+          "talle": "37 / Negro",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": true,
+          "imagen": null
+        },
+        {
+          "variant_id": 45376607289387,
+          "sku": "GDF-PV27-HALIETO-C14-38",
+          "talle": "38 / Negro",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 45376607322155,
+          "sku": "GDF-PV27-HALIETO-C14-39",
+          "talle": "39 / Negro",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 45376607354923,
+          "sku": "GDF-PV27-HALIETO-C14-40",
+          "talle": "40 / Negro",
+          "precio": 89900.0,
+          "precio_tachado": null,
+          "disponible": false,
+          "imagen": null
+        }
+      ]
+    },
     {
       "product_id": 8035541745707,
       "handle": "babucha-mujer-guindo-negro",
@@ -8562,7 +8916,7 @@
           "talle": "36 / Beige",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -9927,7 +10281,7 @@
           "talle": "37 / Azul",
           "precio": 76415.0,
           "precio_tachado": 89900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -12301,7 +12655,7 @@
           "talle": "40 / Beige",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -15823,7 +16177,7 @@
           "talle": "36 / Beige",
           "precio": 76415.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -28988,7 +29342,7 @@
           "talle": "40 / Blanco",
           "precio": 53940.0,
           "precio_tachado": 89900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -29037,7 +29391,7 @@
           "talle": "36 / Marrón",
           "precio": 53940.0,
           "precio_tachado": 89900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
