@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-11T21:19:07.555804+00:00",
-  "total": 405,
+  "generado": "2026-12-11T23:18:53.419857+00:00",
+  "total": 404,
   "productos": [
     {
       "product_id": 8035546365995,
@@ -4055,7 +4055,7 @@
           "talle": "40 / Azul",
           "precio": 119900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -13457,36 +13457,6 @@
           "precio": 89900.0,
           "precio_tachado": null,
           "disponible": false,
-          "imagen": null
-        }
-      ]
-    },
-    {
-      "product_id": 7293923721259,
-      "handle": "estuche-mujer-magnolia-serpiente-beige",
-      "url": "https://gianidafirenze.cl/products/estuche-mujer-magnolia-serpiente-beige",
-      "nombre": "Estuche Mujer / Magnolia Serpiente Beige",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "BILLETERA",
-      "descripcion": "Colección Rivera\n\nDESCRIPCIÓN",
-      "caracteristicas": {
-        "Color": "Serpiente Beige",
-        "Material": "Cuero",
-        "Largo (Profundidad)": "2,5 cm",
-        "Ancho": "15 cm",
-        "Alto": "10 cm"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/estuche-mujer-magnolia-serpiente-beige-billetera-giani-dafirenze-326491.jpg?v=1733522852"
-      ],
-      "variantes": [
-        {
-          "variant_id": 43268148297771,
-          "sku": "GDF-MAGNOLIA-C55-SERPIENTE BEIGE",
-          "talle": "beige / Unica",
-          "precio": 24900.0,
-          "precio_tachado": null,
-          "disponible": true,
           "imagen": null
         }
       ]
