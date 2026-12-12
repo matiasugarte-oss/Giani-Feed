@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-12T12:20:05.587828+00:00",
+  "generado": "2026-12-12T14:34:03.193877+00:00",
   "total": 404,
   "productos": [
     {
@@ -1827,7 +1827,7 @@
           "talle": "40 / Celeste",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
