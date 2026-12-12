@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-12T14:34:03.193877+00:00",
+  "generado": "2026-12-12T16:18:13.461852+00:00",
   "total": 404,
   "productos": [
     {
@@ -1791,7 +1791,7 @@
           "talle": "36 / Celeste",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -12558,7 +12558,7 @@
           "talle": "39 / Beige",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -12816,7 +12816,7 @@
           "talle": "38 / Negro",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -15972,7 +15972,7 @@
           "talle": "36 / Blanco",
           "precio": 76415.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
