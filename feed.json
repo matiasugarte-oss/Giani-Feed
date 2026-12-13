@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-13T17:17:57.372649+00:00",
+  "generado": "2026-12-13T19:20:08.350899+00:00",
   "total": 403,
   "productos": [
     {
@@ -8492,7 +8492,7 @@
           "talle": "38 / Marrón",
           "precio": 84915.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
