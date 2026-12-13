@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-13T15:18:06.066500+00:00",
+  "generado": "2026-12-13T17:17:57.372649+00:00",
   "total": 403,
   "productos": [
     {
@@ -12112,7 +12112,7 @@
           "talle": "39 / Azul",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
