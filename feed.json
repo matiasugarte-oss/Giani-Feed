@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-14T16:47:02.642646+00:00",
+  "generado": "2026-12-14T18:30:14.237366+00:00",
   "total": 403,
   "productos": [
     {
@@ -1868,7 +1868,7 @@
           "talle": "35 / Amarillo",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -1913,7 +1913,7 @@
           "talle": "40 / Amarillo",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -1922,7 +1922,7 @@
           "talle": "41 / Amarillo",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -8046,7 +8046,7 @@
           "talle": "38 / Celeste",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -10645,7 +10645,7 @@
           "talle": "38 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -12568,7 +12568,7 @@
           "talle": "40 / Beige",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -17848,7 +17848,7 @@
           "talle": "35 / Marrón",
           "precio": 71920.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -19223,7 +19223,7 @@
           "talle": "37 / Marrón",
           "precio": 97425.0,
           "precio_tachado": 129900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
