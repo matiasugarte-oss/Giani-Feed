@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-14T22:18:19.370285+00:00",
-  "total": 409,
+  "generado": "2026-12-15T00:19:12.758307+00:00",
+  "total": 408,
   "productos": [
     {
       "product_id": 8112990191659,
@@ -861,92 +861,6 @@
           "precio": 99900.0,
           "precio_tachado": null,
           "disponible": true,
-          "imagen": null
-        }
-      ]
-    },
-    {
-      "product_id": 7298761556011,
-      "handle": "babucha-mujer-gaviota-negro-1",
-      "url": "https://gianidafirenze.cl/products/babucha-mujer-gaviota-negro-1",
-      "nombre": "Babucha Mujer / Gaviota Negro",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "BABUCHAS",
-      "descripcion": "La babucha Gaviota negro es uno de los modelos más elegidos del taller y no es casualidad. Una babucha hecha a mano en cuero natural, flexible y cómoda, pensada para acompañar el día a día con diseño simple y carácter atemporal. Un verdadero infaltable de Giani.\n\nTemporada Otoño Invierno 2026. Hecho en Chile",
-      "caracteristicas": {
-        "Modelo": "Gaviota C46",
-        "Capellada (material exterior)": "Cuero estilo reno",
-        "Forro (material interior)": "Cuero",
-        "Plantilla": "Cuero",
-        "Suela": "Goma",
-        "Taco": "Madera Pintado a mano",
-        "Altura taco": "3 cm",
-        "Punta": "En punta",
-        "Horma": "Normal",
-        "Cierre": "Slip on",
-        "Altura": "Bajo el tobillo",
-        "Procedencia": "Hecho en Chile"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-gaviota-negro-babuchas-giani-dafirenze-965580.jpg?v=1770731659",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-gaviota-negro-babuchas-giani-dafirenze-834341.jpg?v=1772115486",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-gaviota-negro-babuchas-giani-dafirenze-458563.jpg?v=1772115486",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-gaviota-negro-babuchas-giani-dafirenze-610453.jpg?v=1772115486",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/babucha-mujer-gaviota-negro-babuchas-giani-dafirenze-735512.jpg?v=1772115486"
-      ],
-      "variantes": [
-        {
-          "variant_id": 43830819553323,
-          "sku": "GDF-OI26-GAVIOTA-C46-35",
-          "talle": "35 / Negro",
-          "precio": 44950.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43830819586091,
-          "sku": "GDF-OI26-GAVIOTA-C46-36",
-          "talle": "36 / Negro",
-          "precio": 44950.0,
-          "precio_tachado": 89900.0,
-          "disponible": true,
-          "imagen": null
-        },
-        {
-          "variant_id": 43830819618859,
-          "sku": "GDF-OI26-GAVIOTA-C46-37",
-          "talle": "37 / Negro",
-          "precio": 44950.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43830819651627,
-          "sku": "GDF-OI26-GAVIOTA-C46-38",
-          "talle": "38 / Negro",
-          "precio": 44950.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43830819684395,
-          "sku": "GDF-OI26-GAVIOTA-C46-39",
-          "talle": "39 / Negro",
-          "precio": 44950.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43830819717163,
-          "sku": "GDF-OI26-GAVIOTA-C46-40",
-          "talle": "40 / Negro",
-          "precio": 44950.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
           "imagen": null
         }
       ]
@@ -2429,7 +2343,7 @@
           "talle": "40 / Marrón",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
