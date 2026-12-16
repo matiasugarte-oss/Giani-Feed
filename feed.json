@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16T13:01:33.361860+00:00",
+  "generado": "2026-12-16T14:02:08.412263+00:00",
   "total": 406,
   "productos": [
     {
@@ -14751,7 +14751,7 @@
           "talle": "39 / Negro",
           "precio": 67425.0,
           "precio_tachado": 89900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
