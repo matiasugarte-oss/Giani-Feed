@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-16T21:46:44.142492+00:00",
-  "total": 409,
+  "generado": "2026-12-16T22:42:58.988510+00:00",
+  "total": 408,
   "productos": [
     {
       "product_id": 15519123963947,
@@ -6970,7 +6970,7 @@
           "talle": "39 / Marrón",
           "precio": 79900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -8808,7 +8808,7 @@
           "talle": "36 / Celeste",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -10688,7 +10688,7 @@
           "talle": "38 / Beige",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -13227,36 +13227,6 @@
           "variant_id": 43268152754219,
           "sku": "GDF-MAGNOLIA-C61-PRINT",
           "talle": "Talla única / Marrón",
-          "precio": 24900.0,
-          "precio_tachado": null,
-          "disponible": true,
-          "imagen": null
-        }
-      ]
-    },
-    {
-      "product_id": 7028311293995,
-      "handle": "estuche-magnolia-c35",
-      "url": "https://gianidafirenze.cl/products/estuche-magnolia-c35",
-      "nombre": "Estuche Mujer / Magnolia Bronce",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "BILLETERA",
-      "descripcion": "",
-      "caracteristicas": {
-        "Color": "Bronce",
-        "Material": "Cuero",
-        "Largo (Profundidad)": "2,5 cm",
-        "Ancho": "15 cm",
-        "Alto": "10 cm"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/estuche-magnolia-c35-billetera-giani-dafirenze-593450.jpg?v=1733773949"
-      ],
-      "variantes": [
-        {
-          "variant_id": 40589431046187,
-          "sku": "GDF-MAGNOLIA-C35-DORADO-UNICA",
-          "talle": "Talla única",
           "precio": 24900.0,
           "precio_tachado": null,
           "disponible": true,
