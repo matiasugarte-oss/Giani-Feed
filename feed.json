@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17T15:47:57.207594+00:00",
+  "generado": "2026-12-17T16:50:35.762154+00:00",
   "total": 409,
   "productos": [
     {
@@ -2603,7 +2603,7 @@
           "talle": "39 / Marrón",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -2996,8 +2996,8 @@
           "variant_id": 68415949799467,
           "sku": "GDF-MOCHILA-SAUCE-C133-PRINT",
           "talle": "Marrón / Única",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 79920.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         }
@@ -3030,8 +3030,8 @@
           "variant_id": 68415813877803,
           "sku": "GDF-MOCHILA-SAUCE-C134-NEGRO",
           "talle": "Negro / Única",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 79920.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         }
@@ -4083,8 +4083,8 @@
           "variant_id": 68117202075691,
           "sku": "GDF-PV27-BOLSOVIAJE-AITANA-C2-PRINT",
           "talle": "U / Marrón",
-          "precio": 269900.0,
-          "precio_tachado": null,
+          "precio": 215920.0,
+          "precio_tachado": 269900.0,
           "disponible": true,
           "imagen": null
         }
@@ -4114,8 +4114,8 @@
           "variant_id": 68117182578731,
           "sku": "GDF-PV27-BOLSOVIAJE-AITANA-C1-CAFE",
           "talle": "U / Marrón",
-          "precio": 269900.0,
-          "precio_tachado": null,
+          "precio": 215920.0,
+          "precio_tachado": 269900.0,
           "disponible": true,
           "imagen": null
         }
@@ -5308,8 +5308,8 @@
           "variant_id": 67979718918187,
           "sku": "GDF-PV27-CARTERA-RENATA-C3-AZUL",
           "talle": "Talla única / Azul",
-          "precio": 179900.0,
-          "precio_tachado": null,
+          "precio": 143920.0,
+          "precio_tachado": 179900.0,
           "disponible": true,
           "imagen": null
         }
@@ -5340,8 +5340,8 @@
           "variant_id": 67979715936299,
           "sku": "GDF-PV27-CARTERA-RENATA-C1-NEGRO",
           "talle": "Talla única / Negro",
-          "precio": 179900.0,
-          "precio_tachado": null,
+          "precio": 143920.0,
+          "precio_tachado": 179900.0,
           "disponible": true,
           "imagen": null
         }
@@ -5372,8 +5372,8 @@
           "variant_id": 67979673403435,
           "sku": "GDF-PV27-CARTERA-RENATA-C2-CAMEL",
           "talle": "Talla única / Marrón",
-          "precio": 179900.0,
-          "precio_tachado": null,
+          "precio": 143920.0,
+          "precio_tachado": 179900.0,
           "disponible": true,
           "imagen": null
         }
@@ -5405,8 +5405,8 @@
           "variant_id": 67979179720747,
           "sku": "GDF-PV27-BANDOLERA-ALMA-C6-NEGROLEOPARDO",
           "talle": "Negro / Unico",
-          "precio": 139900.0,
-          "precio_tachado": null,
+          "precio": 111920.0,
+          "precio_tachado": 139900.0,
           "disponible": true,
           "imagen": null
         }
@@ -5438,8 +5438,8 @@
           "variant_id": 67979126964267,
           "sku": "GDF-PV27-BANDOLERA-ALMA-C5-CAFEPRINT",
           "talle": "Marrón / Unico",
-          "precio": 139900.0,
-          "precio_tachado": null,
+          "precio": 111920.0,
+          "precio_tachado": 139900.0,
           "disponible": true,
           "imagen": null
         }
@@ -5471,8 +5471,8 @@
           "variant_id": 67978755604523,
           "sku": "GDF-PV27-BANDOLERA-ALMA-C4-CAMEL",
           "talle": "Marrón / Unico",
-          "precio": 139900.0,
-          "precio_tachado": null,
+          "precio": 111920.0,
+          "precio_tachado": 139900.0,
           "disponible": true,
           "imagen": null
         }
@@ -5502,8 +5502,8 @@
           "variant_id": 67976814231595,
           "sku": "GDF-PV27-BANANO-ATENEA-C14-CAFE",
           "talle": "Talla única / Marrón",
-          "precio": 139900.0,
-          "precio_tachado": null,
+          "precio": 111920.0,
+          "precio_tachado": 139900.0,
           "disponible": true,
           "imagen": null
         }
@@ -5534,8 +5534,8 @@
           "variant_id": 67976450703403,
           "sku": "GDF-PV27-BANANO-ATENEA-C13-NEGRO",
           "talle": "Talla única / Negro",
-          "precio": 139900.0,
-          "precio_tachado": null,
+          "precio": 111920.0,
+          "precio_tachado": 139900.0,
           "disponible": true,
           "imagen": null
         }
@@ -5565,8 +5565,8 @@
           "variant_id": 67975835648043,
           "sku": "GDF-PV27-BANANO-ATENEA-C12-PRINT",
           "talle": "Talla única / Marrón",
-          "precio": 139900.0,
-          "precio_tachado": null,
+          "precio": 111920.0,
+          "precio_tachado": 139900.0,
           "disponible": true,
           "imagen": null
         }
@@ -6272,7 +6272,7 @@
           "talle": "40 / Negro",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -7129,7 +7129,7 @@
           "talle": "37 / Marrón",
           "precio": 79900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -9003,7 +9003,7 @@
           "talle": "38 / Celeste",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -9342,7 +9342,7 @@
           "talle": "36 / Marrón",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -12814,8 +12814,8 @@
           "variant_id": 45270789226539,
           "sku": "GDF-BANDOLERA-THEA-C13-BEIGE",
           "talle": "Talla única / Beige",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 71920.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         }
@@ -12852,8 +12852,8 @@
           "variant_id": 45270793125931,
           "sku": "GDF-BANDOLERA-THEA-C15-CAMEL",
           "talle": "Talla única / Marrón",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 71920.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         }
@@ -12889,8 +12889,8 @@
           "variant_id": 45270790635563,
           "sku": "GDF-BANDOLERA-THEA-C14-AZUL",
           "talle": "Talla única / Azul",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 71920.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         }
@@ -14463,7 +14463,7 @@
           "talle": "39 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -14860,7 +14860,7 @@
           "talle": "38 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -17977,7 +17977,7 @@
           "talle": "40 / Negro",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -19352,8 +19352,8 @@
           "variant_id": 44480807469099,
           "sku": "GDF-BANANO-ATENEA-C11-LEOPARDO",
           "talle": "Talla única / Marrón",
-          "precio": 139900.0,
-          "precio_tachado": null,
+          "precio": 111920.0,
+          "precio_tachado": 139900.0,
           "disponible": true,
           "imagen": null
         }
@@ -19924,8 +19924,8 @@
           "variant_id": 43268041179179,
           "sku": "GDF-BANANO-ATENEA-C9-CAFE",
           "talle": "Talla única / Marrón",
-          "precio": 139900.0,
-          "precio_tachado": null,
+          "precio": 111920.0,
+          "precio_tachado": 139900.0,
           "disponible": true,
           "imagen": null
         }
@@ -19963,8 +19963,8 @@
           "variant_id": 43268152721451,
           "sku": "GDF-BANANO-ATENEA-C1-NEGRO",
           "talle": "Talla única / Negro",
-          "precio": 139900.0,
-          "precio_tachado": null,
+          "precio": 111920.0,
+          "precio_tachado": 139900.0,
           "disponible": true,
           "imagen": null
         }
@@ -25229,8 +25229,8 @@
           "variant_id": 43268152688683,
           "sku": "GDF-BAN04-THEA-C3-LEOPARDO",
           "talle": "Talla única / Marrón",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 71920.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         }
@@ -25262,8 +25262,8 @@
           "variant_id": 44042952015915,
           "sku": "GDF-CARTERA-DINA-C1-NEGRO",
           "talle": "Talla única / Negro",
-          "precio": 149900.0,
-          "precio_tachado": null,
+          "precio": 119920.0,
+          "precio_tachado": 149900.0,
           "disponible": true,
           "imagen": null
         }
@@ -25297,8 +25297,8 @@
           "variant_id": 44042956144683,
           "sku": "GDF-CARTERA-DINA-C3-CAMEL",
           "talle": "Talla única / Marrón",
-          "precio": 149900.0,
-          "precio_tachado": null,
+          "precio": 119920.0,
+          "precio_tachado": 149900.0,
           "disponible": true,
           "imagen": null
         }
@@ -25332,8 +25332,8 @@
           "variant_id": 43974519685163,
           "sku": "GDF-BANDOLERA-ALMA-C1-NEGRO",
           "talle": "Negro / Unico",
-          "precio": 139900.0,
-          "precio_tachado": null,
+          "precio": 111920.0,
+          "precio_tachado": 139900.0,
           "disponible": true,
           "imagen": null
         }
@@ -25368,8 +25368,8 @@
           "variant_id": 43974639091755,
           "sku": "GDF-BANDOLERA-ALMA-C2-TAUPE",
           "talle": "Marrón / Unico",
-          "precio": 139900.0,
-          "precio_tachado": null,
+          "precio": 111920.0,
+          "precio_tachado": 139900.0,
           "disponible": true,
           "imagen": null
         }
@@ -25404,8 +25404,8 @@
           "variant_id": 43974178144299,
           "sku": "GDF-BANDOLERA-SIRA-C1-NEGRO",
           "talle": "Talla única / Negro",
-          "precio": 169900.0,
-          "precio_tachado": null,
+          "precio": 135920.0,
+          "precio_tachado": 169900.0,
           "disponible": true,
           "imagen": null
         }
@@ -25441,8 +25441,8 @@
           "variant_id": 43974251315243,
           "sku": "GDF-BANDOLERA-SIRA-C3-CAMEL",
           "talle": "Talla única / Marrón",
-          "precio": 169900.0,
-          "precio_tachado": null,
+          "precio": 135920.0,
+          "precio_tachado": 169900.0,
           "disponible": true,
           "imagen": null
         }
@@ -30175,8 +30175,8 @@
           "variant_id": 43268113039403,
           "sku": "GDF-BANDOLERA-THEA-C11-NIQUEL",
           "talle": "Talla única / Dorado",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 71920.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         }
@@ -30209,8 +30209,8 @@
           "variant_id": 43268101799979,
           "sku": "GDF-BANDOLERA-THEA-C10-NEGRO",
           "talle": "Talla única / Negro",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 71920.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         }
@@ -30239,7 +30239,7 @@
           "variant_id": 43268113137707,
           "sku": "GDF-BANDOLERA-KALI-C1-NEGRO",
           "talle": "Negro / Unico",
-          "precio": 95940.0,
+          "precio": 127920.0,
           "precio_tachado": 159900.0,
           "disponible": true,
           "imagen": null
@@ -30266,7 +30266,7 @@
           "variant_id": 43268113072171,
           "sku": "GDF-BANDOLERA-KALI-C2-NIQUEL",
           "talle": "Plateado / Unico",
-          "precio": 95940.0,
+          "precio": 127920.0,
           "precio_tachado": 159900.0,
           "disponible": true,
           "imagen": null
@@ -30297,7 +30297,7 @@
           "variant_id": 43268118839339,
           "sku": "GDF-BANANO-LINA-C1-NEGRO",
           "talle": "Talla única / Negro",
-          "precio": 89900.0,
+          "precio": 71920.0,
           "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
@@ -30328,7 +30328,7 @@
           "variant_id": 43268118708267,
           "sku": "GDF-BANANO-LINA-C3-NIQUEL",
           "talle": "Talla única / Plateado",
-          "precio": 89900.0,
+          "precio": 71920.0,
           "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
@@ -30397,7 +30397,7 @@
           "talle": "38 / Blanco",
           "precio": 53940.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -30926,7 +30926,7 @@
           "variant_id": 43268137451563,
           "sku": "GDF-BAN03-VENUS-C4-GRIS",
           "talle": "Talla única / gris",
-          "precio": 99900.0,
+          "precio": 79920.0,
           "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
@@ -31231,7 +31231,7 @@
           "variant_id": 43268152557611,
           "sku": "GDF-BAN03-VENUS-C2-METALICO",
           "talle": "Talla única / dorado",
-          "precio": 99900.0,
+          "precio": 79920.0,
           "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
@@ -31268,7 +31268,7 @@
           "variant_id": 43268152590379,
           "sku": "GDF-BAN03-VENUS-C1-NEGRO",
           "talle": "Talla única / negro",
-          "precio": 99900.0,
+          "precio": 79920.0,
           "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
@@ -31987,7 +31987,7 @@
           "variant_id": 43268152623147,
           "sku": "GDF-BANANO-ATENEA-C2-METALICO",
           "talle": "Talla única / plateado",
-          "precio": 139900.0,
+          "precio": 111920.0,
           "precio_tachado": 139900.0,
           "disponible": true,
           "imagen": null
