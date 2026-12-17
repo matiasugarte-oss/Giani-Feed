@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-17T14:03:31.722055+00:00",
-  "total": 410,
+  "generado": "2026-12-17T14:54:49.080071+00:00",
+  "total": 409,
   "productos": [
     {
       "product_id": 8091034910763,
@@ -14364,38 +14364,6 @@
       ]
     },
     {
-      "product_id": 4836625678379,
-      "handle": "estuche-magnolia-c10",
-      "url": "https://gianidafirenze.cl/products/estuche-magnolia-c10",
-      "nombre": "Estuche Mujer / Magnolia Serpiente Oscuro",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "BILLETERA",
-      "descripcion": "",
-      "caracteristicas": {
-        "Color": "Serpiente Oscuro",
-        "Material": "Cuero",
-        "Largo (Profundidad)": "2,5 cm",
-        "Ancho": "15 cm",
-        "Alto": "10 cm"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/estuche-magnolia-c10-billetera-giani-dafirenze-209212.jpg?v=1733773919",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/estuche-magnolia-c10-billetera-giani-dafirenze-526682.jpg?v=1733773876",
-        "https://cdn.shopify.com/s/files/1/2596/0882/products/estuche-magnolia-c10-billetera-giani-dafirenze-813733.jpg?v=1607616371"
-      ],
-      "variantes": [
-        {
-          "variant_id": 32964225859627,
-          "sku": "GDF-MAGNOLIA-C10-OSCURO-UNICA",
-          "talle": "Talla única",
-          "precio": 24900.0,
-          "precio_tachado": null,
-          "disponible": true,
-          "imagen": null
-        }
-      ]
-    },
-    {
       "product_id": 7139436494891,
       "handle": "escobilla-limpieza-reno-y-gamuza",
       "url": "https://gianidafirenze.cl/products/escobilla-limpieza-reno-y-gamuza",
@@ -15129,7 +15097,7 @@
           "talle": "35 / Negro",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
