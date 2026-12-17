@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17T12:58:33.991224+00:00",
+  "generado": "2026-12-17T14:03:31.722055+00:00",
   "total": 410,
   "productos": [
     {
@@ -6096,7 +6096,7 @@
           "talle": "40 / Dorado",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -7067,7 +7067,7 @@
           "talle": "40 / Marrón",
           "precio": 79900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -11310,7 +11310,7 @@
           "talle": "35 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -11355,7 +11355,7 @@
           "talle": "40 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -15869,7 +15869,7 @@
           "talle": "39 / Negro",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
