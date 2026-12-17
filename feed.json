@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17T17:43:48.321770+00:00",
+  "generado": "2026-12-17T18:52:26.955870+00:00",
   "total": 409,
   "productos": [
     {
@@ -4656,7 +4656,7 @@
           "talle": "40 / Beige",
           "precio": 119900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -10874,7 +10874,7 @@
           "talle": "39 / Beige",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
