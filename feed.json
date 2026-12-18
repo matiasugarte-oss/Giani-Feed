@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-18T16:44:45.537539+00:00",
+  "generado": "2026-12-18T17:42:43.672705+00:00",
   "total": 406,
   "productos": [
     {
@@ -10964,7 +10964,7 @@
           "talle": "39 / Azul",
           "precio": 62930.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -19072,7 +19072,7 @@
           "talle": "35 / Marrón",
           "precio": 62930.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
