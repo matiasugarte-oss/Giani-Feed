@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-18T17:42:43.672705+00:00",
+  "generado": "2026-12-18T18:54:35.730754+00:00",
   "total": 406,
   "productos": [
     {
@@ -1819,7 +1819,7 @@
           "talle": "39 / Fucsia",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -19940,7 +19940,7 @@
           "talle": "40 / Negro",
           "precio": 90930.0,
           "precio_tachado": 129900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
