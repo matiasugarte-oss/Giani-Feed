@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-18T21:42:59.055109+00:00",
+  "generado": "2026-12-18T22:41:54.782970+00:00",
   "total": 406,
   "productos": [
     {
@@ -404,7 +404,7 @@
           "talle": "36 / Beige",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
