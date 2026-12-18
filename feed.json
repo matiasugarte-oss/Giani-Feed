@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-18T12:59:13.044998+00:00",
+  "generado": "2026-12-18T13:58:19.175577+00:00",
   "total": 408,
   "productos": [
     {
@@ -1282,7 +1282,7 @@
           "talle": "37 / Negro",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -1434,7 +1434,7 @@
           "talle": "35 / Fucsia",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -2740,7 +2740,7 @@
           "talle": "35 / Amarillo",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -2794,7 +2794,7 @@
           "talle": "41 / Amarillo",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -6187,7 +6187,7 @@
           "talle": "40 / Negro",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -7044,7 +7044,7 @@
           "talle": "37 / Marrón",
           "precio": 79900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -11048,7 +11048,7 @@
           "talle": "35 / Azul",
           "precio": 62930.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -14775,7 +14775,7 @@
           "talle": "38 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
