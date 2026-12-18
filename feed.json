@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-18T13:58:19.175577+00:00",
-  "total": 408,
+  "generado": "2026-12-18T14:53:39.675510+00:00",
+  "total": 406,
   "productos": [
     {
       "product_id": 8091034910763,
@@ -352,95 +352,6 @@
           "talle": "40 / Marrón",
           "precio": 71940.0,
           "precio_tachado": 119900.0,
-          "disponible": false,
-          "imagen": null
-        }
-      ]
-    },
-    {
-      "product_id": 7513954385963,
-      "handle": "sandalia-mujer-guanay-cafe-amarillo",
-      "url": "https://gianidafirenze.cl/products/sandalia-mujer-guanay-cafe-amarillo",
-      "nombre": "Sandalia Mujer / Guanay Cafe Amarillo",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "SANDALIAS",
-      "descripcion": "Inspirada en la calidez del sol, la sandalia Guanay Café Amarillo destaca por su mezcla de tonos vibrantes y versátiles. Perfecta para looks relajados o urbanos, ofrece estilo y comodidad en cada paso.\n\nHecho en Chile",
-      "caracteristicas": {
-        "Nombre del modelo": "Guanay C29",
-        "Color": "Café Amarillo",
-        "Capellada (material exterior)": "Cuero",
-        "Forro (material interior)": "Cuero",
-        "Plantilla": "Cuero",
-        "Planta (suela)": "Goma",
-        "Taco": "Taco pintado a mano",
-        "Altura del taco": "6 cm aprox",
-        "Punta": "Abierta",
-        "Altura de la caña": "Al tobillo",
-        "Estilo del calzado": "Sandalia",
-        "Tipo de cierre": "Hebilla",
-        "Temporada": "Primavera Verano 2026"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-guanay-cafe-amarillo-sandalias-giani-dafirenze-601601.jpg?v=1759180225",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-guanay-cafe-amarillo-sandalias-giani-dafirenze-354915.jpg?v=1759761918",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-guanay-cafe-amarillo-sandalias-giani-dafirenze-972655.jpg?v=1759762077",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-guanay-cafe-amarillo-sandalias-giani-dafirenze-822594.jpg?v=1759761946",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-guanay-cafe-amarillo-sandalias-giani-dafirenze-476942.jpg?v=1759761961",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-guanay-cafe-amarillo-sandalias-giani-dafirenze-153759.jpg?v=1759761978",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-guanay-cafe-amarillo-sandalias-giani-dafirenze-716865.jpg?v=1759753287"
-      ],
-      "variantes": [
-        {
-          "variant_id": 43268116348971,
-          "sku": "GDF-PV26-GUANAY-C29-35",
-          "talle": "35 / Marrón",
-          "precio": 59940.0,
-          "precio_tachado": 99900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268116381739,
-          "sku": "GDF-PV26-GUANAY-C29-36",
-          "talle": "36 / Marrón",
-          "precio": 59940.0,
-          "precio_tachado": 99900.0,
-          "disponible": true,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268116414507,
-          "sku": "GDF-PV26-GUANAY-C29-37",
-          "talle": "37 / Marrón",
-          "precio": 59940.0,
-          "precio_tachado": 99900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268116447275,
-          "sku": "GDF-PV26-GUANAY-C29-38",
-          "talle": "38 / Marrón",
-          "precio": 59940.0,
-          "precio_tachado": 99900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268116480043,
-          "sku": "GDF-PV26-GUANAY-C29-39",
-          "talle": "39 / Marrón",
-          "precio": 59940.0,
-          "precio_tachado": 99900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268116512811,
-          "sku": "GDF-PV26-GUANAY-C29-40",
-          "talle": "40 / Marrón",
-          "precio": 59940.0,
-          "precio_tachado": 99900.0,
           "disponible": false,
           "imagen": null
         }
@@ -10980,37 +10891,6 @@
       ]
     },
     {
-      "product_id": 7293924638763,
-      "handle": "estuche-mujer-magnolia-niquel",
-      "url": "https://gianidafirenze.cl/products/estuche-mujer-magnolia-niquel",
-      "nombre": "Estuche Mujer / Magnolia Niquel",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "BILLETERA",
-      "descripcion": "Colección Rivera\n\nDESCRIPCIÓN",
-      "caracteristicas": {
-        "Color": "Niquel",
-        "Material": "Cuero",
-        "Largo (Profundidad)": "2,5 cm",
-        "Ancho": "15 cm",
-        "Alto": "10 cm"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/estuche-mujer-magnolia-niquel-billetera-giani-dafirenze-598522.jpg?v=1733773853",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/estuche-mujer-magnolia-niquel-billetera-giani-dafirenze-469934.jpg?v=1733773883"
-      ],
-      "variantes": [
-        {
-          "variant_id": 43268148166699,
-          "sku": "GDF-MAGNOLIA-C65-NIQUEL",
-          "talle": "dorado / Unica",
-          "precio": 24900.0,
-          "precio_tachado": null,
-          "disponible": true,
-          "imagen": null
-        }
-      ]
-    },
-    {
       "product_id": 8106192011307,
       "handle": "zapato-mujer-nandu-celeste",
       "url": "https://gianidafirenze.cl/products/zapato-mujer-nandu-celeste",
@@ -12329,7 +12209,7 @@
           "talle": "39 / Azul",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -14378,7 +14258,7 @@
           "talle": "39 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
