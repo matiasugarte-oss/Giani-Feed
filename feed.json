@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-18T15:44:58.778494+00:00",
+  "generado": "2026-12-18T16:44:45.537539+00:00",
   "total": 406,
   "productos": [
     {
@@ -2154,7 +2154,7 @@
           "talle": "37 / Celeste",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -3122,8 +3122,8 @@
           "variant_id": 68227812458539,
           "sku": "GDF-PV27-SALTEADOR-C26-35",
           "talle": "35 / Rojo",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -3131,8 +3131,8 @@
           "variant_id": 68227846045739,
           "sku": "GDF-PV27-SALTEADOR-C26-36",
           "talle": "36 / Rojo",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -3140,8 +3140,8 @@
           "variant_id": 68227846078507,
           "sku": "GDF-PV27-SALTEADOR-C26-37",
           "talle": "37 / Rojo",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -3149,8 +3149,8 @@
           "variant_id": 68227846111275,
           "sku": "GDF-PV27-SALTEADOR-C26-38",
           "talle": "38 / Rojo",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -3158,8 +3158,8 @@
           "variant_id": 68227846144043,
           "sku": "GDF-PV27-SALTEADOR-C26-39",
           "talle": "39 / Rojo",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -3167,8 +3167,8 @@
           "variant_id": 68227846176811,
           "sku": "GDF-PV27-SALTEADOR-C26-40",
           "talle": "40 / Rojo",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         }
@@ -3388,8 +3388,8 @@
           "variant_id": 68227283222571,
           "sku": "GDF-PV27-MIELERO-C14-35",
           "talle": "35 / Rojo",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -3397,8 +3397,8 @@
           "variant_id": 68227297312811,
           "sku": "GDF-PV27-MIELERO-C14-36",
           "talle": "36 / Rojo",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -3406,8 +3406,8 @@
           "variant_id": 68227297345579,
           "sku": "GDF-PV27-MIELERO-C14-37",
           "talle": "37 / Rojo",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -3415,8 +3415,8 @@
           "variant_id": 68227297378347,
           "sku": "GDF-PV27-MIELERO-C14-38",
           "talle": "38 / Rojo",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -3424,8 +3424,8 @@
           "variant_id": 68227297411115,
           "sku": "GDF-PV27-MIELERO-C14-39",
           "talle": "39 / Rojo",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -3433,8 +3433,8 @@
           "variant_id": 68227297443883,
           "sku": "GDF-PV27-MIELERO-C14-40",
           "talle": "40 / Rojo",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         }
@@ -3654,8 +3654,8 @@
           "variant_id": 43268148592683,
           "sku": "GDF-PV27-NOGAL-C9-35",
           "talle": "35 / Rojo",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -3663,8 +3663,8 @@
           "variant_id": 43268148625451,
           "sku": "GDF-PV27-NOGAL-C9-36",
           "talle": "36 / Rojo",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -3672,8 +3672,8 @@
           "variant_id": 43268148658219,
           "sku": "GDF-PV27-NOGAL-C9-37",
           "talle": "37 / Rojo",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -3681,8 +3681,8 @@
           "variant_id": 43268148690987,
           "sku": "GDF-PV27-NOGAL-C9-38",
           "talle": "38 / Rojo",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -3690,8 +3690,8 @@
           "variant_id": 43268148723755,
           "sku": "GDF-PV27-NOGAL-C9-39",
           "talle": "39 / Rojo",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -3699,8 +3699,8 @@
           "variant_id": 43268148756523,
           "sku": "GDF-PV27-NOGAL-C9-40",
           "talle": "40 / Rojo",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         }
@@ -4295,7 +4295,7 @@
           "talle": "39 / Negro",
           "precio": 109900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -4524,8 +4524,8 @@
           "variant_id": 68068687675435,
           "sku": "GDF-PV27-ELIPSE-C1-35",
           "talle": "35 / Negro",
-          "precio": 119900.0,
-          "precio_tachado": null,
+          "precio": 91124.0,
+          "precio_tachado": 119900.0,
           "disponible": true,
           "imagen": null
         },
@@ -4533,8 +4533,8 @@
           "variant_id": 68068687708203,
           "sku": "GDF-PV27-ELIPSE-C1-36",
           "talle": "36 / Negro",
-          "precio": 119900.0,
-          "precio_tachado": null,
+          "precio": 91124.0,
+          "precio_tachado": 119900.0,
           "disponible": true,
           "imagen": null
         },
@@ -4542,8 +4542,8 @@
           "variant_id": 68068687740971,
           "sku": "GDF-PV27-ELIPSE-C1-37",
           "talle": "37 / Negro",
-          "precio": 119900.0,
-          "precio_tachado": null,
+          "precio": 91124.0,
+          "precio_tachado": 119900.0,
           "disponible": true,
           "imagen": null
         },
@@ -4551,8 +4551,8 @@
           "variant_id": 68068687773739,
           "sku": "GDF-PV27-ELIPSE-C1-38",
           "talle": "38 / Negro",
-          "precio": 119900.0,
-          "precio_tachado": null,
+          "precio": 91124.0,
+          "precio_tachado": 119900.0,
           "disponible": true,
           "imagen": null
         },
@@ -4560,8 +4560,8 @@
           "variant_id": 68068687806507,
           "sku": "GDF-PV27-ELIPSE-C1-39",
           "talle": "39 / Negro",
-          "precio": 119900.0,
-          "precio_tachado": null,
+          "precio": 91124.0,
+          "precio_tachado": 119900.0,
           "disponible": true,
           "imagen": null
         },
@@ -4569,8 +4569,8 @@
           "variant_id": 68068687839275,
           "sku": "GDF-PV27-ELIPSE-C1-40",
           "talle": "40 / Negro",
-          "precio": 119900.0,
-          "precio_tachado": null,
+          "precio": 91124.0,
+          "precio_tachado": 119900.0,
           "disponible": true,
           "imagen": null
         }
@@ -4792,8 +4792,8 @@
           "variant_id": 68067807035435,
           "sku": "GDF-PV27-CALAFATE-C3-35",
           "talle": "35 / Azul",
-          "precio": 119900.0,
-          "precio_tachado": null,
+          "precio": 91124.0,
+          "precio_tachado": 119900.0,
           "disponible": true,
           "imagen": null
         },
@@ -4801,8 +4801,8 @@
           "variant_id": 68067822501931,
           "sku": "GDF-PV27-CALAFATE-C3-36",
           "talle": "36 / Azul",
-          "precio": 119900.0,
-          "precio_tachado": null,
+          "precio": 91124.0,
+          "precio_tachado": 119900.0,
           "disponible": true,
           "imagen": null
         },
@@ -4810,8 +4810,8 @@
           "variant_id": 68067822534699,
           "sku": "GDF-PV27-CALAFATE-C3-37",
           "talle": "37 / Azul",
-          "precio": 119900.0,
-          "precio_tachado": null,
+          "precio": 91124.0,
+          "precio_tachado": 119900.0,
           "disponible": true,
           "imagen": null
         },
@@ -4819,8 +4819,8 @@
           "variant_id": 68067822567467,
           "sku": "GDF-PV27-CALAFATE-C3-38",
           "talle": "38 / Azul",
-          "precio": 119900.0,
-          "precio_tachado": null,
+          "precio": 91124.0,
+          "precio_tachado": 119900.0,
           "disponible": true,
           "imagen": null
         },
@@ -4828,8 +4828,8 @@
           "variant_id": 68067822600235,
           "sku": "GDF-PV27-CALAFATE-C3-39",
           "talle": "39 / Azul",
-          "precio": 119900.0,
-          "precio_tachado": null,
+          "precio": 91124.0,
+          "precio_tachado": 119900.0,
           "disponible": true,
           "imagen": null
         },
@@ -4837,8 +4837,8 @@
           "variant_id": 68067822633003,
           "sku": "GDF-PV27-CALAFATE-C3-40",
           "talle": "40 / Azul",
-          "precio": 119900.0,
-          "precio_tachado": null,
+          "precio": 91124.0,
+          "precio_tachado": 119900.0,
           "disponible": false,
           "imagen": null
         }
@@ -4881,8 +4881,8 @@
           "variant_id": 68067724689451,
           "sku": "GDF-PV27-CALAFATE-C2-35",
           "talle": "35 / Marrón",
-          "precio": 119900.0,
-          "precio_tachado": null,
+          "precio": 91124.0,
+          "precio_tachado": 119900.0,
           "disponible": true,
           "imagen": null
         },
@@ -4890,8 +4890,8 @@
           "variant_id": 68067763191851,
           "sku": "GDF-PV27-CALAFATE-C2-36",
           "talle": "36 / Marrón",
-          "precio": 119900.0,
-          "precio_tachado": null,
+          "precio": 91124.0,
+          "precio_tachado": 119900.0,
           "disponible": true,
           "imagen": null
         },
@@ -4899,8 +4899,8 @@
           "variant_id": 68067763224619,
           "sku": "GDF-PV27-CALAFATE-C2-37",
           "talle": "37 / Marrón",
-          "precio": 119900.0,
-          "precio_tachado": null,
+          "precio": 91124.0,
+          "precio_tachado": 119900.0,
           "disponible": true,
           "imagen": null
         },
@@ -4908,8 +4908,8 @@
           "variant_id": 68067763257387,
           "sku": "GDF-PV27-CALAFATE-C2-38",
           "talle": "38 / Marrón",
-          "precio": 119900.0,
-          "precio_tachado": null,
+          "precio": 91124.0,
+          "precio_tachado": 119900.0,
           "disponible": true,
           "imagen": null
         },
@@ -4917,8 +4917,8 @@
           "variant_id": 68067763290155,
           "sku": "GDF-PV27-CALAFATE-C2-39",
           "talle": "39 / Marrón",
-          "precio": 119900.0,
-          "precio_tachado": null,
+          "precio": 91124.0,
+          "precio_tachado": 119900.0,
           "disponible": true,
           "imagen": null
         },
@@ -4926,8 +4926,8 @@
           "variant_id": 68067763322923,
           "sku": "GDF-PV27-CALAFATE-C2-40",
           "talle": "40 / Marrón",
-          "precio": 119900.0,
-          "precio_tachado": null,
+          "precio": 91124.0,
+          "precio_tachado": 119900.0,
           "disponible": true,
           "imagen": null
         }
@@ -6316,8 +6316,8 @@
           "variant_id": 68037850300459,
           "sku": "GDF-PV27-ESMERALDA-C37-35",
           "talle": "35 / Beige",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -6325,8 +6325,8 @@
           "variant_id": 68037873205291,
           "sku": "GDF-PV27-ESMERALDA-C37-36",
           "talle": "36 / Beige",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -6334,8 +6334,8 @@
           "variant_id": 68037873238059,
           "sku": "GDF-PV27-ESMERALDA-C37-37",
           "talle": "37 / Beige",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -6343,8 +6343,8 @@
           "variant_id": 68037873270827,
           "sku": "GDF-PV27-ESMERALDA-C37-38",
           "talle": "38 / Beige",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -6352,8 +6352,8 @@
           "variant_id": 68037873303595,
           "sku": "GDF-PV27-ESMERALDA-C37-39",
           "talle": "39 / Beige",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -6361,8 +6361,8 @@
           "variant_id": 68037873336363,
           "sku": "GDF-PV27-ESMERALDA-C37-40",
           "talle": "40 / Beige",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         }
@@ -7024,8 +7024,8 @@
           "variant_id": 67981033898027,
           "sku": "GDF-PV27-SENDA-C3-35",
           "talle": "35 / Beige",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 68324.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         },
@@ -7033,8 +7033,8 @@
           "variant_id": 67981484654635,
           "sku": "GDF-PV27-SENDA-C3-36",
           "talle": "36 / Beige",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 68324.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         },
@@ -7042,8 +7042,8 @@
           "variant_id": 67981484687403,
           "sku": "GDF-PV27-SENDA-C3-37",
           "talle": "37 / Beige",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 68324.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         },
@@ -7051,8 +7051,8 @@
           "variant_id": 67981484720171,
           "sku": "GDF-PV27-SENDA-C3-38",
           "talle": "38 / Beige",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 68324.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         },
@@ -7060,8 +7060,8 @@
           "variant_id": 67981484752939,
           "sku": "GDF-PV27-SENDA-C3-39",
           "talle": "39 / Beige",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 68324.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         },
@@ -7069,8 +7069,8 @@
           "variant_id": 67981484785707,
           "sku": "GDF-PV27-SENDA-C3-40",
           "talle": "40 / Beige",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 68324.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         }
@@ -7290,8 +7290,8 @@
           "variant_id": 67798261596203,
           "sku": "GDF-PV27-RISCO-C3-35",
           "talle": "35 / Dorado",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         },
@@ -7299,8 +7299,8 @@
           "variant_id": 67798266216491,
           "sku": "GDF-PV27-RISCO-C3-36",
           "talle": "36 / Dorado",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         },
@@ -7308,8 +7308,8 @@
           "variant_id": 67798266249259,
           "sku": "GDF-PV27-RISCO-C3-37",
           "talle": "37 / Dorado",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         },
@@ -7317,8 +7317,8 @@
           "variant_id": 67798266282027,
           "sku": "GDF-PV27-RISCO-C3-38",
           "talle": "38 / Dorado",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         },
@@ -7326,8 +7326,8 @@
           "variant_id": 67798266314795,
           "sku": "GDF-PV27-RISCO-C3-39",
           "talle": "39 / Dorado",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         },
@@ -7335,8 +7335,8 @@
           "variant_id": 67798266347563,
           "sku": "GDF-PV27-RISCO-C3-40",
           "talle": "40 / Dorado",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         }
@@ -7380,8 +7380,8 @@
           "variant_id": 67798234234923,
           "sku": "GDF-PV27-RISCO-C2-35",
           "talle": "35 / Beige",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         },
@@ -7389,8 +7389,8 @@
           "variant_id": 67798235414571,
           "sku": "GDF-PV27-RISCO-C2-36",
           "talle": "36 / Beige",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         },
@@ -7398,8 +7398,8 @@
           "variant_id": 67798235447339,
           "sku": "GDF-PV27-RISCO-C2-37",
           "talle": "37 / Beige",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         },
@@ -7407,8 +7407,8 @@
           "variant_id": 67798235480107,
           "sku": "GDF-PV27-RISCO-C2-38",
           "talle": "38 / Beige",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         },
@@ -7416,8 +7416,8 @@
           "variant_id": 67798235512875,
           "sku": "GDF-PV27-RISCO-C2-39",
           "talle": "39 / Beige",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         },
@@ -7425,8 +7425,8 @@
           "variant_id": 67798235545643,
           "sku": "GDF-PV27-RISCO-C2-40",
           "talle": "40 / Beige",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         }
@@ -7648,8 +7648,8 @@
           "variant_id": 67798057353259,
           "sku": "GDF-PV27-COIRON-C2-35",
           "talle": "35 / Dorado",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         },
@@ -7657,8 +7657,8 @@
           "variant_id": 67798057386027,
           "sku": "GDF-PV27-COIRON-C2-36",
           "talle": "36 / Dorado",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         },
@@ -7666,8 +7666,8 @@
           "variant_id": 67798057418795,
           "sku": "GDF-PV27-COIRON-C2-37",
           "talle": "37 / Dorado",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         },
@@ -7675,8 +7675,8 @@
           "variant_id": 67798057451563,
           "sku": "GDF-PV27-COIRON-C2-38",
           "talle": "38 / Dorado",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         },
@@ -7684,8 +7684,8 @@
           "variant_id": 67798057484331,
           "sku": "GDF-PV27-COIRON-C2-39",
           "talle": "39 / Dorado",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         },
@@ -7693,8 +7693,8 @@
           "variant_id": 67798057517099,
           "sku": "GDF-PV27-COIRON-C2-40",
           "talle": "40 / Dorado",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         }
@@ -7828,8 +7828,8 @@
           "variant_id": 67797909405739,
           "sku": "GDF-PV27-CLARO-C1-35",
           "talle": "35 / Negro",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         },
@@ -7837,8 +7837,8 @@
           "variant_id": 67797909438507,
           "sku": "GDF-PV27-CLARO-C1-36",
           "talle": "36 / Negro",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         },
@@ -7846,8 +7846,8 @@
           "variant_id": 67797909471275,
           "sku": "GDF-PV27-CLARO-C1-37",
           "talle": "37 / Negro",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         },
@@ -7855,8 +7855,8 @@
           "variant_id": 67797909504043,
           "sku": "GDF-PV27-CLARO-C1-38",
           "talle": "38 / Negro",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         },
@@ -7864,8 +7864,8 @@
           "variant_id": 67797909536811,
           "sku": "GDF-PV27-CLARO-C1-39",
           "talle": "39 / Negro",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         },
@@ -7873,8 +7873,8 @@
           "variant_id": 67797909569579,
           "sku": "GDF-PV27-CLARO-C1-40",
           "talle": "40 / Negro",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         }
@@ -8005,8 +8005,8 @@
           "variant_id": 67797774008363,
           "sku": "GDF-PV27-ALISO-C4-35",
           "talle": "35 / Marrón",
-          "precio": 69900.0,
-          "precio_tachado": null,
+          "precio": 53124.0,
+          "precio_tachado": 69900.0,
           "disponible": true,
           "imagen": null
         },
@@ -8014,8 +8014,8 @@
           "variant_id": 67797838102571,
           "sku": "GDF-PV27-ALISO-C4-36",
           "talle": "36 / Marrón",
-          "precio": 69900.0,
-          "precio_tachado": null,
+          "precio": 53124.0,
+          "precio_tachado": 69900.0,
           "disponible": true,
           "imagen": null
         },
@@ -8023,8 +8023,8 @@
           "variant_id": 67797838135339,
           "sku": "GDF-PV27-ALISO-C4-37",
           "talle": "37 / Marrón",
-          "precio": 69900.0,
-          "precio_tachado": null,
+          "precio": 53124.0,
+          "precio_tachado": 69900.0,
           "disponible": true,
           "imagen": null
         },
@@ -8032,8 +8032,8 @@
           "variant_id": 67797838168107,
           "sku": "GDF-PV27-ALISO-C4-38",
           "talle": "38 / Marrón",
-          "precio": 69900.0,
-          "precio_tachado": null,
+          "precio": 53124.0,
+          "precio_tachado": 69900.0,
           "disponible": true,
           "imagen": null
         },
@@ -8041,8 +8041,8 @@
           "variant_id": 67797838200875,
           "sku": "GDF-PV27-ALISO-C4-39",
           "talle": "39 / Marrón",
-          "precio": 69900.0,
-          "precio_tachado": null,
+          "precio": 53124.0,
+          "precio_tachado": 69900.0,
           "disponible": true,
           "imagen": null
         },
@@ -8050,8 +8050,8 @@
           "variant_id": 67797838233643,
           "sku": "GDF-PV27-ALISO-C4-40",
           "talle": "40 / Marrón",
-          "precio": 69900.0,
-          "precio_tachado": null,
+          "precio": 53124.0,
+          "precio_tachado": 69900.0,
           "disponible": true,
           "imagen": null
         }
@@ -8183,8 +8183,8 @@
           "variant_id": 67797424013355,
           "sku": "GDF-PV27-ALISO-C2-35",
           "talle": "35 / Dorado",
-          "precio": 59900.0,
-          "precio_tachado": null,
+          "precio": 45524.0,
+          "precio_tachado": 59900.0,
           "disponible": true,
           "imagen": null
         },
@@ -8192,8 +8192,8 @@
           "variant_id": 67797437808683,
           "sku": "GDF-PV27-ALISO-C2-36",
           "talle": "36 / Dorado",
-          "precio": 59900.0,
-          "precio_tachado": null,
+          "precio": 45524.0,
+          "precio_tachado": 59900.0,
           "disponible": true,
           "imagen": null
         },
@@ -8201,8 +8201,8 @@
           "variant_id": 67797437841451,
           "sku": "GDF-PV27-ALISO-C2-37",
           "talle": "37 / Dorado",
-          "precio": 59900.0,
-          "precio_tachado": null,
+          "precio": 45524.0,
+          "precio_tachado": 59900.0,
           "disponible": true,
           "imagen": null
         },
@@ -8210,8 +8210,8 @@
           "variant_id": 67797437874219,
           "sku": "GDF-PV27-ALISO-C2-38",
           "talle": "38 / Dorado",
-          "precio": 59900.0,
-          "precio_tachado": null,
+          "precio": 45524.0,
+          "precio_tachado": 59900.0,
           "disponible": true,
           "imagen": null
         },
@@ -8219,8 +8219,8 @@
           "variant_id": 67797437906987,
           "sku": "GDF-PV27-ALISO-C2-39",
           "talle": "39 / Dorado",
-          "precio": 59900.0,
-          "precio_tachado": null,
+          "precio": 45524.0,
+          "precio_tachado": 59900.0,
           "disponible": true,
           "imagen": null
         },
@@ -8228,8 +8228,8 @@
           "variant_id": 67797437939755,
           "sku": "GDF-PV27-ALISO-C2-40",
           "talle": "40 / Dorado",
-          "precio": 59900.0,
-          "precio_tachado": null,
+          "precio": 45524.0,
+          "precio_tachado": 59900.0,
           "disponible": true,
           "imagen": null
         }
@@ -8535,8 +8535,8 @@
           "variant_id": 67796982857771,
           "sku": "GDF-PV27-PIDEN-C27-35",
           "talle": "35 / Marrón",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 68324.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         },
@@ -8544,8 +8544,8 @@
           "variant_id": 67796982890539,
           "sku": "GDF-PV27-PIDEN-C27-36",
           "talle": "36 / Marrón",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 68324.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         },
@@ -8553,8 +8553,8 @@
           "variant_id": 67796982923307,
           "sku": "GDF-PV27-PIDEN-C27-37",
           "talle": "37 / Marrón",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 68324.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         },
@@ -8562,8 +8562,8 @@
           "variant_id": 67796982956075,
           "sku": "GDF-PV27-PIDEN-C27-38",
           "talle": "38 / Marrón",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 68324.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         },
@@ -8571,8 +8571,8 @@
           "variant_id": 67796982988843,
           "sku": "GDF-PV27-PIDEN-C27-39",
           "talle": "39 / Marrón",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 68324.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         },
@@ -8580,8 +8580,8 @@
           "variant_id": 67796983021611,
           "sku": "GDF-PV27-PIDEN-C27-40",
           "talle": "40 / Marrón",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 68324.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         }
@@ -9068,8 +9068,8 @@
           "variant_id": 67782609207339,
           "sku": "GDF-PV27-SALTEADOR-C30-35",
           "talle": "35 / Beige",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -9077,8 +9077,8 @@
           "variant_id": 67782613860395,
           "sku": "GDF-PV27-SALTEADOR-C30-36",
           "talle": "36 / Beige",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -9086,8 +9086,8 @@
           "variant_id": 67782613893163,
           "sku": "GDF-PV27-SALTEADOR-C30-37",
           "talle": "37 / Beige",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -9095,8 +9095,8 @@
           "variant_id": 67782613925931,
           "sku": "GDF-PV27-SALTEADOR-C30-38",
           "talle": "38 / Beige",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -9104,8 +9104,8 @@
           "variant_id": 67782613958699,
           "sku": "GDF-PV27-SALTEADOR-C30-39",
           "talle": "39 / Beige",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -9113,8 +9113,8 @@
           "variant_id": 67782613991467,
           "sku": "GDF-PV27-SALTEADOR-C30-40",
           "talle": "40 / Beige",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         }
@@ -9246,8 +9246,8 @@
           "variant_id": 67782521487403,
           "sku": "GDF-PV27-SALTEADOR-C28-35",
           "talle": "35 / Negro",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -9255,8 +9255,8 @@
           "variant_id": 67782524567595,
           "sku": "GDF-PV27-SALTEADOR-C28-36",
           "talle": "36 / Negro",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -9264,8 +9264,8 @@
           "variant_id": 67782524600363,
           "sku": "GDF-PV27-SALTEADOR-C28-37",
           "talle": "37 / Negro",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -9273,8 +9273,8 @@
           "variant_id": 67782524633131,
           "sku": "GDF-PV27-SALTEADOR-C28-38",
           "talle": "38 / Negro",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -9282,8 +9282,8 @@
           "variant_id": 67782524665899,
           "sku": "GDF-PV27-SALTEADOR-C28-39",
           "talle": "39 / Negro",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -9291,8 +9291,8 @@
           "variant_id": 67782524698667,
           "sku": "GDF-PV27-SALTEADOR-C28-40",
           "talle": "40 / Negro",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         }
@@ -9956,8 +9956,8 @@
           "variant_id": 45378099347499,
           "sku": "GDF-PV27-ASTRA-C2-35",
           "talle": "35 / Beige",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -9965,8 +9965,8 @@
           "variant_id": 45378128117803,
           "sku": "GDF-PV27-ASTRA-C2-36",
           "talle": "36 / Beige",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -9974,8 +9974,8 @@
           "variant_id": 45378128150571,
           "sku": "GDF-PV27-ASTRA-C2-37",
           "talle": "37 / Beige",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -9983,8 +9983,8 @@
           "variant_id": 45378128183339,
           "sku": "GDF-PV27-ASTRA-C2-38",
           "talle": "38 / Beige",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -9992,8 +9992,8 @@
           "variant_id": 45378128216107,
           "sku": "GDF-PV27-ASTRA-C2-39",
           "talle": "39 / Beige",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -10001,8 +10001,8 @@
           "variant_id": 45378128248875,
           "sku": "GDF-PV27-ASTRA-C2-40",
           "talle": "40 / Beige",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         }
@@ -10045,8 +10045,8 @@
           "variant_id": 45378035777579,
           "sku": "GDF-PV27-ASTRA-C1-35",
           "talle": "35 / Negro",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -10054,8 +10054,8 @@
           "variant_id": 45378035810347,
           "sku": "GDF-PV27-ASTRA-C1-36",
           "talle": "36 / Negro",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -10063,8 +10063,8 @@
           "variant_id": 45378035843115,
           "sku": "GDF-PV27-ASTRA-C1-37",
           "talle": "37 / Negro",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -10072,8 +10072,8 @@
           "variant_id": 45378035875883,
           "sku": "GDF-PV27-ASTRA-C1-38",
           "talle": "38 / Negro",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -10081,8 +10081,8 @@
           "variant_id": 45378035908651,
           "sku": "GDF-PV27-ASTRA-C1-39",
           "talle": "39 / Negro",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -10090,8 +10090,8 @@
           "variant_id": 45378035941419,
           "sku": "GDF-PV27-ASTRA-C1-40",
           "talle": "40 / Negro",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         }
@@ -10133,8 +10133,8 @@
           "variant_id": 45377971322923,
           "sku": "GDF-PV27-NEVADO-C2-35",
           "talle": "35 / Dorado",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 68324.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         },
@@ -10142,8 +10142,8 @@
           "variant_id": 45377990033451,
           "sku": "GDF-PV27-NEVADO-C2-36",
           "talle": "36 / Dorado",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 68324.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         },
@@ -10151,8 +10151,8 @@
           "variant_id": 45377990066219,
           "sku": "GDF-PV27-NEVADO-C2-37",
           "talle": "37 / Dorado",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 68324.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         },
@@ -10160,8 +10160,8 @@
           "variant_id": 45377990098987,
           "sku": "GDF-PV27-NEVADO-C2-38",
           "talle": "38 / Dorado",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 68324.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         },
@@ -10169,8 +10169,8 @@
           "variant_id": 45377990131755,
           "sku": "GDF-PV27-NEVADO-C2-39",
           "talle": "39 / Dorado",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 68324.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         },
@@ -10178,8 +10178,8 @@
           "variant_id": 45377990164523,
           "sku": "GDF-PV27-NEVADO-C2-40",
           "talle": "40 / Dorado",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 68324.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         }
@@ -10221,8 +10221,8 @@
           "variant_id": 45377882980395,
           "sku": "GDF-PV27-NEVADO-C1-35",
           "talle": "35 / Negro",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 68324.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         },
@@ -10230,8 +10230,8 @@
           "variant_id": 45377883013163,
           "sku": "GDF-PV27-NEVADO-C1-36",
           "talle": "36 / Negro",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 68324.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         },
@@ -10239,8 +10239,8 @@
           "variant_id": 45377883045931,
           "sku": "GDF-PV27-NEVADO-C1-37",
           "talle": "37 / Negro",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 68324.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         },
@@ -10248,8 +10248,8 @@
           "variant_id": 45377883078699,
           "sku": "GDF-PV27-NEVADO-C1-38",
           "talle": "38 / Negro",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 68324.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         },
@@ -10257,8 +10257,8 @@
           "variant_id": 45377883111467,
           "sku": "GDF-PV27-NEVADO-C1-39",
           "talle": "39 / Negro",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 68324.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         },
@@ -10266,8 +10266,8 @@
           "variant_id": 45377883144235,
           "sku": "GDF-PV27-NEVADO-C1-40",
           "talle": "40 / Negro",
-          "precio": 89900.0,
-          "precio_tachado": null,
+          "precio": 68324.0,
+          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         }
@@ -10309,8 +10309,8 @@
           "variant_id": 45377689681963,
           "sku": "GDF-PV27-LITORAL-C2-35",
           "talle": "35 / Dorado",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": false,
           "imagen": null
         },
@@ -10318,8 +10318,8 @@
           "variant_id": 45377716125739,
           "sku": "GDF-PV27-LITORAL-C2-36",
           "talle": "36 / Dorado",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         },
@@ -10327,8 +10327,8 @@
           "variant_id": 45377716158507,
           "sku": "GDF-PV27-LITORAL-C2-37",
           "talle": "37 / Dorado",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         },
@@ -10336,8 +10336,8 @@
           "variant_id": 45377716191275,
           "sku": "GDF-PV27-LITORAL-C2-38",
           "talle": "38 / Dorado",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         },
@@ -10345,8 +10345,8 @@
           "variant_id": 45377716224043,
           "sku": "GDF-PV27-LITORAL-C2-39",
           "talle": "39 / Dorado",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         },
@@ -10354,8 +10354,8 @@
           "variant_id": 45377716256811,
           "sku": "GDF-PV27-LITORAL-C2-40",
           "talle": "40 / Dorado",
-          "precio": 79900.0,
-          "precio_tachado": null,
+          "precio": 60724.0,
+          "precio_tachado": 79900.0,
           "disponible": true,
           "imagen": null
         }
@@ -11816,8 +11816,8 @@
           "variant_id": 45265449091115,
           "sku": "GDF-PV27-PARINA-C23-35",
           "talle": "35 / Dorado",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -11825,8 +11825,8 @@
           "variant_id": 45265455218731,
           "sku": "GDF-PV27-PARINA-C23-36",
           "talle": "36 / Dorado",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -11834,8 +11834,8 @@
           "variant_id": 45265455251499,
           "sku": "GDF-PV27-PARINA-C23-37",
           "talle": "37 / Dorado",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -11843,8 +11843,8 @@
           "variant_id": 45265455284267,
           "sku": "GDF-PV27-PARINA-C23-38",
           "talle": "38 / Dorado",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -11852,8 +11852,8 @@
           "variant_id": 45265455317035,
           "sku": "GDF-PV27-PARINA-C23-39",
           "talle": "39 / Dorado",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -11861,8 +11861,8 @@
           "variant_id": 45265455349803,
           "sku": "GDF-PV27-PARINA-C23-40",
           "talle": "40 / Dorado",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         }
@@ -12526,8 +12526,8 @@
           "variant_id": 45264936402987,
           "sku": "GDF-PV27-SOLAR-C2-35",
           "talle": "35 / Marrón",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -12535,8 +12535,8 @@
           "variant_id": 45264948166699,
           "sku": "GDF-PV27-SOLAR-C2-36",
           "talle": "36 / Marrón",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -12544,8 +12544,8 @@
           "variant_id": 45264948199467,
           "sku": "GDF-PV27-SOLAR-C2-37",
           "talle": "37 / Marrón",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -12553,8 +12553,8 @@
           "variant_id": 45264948232235,
           "sku": "GDF-PV27-SOLAR-C2-38",
           "talle": "38 / Marrón",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -12562,8 +12562,8 @@
           "variant_id": 45264948265003,
           "sku": "GDF-PV27-SOLAR-C2-39",
           "talle": "39 / Marrón",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         },
@@ -12571,8 +12571,8 @@
           "variant_id": 45264948297771,
           "sku": "GDF-PV27-SOLAR-C2-40",
           "talle": "40 / Marrón",
-          "precio": 99900.0,
-          "precio_tachado": null,
+          "precio": 75924.0,
+          "precio_tachado": 99900.0,
           "disponible": true,
           "imagen": null
         }
