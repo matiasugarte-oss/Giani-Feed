@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-19T10:44:40.725646+00:00",
-  "total": 406,
+  "generado": "2026-12-19T15:53:28.899928+00:00",
+  "total": 405,
   "productos": [
     {
       "product_id": 8091034910763,
@@ -8185,7 +8185,7 @@
           "talle": "35 / Dorado",
           "precio": 45524.0,
           "precio_tachado": 59900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -10885,94 +10885,6 @@
           "talle": "40 / gris",
           "precio": 64950.0,
           "precio_tachado": 129900.0,
-          "disponible": true,
-          "imagen": null
-        }
-      ]
-    },
-    {
-      "product_id": 8106192011307,
-      "handle": "zapato-mujer-nandu-celeste",
-      "url": "https://gianidafirenze.cl/products/zapato-mujer-nandu-celeste",
-      "nombre": "Zapato Mujer / Nandu Celeste",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "ZAPATOS",
-      "descripcion": "Pensado para sumar una pincelada de frescura y originalidad a tus atuendos cotidianos, este zapato destalonado de cuero para mujer destaca por su delicado tono celeste y su estilizada forma en punta. Su práctico diseño de calce slip on y su interior revestido en suave cuero natural entregan un contacto directo agradable y fresco, ideal para transitar los días de calor con total comodidad.\n\nSu base cuenta con suela de goma flexible y un taco de madera de 3,5 cm pintado a mano, brindando un apoyo estable y firme para tus caminatas diarias. Un calzado femenino de cuero elaborado artesanalmente en Chile, perfecto para aportar color y distinción suave a tu vestuario de Primavera-Verano.",
-      "caracteristicas": {
-        "Nombre": "Nandu C38",
-        "Color": "Celeste",
-        "Capellada (material exterior)": "Cuero",
-        "Forro (material interior)": "Cuero",
-        "Plantilla": "Cuero",
-        "Suela": "Goma",
-        "Taco": "Madera pintado a mano",
-        "Altura taco": "3,5 cm",
-        "Punta": "En punta",
-        "Horma": "Normal",
-        "Cierre": "Slip on",
-        "Altura": "Bajo el tobillo Zapato",
-        "Procedencia": "Hecho en Chile",
-        "Temporada": "Primavera Verano 2027"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-nandu-celeste-zapatos-giani-dafirenze-312589.jpg?v=1789431941",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-nandu-celeste-zapatos-giani-dafirenze-731192.jpg?v=1789431976",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-nandu-celeste-zapatos-giani-dafirenze-586519.jpg?v=1789431753",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-nandu-celeste-zapatos-giani-dafirenze-108782.jpg?v=1789431624",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-nandu-celeste-zapatos-giani-dafirenze-703309.jpg?v=1789431777"
-      ],
-      "variantes": [
-        {
-          "variant_id": 45351002079275,
-          "sku": "GDF-PV27-NANDU-C38-35",
-          "talle": "35 / Azul",
-          "precio": 62930.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 45351002570795,
-          "sku": "GDF-PV27-NANDU-C38-36",
-          "talle": "36 / Azul",
-          "precio": 62930.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 45351002603563,
-          "sku": "GDF-PV27-NANDU-C38-37",
-          "talle": "37 / Azul",
-          "precio": 62930.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 45351002636331,
-          "sku": "GDF-PV27-NANDU-C38-38",
-          "talle": "38 / Azul",
-          "precio": 62930.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 45351002669099,
-          "sku": "GDF-PV27-NANDU-C38-39",
-          "talle": "39 / Azul",
-          "precio": 62930.0,
-          "precio_tachado": 89900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 45351002701867,
-          "sku": "GDF-PV27-NANDU-C38-40",
-          "talle": "40 / Azul",
-          "precio": 62930.0,
-          "precio_tachado": 89900.0,
           "disponible": true,
           "imagen": null
         }
@@ -16412,7 +16324,7 @@
           "talle": "37 / Negro",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
