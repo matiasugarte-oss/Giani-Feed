@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-19T15:53:28.899928+00:00",
+  "generado": "2026-12-19T19:49:16.303297+00:00",
   "total": 405,
   "productos": [
     {
@@ -3221,7 +3221,7 @@
           "talle": "36 / Rojo",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -10497,7 +10497,7 @@
           "talle": "36 / Negro",
           "precio": 84915.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -12094,7 +12094,7 @@
           "talle": "36 / Azul",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -12174,7 +12174,7 @@
           "talle": "35 / Fucsia",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
