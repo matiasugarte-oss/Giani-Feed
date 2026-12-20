@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-20T14:30:11.098254+00:00",
-  "total": 405,
+  "generado": "2026-12-20T19:19:08.660952+00:00",
+  "total": 404,
   "productos": [
     {
       "product_id": 8091034910763,
@@ -2411,7 +2411,7 @@
           "talle": "37 / Marrón",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -4473,7 +4473,7 @@
           "talle": "39 / Beige",
           "precio": 119900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -9870,7 +9870,7 @@
           "talle": "35 / Negro",
           "precio": 62930.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -10620,94 +10620,6 @@
           "sku": "GDF-PV27-GUANAY-C31-40",
           "talle": "40 / Marrón",
           "precio": 99900.0,
-          "precio_tachado": null,
-          "disponible": true,
-          "imagen": null
-        }
-      ]
-    },
-    {
-      "product_id": 8113006903339,
-      "handle": "sandalia-mujer-halieto-beige",
-      "url": "https://gianidafirenze.cl/products/sandalia-mujer-halieto-beige",
-      "nombre": "Sandalia Mujer / Halieto Beige",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "SANDALIAS",
-      "descripcion": "Pensada para convertirse en un básico imprescindible del guardarropa, esta sandalia de cuero para mujer destaca por su neutro tono beige y su silueta suave de punta redonda. Su sistema de ajuste con elástico integrado asegura un calce firme que se adapta con soltura al empeine, mientras que la plantilla y el forro interior forrados íntegramente en cuero natural garantizan frescura y comodidad prolongada en los días de calor.\n\nLa suela de goma antiderrapante junto al taco de madera de 4 cm pintado a mano ofrecen la elevación perfecta para brindar una caminata estable, liviana y confortable. Un calzado femenino de cuero elaborado a mano en Chile con dedicación artesanal, idóneo para acompañar múltiples combinaciones de Primavera-Verano con sobriedad y estilo.\n\nTemp orada Primavera Verano 2027",
-      "caracteristicas": {
-        "Nombre": "Halieto C16",
-        "Color": "Beige",
-        "Capellada (material exterior)": "Cuero",
-        "Forro (material interior)": "Cuero",
-        "Plantilla": "Cuero",
-        "Suela": "Goma",
-        "Taco": "Madera pintado a mano",
-        "Altura taco": "4 cm",
-        "Punta": "Redonda",
-        "Horma": "Normal",
-        "Cierre": "Elástico",
-        "Altura": "Bajo el tobillo",
-        "Procedencia": "Hecho en Chile"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-halieto-beige-sandalias-giani-dafirenze-397359.jpg?v=1790031990",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-halieto-beige-sandalias-giani-dafirenze-672425.jpg?v=1790032042",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-halieto-beige-sandalias-giani-dafirenze-176370.jpg?v=1790032005",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-halieto-beige-sandalias-giani-dafirenze-397691.jpg?v=1790032113",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-halieto-beige-sandalias-giani-dafirenze-575591.jpg?v=1790032079",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-halieto-beige-sandalias-giani-dafirenze-106422.jpg?v=1790032068"
-      ],
-      "variantes": [
-        {
-          "variant_id": 45376679936043,
-          "sku": "GDF-PV27-HALIETO-C16-35",
-          "talle": "35 / Beige",
-          "precio": 89900.0,
-          "precio_tachado": null,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 45376687669291,
-          "sku": "GDF-PV27-HALIETO-C16-36",
-          "talle": "36 / Beige",
-          "precio": 89900.0,
-          "precio_tachado": null,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 45376687702059,
-          "sku": "GDF-PV27-HALIETO-C16-37",
-          "talle": "37 / Beige",
-          "precio": 89900.0,
-          "precio_tachado": null,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 45376687734827,
-          "sku": "GDF-PV27-HALIETO-C16-38",
-          "talle": "38 / Beige",
-          "precio": 89900.0,
-          "precio_tachado": null,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 45376687767595,
-          "sku": "GDF-PV27-HALIETO-C16-39",
-          "talle": "39 / Beige",
-          "precio": 89900.0,
-          "precio_tachado": null,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 45376687800363,
-          "sku": "GDF-PV27-HALIETO-C16-40",
-          "talle": "40 / Beige",
-          "precio": 89900.0,
           "precio_tachado": null,
           "disponible": true,
           "imagen": null
@@ -13362,7 +13274,7 @@
           "talle": "38 / Negro",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -14558,7 +14470,7 @@
           "talle": "37 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -17291,7 +17203,7 @@
           "talle": "36 / Marrón",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -28159,7 +28071,7 @@
           "talle": "39 / Negro",
           "precio": 71940.0,
           "precio_tachado": 119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
