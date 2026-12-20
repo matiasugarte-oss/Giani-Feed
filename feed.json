@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-20T08:05:13.384309+00:00",
+  "generado": "2026-12-20T14:30:11.098254+00:00",
   "total": 405,
   "productos": [
     {
@@ -8820,7 +8820,7 @@
           "talle": "37 / Celeste",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -14310,7 +14310,7 @@
           "talle": "39 / Marrón",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
