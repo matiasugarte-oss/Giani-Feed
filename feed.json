@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-20T23:31:02.588621+00:00",
-  "total": 404,
+  "generado": "2026-12-21T05:33:09.561723+00:00",
+  "total": 403,
   "productos": [
     {
       "product_id": 8091034910763,
@@ -3799,92 +3799,6 @@
       ]
     },
     {
-      "product_id": 7265734131755,
-      "handle": "zapatilla-hombre-prat-beige",
-      "url": "https://gianidafirenze.cl/products/zapatilla-hombre-prat-beige",
-      "nombre": "Zapatilla Hombre / Prat Beige",
-      "marca": "Dafirenze",
-      "tipo_shopify": "ZAPATILLAS",
-      "descripcion": "DESCRIPCIÓN\n\nLas zapatillas Prat ofrecen un diseño actual y sencillo. Fabricados con atención al detalle, son ideales para hombres que buscan un calzado cómodo, funcional y con estilo.",
-      "caracteristicas": {
-        "Nombre del modelo": "Prat C1",
-        "Color": "Beige",
-        "Capellada (material exterior)": "Cuero",
-        "Forro (material interior)": "Cuero",
-        "Plantilla": "Cuero",
-        "Planta (suela)": "Goma",
-        "Cierre": "Cordón",
-        "Estilo": "Zapatilla",
-        "Procedencia": "Importado",
-        "Temporada": "Primavera - Verano 2025"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapatilla-hombre-prat-beige-zapatillas-dafirenze-902818.jpg?v=1725372608",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapatilla-hombre-prat-beige-zapatillas-dafirenze-935015.jpg?v=1727316462",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapatilla-hombre-prat-beige-zapatillas-dafirenze-170811.jpg?v=1727316499",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapatilla-hombre-prat-beige-zapatillas-dafirenze-364195.jpg?v=1727317352",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapatilla-hombre-prat-beige-zapatillas-dafirenze-400867.jpg?v=1727316640",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapatilla-hombre-prat-beige-zapatillas-dafirenze-298099.jpg?v=1727317342",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapatilla-hombre-prat-beige-zapatillas-dafirenze-572139.jpg?v=1725372351"
-      ],
-      "variantes": [
-        {
-          "variant_id": 43268150460459,
-          "sku": "DF-PV25-PRAT-C1-39",
-          "talle": "39 / beige",
-          "precio": 39995.0,
-          "precio_tachado": 79990.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268150493227,
-          "sku": "DF-PV25-PRAT-C1-40",
-          "talle": "40 / beige",
-          "precio": 39995.0,
-          "precio_tachado": 79990.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268150525995,
-          "sku": "DF-PV25-PRAT-C1-41",
-          "talle": "41 / beige",
-          "precio": 39995.0,
-          "precio_tachado": 79990.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268150558763,
-          "sku": "DF-PV25-PRAT-C1-42",
-          "talle": "42 / beige",
-          "precio": 39995.0,
-          "precio_tachado": 79990.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268150591531,
-          "sku": "DF-PV25-PRAT-C1-43",
-          "talle": "43 / beige",
-          "precio": 39995.0,
-          "precio_tachado": 79990.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268150624299,
-          "sku": "DF-PV25-PRAT-C1-44",
-          "talle": "44 / beige",
-          "precio": 39995.0,
-          "precio_tachado": 79990.0,
-          "disponible": true,
-          "imagen": null
-        }
-      ]
-    },
-    {
       "product_id": 15470095466539,
       "handle": "bolso-de-viaje-mujer-aitana-print",
       "url": "https://gianidafirenze.cl/products/bolso-de-viaje-mujer-aitana-print",
@@ -4197,7 +4111,7 @@
           "talle": "38 / Marrón",
           "precio": 109900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -4215,7 +4129,7 @@
           "talle": "40 / Marrón",
           "precio": 109900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -6857,7 +6771,7 @@
           "talle": "36 / Marrón",
           "precio": 79900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -11239,7 +11153,7 @@
           "talle": "40 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -13203,7 +13117,7 @@
           "talle": "40 / Amarillo",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -16749,7 +16663,7 @@
           "talle": "36 / Beige",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -17373,7 +17287,7 @@
           "talle": "35 / Marrón",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -20472,7 +20386,7 @@
           "talle": "39 / Beige",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -23309,7 +23223,7 @@
           "talle": "40 / Azul",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -26608,7 +26522,7 @@
           "talle": "36 / Marrón",
           "precio": 89940.0,
           "precio_tachado": 149900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
