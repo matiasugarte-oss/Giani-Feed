@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-23T13:42:51.418198+00:00",
+  "generado": "2026-12-23T19:57:35.742892+00:00",
   "total": 402,
   "productos": [
     {
@@ -2611,7 +2611,7 @@
           "talle": "36 / Marrón",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -3405,7 +3405,7 @@
           "talle": "37 / Rojo",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -5101,11 +5101,11 @@
         },
         {
           "variant_id": 68067126247467,
-          "sku": "GDF-PV27-CALAFATE-C1-400",
+          "sku": "GDF-PV27-CALAFATE-C1-40",
           "talle": "40 / Negro",
           "precio": 119900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -13139,7 +13139,7 @@
           "talle": "40 / Beige",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -15209,7 +15209,7 @@
           "talle": "38 / Negro",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -23686,7 +23686,7 @@
           "talle": "38 / Marrón",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
