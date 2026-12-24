@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-23T19:57:35.742892+00:00",
-  "total": 402,
+  "generado": "2026-12-24T00:18:47.045571+00:00",
+  "total": 400,
   "productos": [
     {
       "product_id": 8113006903339,
@@ -67,7 +67,7 @@
           "talle": "38 / Beige",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -11074,7 +11074,7 @@
           "talle": "35 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -11475,95 +11475,6 @@
           "precio": 69930.0,
           "precio_tachado": 99900.0,
           "disponible": false,
-          "imagen": null
-        }
-      ]
-    },
-    {
-      "product_id": 8106192502827,
-      "handle": "zapato-mujer-rauli-print-negro",
-      "url": "https://gianidafirenze.cl/products/zapato-mujer-rauli-print-negro",
-      "nombre": "Zapato Mujer / Rauli Print Negro",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "ZAPATOS",
-      "descripcion": "Diseñado para resolver la búsqueda de distinción y actitud en el vestuario diario, este zapato destalonado de cuero para mujer destaca por su llamativo acabado print negro confeccionado en cuero natural. Su diseño estilizado en punta incluye un práctico ajuste mediante hebilla, mientras que la plantilla y el forro interior en cuero garantizan un contacto fresco y cómodo para transitar los días de calor.\n\nLa suela de goma antiderrapante junto a un taco de madera de 3,5 cm pintado a mano ofrecen soporte, equilibrio y suavidad al caminar durante toda la jornada. Un calzado femenino de cuero elaborado artesanalmente en Chile, ideal para elevar conjuntos sencillos y aportar carácter a tu propuesta de Primavera-Verano.",
-      "caracteristicas": {
-        "Nombre": "Rauli C14",
-        "Color": "Print Negro",
-        "Capellada (material exterior)": "Cuero",
-        "Forro (material interior)": "Cuero",
-        "Plantilla": "Cuero",
-        "Suela": "Goma",
-        "Taco": "Madera pintado a mano",
-        "Altura taco": "3,5 cm",
-        "Punta": "En punta",
-        "Horma": "Normal",
-        "Cierre": "Hebilla",
-        "Altura": "Bajo el tobillo Zapato",
-        "Procedencia": "Hecho en Chile",
-        "Temporada": "Primavera Verano 2027"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-rauli-print-negro-zapatos-giani-dafirenze-724556.jpg?v=1789431613",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-rauli-print-negro-zapatos-giani-dafirenze-509754.jpg?v=1789431787",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-rauli-print-negro-zapatos-giani-dafirenze-962578.jpg?v=1789431733",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-rauli-print-negro-zapatos-giani-dafirenze-111747.jpg?v=1790015577",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-rauli-print-negro-zapatos-giani-dafirenze-196078.jpg?v=1790015588",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-rauli-print-negro-zapatos-giani-dafirenze-736249.jpg?v=1789431935"
-      ],
-      "variantes": [
-        {
-          "variant_id": 45351005814827,
-          "sku": "GDF-PV27-RAULI-C14-35",
-          "talle": "35 / Negro",
-          "precio": 69930.0,
-          "precio_tachado": 99900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 45351008305195,
-          "sku": "GDF-PV27-RAULI-C14-36",
-          "talle": "36 / Negro",
-          "precio": 69930.0,
-          "precio_tachado": 99900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 45351008337963,
-          "sku": "GDF-PV27-RAULI-C14-37",
-          "talle": "37 / Negro",
-          "precio": 69930.0,
-          "precio_tachado": 99900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 45351008370731,
-          "sku": "GDF-PV27-RAULI-C14-38",
-          "talle": "38 / Negro",
-          "precio": 69930.0,
-          "precio_tachado": 99900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 45351008403499,
-          "sku": "GDF-PV27-RAULI-C14-39",
-          "talle": "39 / Negro",
-          "precio": 69930.0,
-          "precio_tachado": 99900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 45351008436267,
-          "sku": "GDF-PV27-RAULI-C14-40",
-          "talle": "40 / Negro",
-          "precio": 69930.0,
-          "precio_tachado": 99900.0,
-          "disponible": true,
           "imagen": null
         }
       ]
@@ -12178,7 +12089,7 @@
           "talle": "39 / Fucsia",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -14107,7 +14018,7 @@
           "talle": "39 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -14247,7 +14158,7 @@
           "talle": "39 / Marrón",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -15130,7 +15041,7 @@
           "talle": "39 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -17621,7 +17532,7 @@
           "talle": "40 / Negro",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -17692,7 +17603,7 @@
           "talle": "38 / Marrón",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -31397,92 +31308,6 @@
           "precio": 47994.0,
           "precio_tachado": 79990.0,
           "disponible": true,
-          "imagen": null
-        }
-      ]
-    },
-    {
-      "product_id": 7265727774763,
-      "handle": "zapatilla-hombre-lilo-negro",
-      "url": "https://gianidafirenze.cl/products/zapatilla-hombre-lilo-negro",
-      "nombre": "Zapatilla Hombre / Lilo Negro",
-      "marca": "Dafirenze",
-      "tipo_shopify": "ZAPATILLAS",
-      "descripcion": "DESCRIPCIÓN\n\nLas zapatillas Lilo son ideales para quienes valoran la sencillez con un toque de distinción. Hechos a mano con cuero suave, son cómodos y se adaptan fácilmente a looks tanto formales como casuales.",
-      "caracteristicas": {
-        "Nombre del modelo": "Lilo C2",
-        "Color": "Negro",
-        "Capellada (material exterior)": "Cuero",
-        "Forro (material interior)": "Cuero",
-        "Plantilla": "Cuero",
-        "Planta (suela)": "Goma",
-        "Cierre": "Cordón",
-        "Estilo": "Zapatilla",
-        "Procedencia": "Importado",
-        "Temporada": "Primavera - Verano 2025"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapatilla-hombre-lilo-negro-zapatillas-dafirenze-375926.jpg?v=1725372540",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapatilla-hombre-lilo-negro-zapatillas-dafirenze-871037.jpg?v=1727317096",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapatilla-hombre-lilo-negro-zapatillas-dafirenze-356435.jpg?v=1727316194",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapatilla-hombre-lilo-negro-zapatillas-dafirenze-781333.jpg?v=1727316836",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapatilla-hombre-lilo-negro-zapatillas-dafirenze-643067.jpg?v=1727317376",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapatilla-hombre-lilo-negro-zapatillas-dafirenze-587873.jpg?v=1727316841",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapatilla-hombre-lilo-negro-zapatillas-dafirenze-500110.jpg?v=1725372159"
-      ],
-      "variantes": [
-        {
-          "variant_id": 43268150657067,
-          "sku": "DF-PV25-LILO-C2-39",
-          "talle": "39 / negro",
-          "precio": 39995.0,
-          "precio_tachado": 79990.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268150689835,
-          "sku": "DF-PV25-LILO-C2-40",
-          "talle": "40 / negro",
-          "precio": 39995.0,
-          "precio_tachado": 79990.0,
-          "disponible": true,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268150722603,
-          "sku": "DF-PV25-LILO-C2-41",
-          "talle": "41 / negro",
-          "precio": 39995.0,
-          "precio_tachado": 79990.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268150755371,
-          "sku": "DF-PV25-LILO-C2-42",
-          "talle": "42 / negro",
-          "precio": 39995.0,
-          "precio_tachado": 79990.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268150788139,
-          "sku": "DF-PV25-LILO-C2-43",
-          "talle": "43 / negro",
-          "precio": 39995.0,
-          "precio_tachado": 79990.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43268150820907,
-          "sku": "DF-PV25-LILO-C2-44",
-          "talle": "44 / negro",
-          "precio": 39995.0,
-          "precio_tachado": 79990.0,
-          "disponible": false,
           "imagen": null
         }
       ]
