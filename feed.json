@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-24T15:41:26.750764+00:00",
+  "generado": "2026-12-24T21:16:53.890433+00:00",
   "total": 400,
   "productos": [
     {
@@ -5060,7 +5060,7 @@
           "talle": "35 / Negro",
           "precio": 91124.0,
           "precio_tachado": 119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -7615,7 +7615,7 @@
           "talle": "35 / Negro",
           "precio": 60724.0,
           "precio_tachado": 79900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -8418,7 +8418,7 @@
           "talle": "35 / Beige",
           "precio": 75924.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -8454,7 +8454,7 @@
           "talle": "39 / Beige",
           "precio": 75924.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -11198,7 +11198,7 @@
           "talle": "39 / Fucsia",
           "precio": 68324.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -11876,7 +11876,7 @@
           "talle": "35 / Marrón",
           "precio": 75924.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -13272,7 +13272,7 @@
           "talle": "35 / Beige",
           "precio": 75924.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -13744,7 +13744,7 @@
           "talle": "38 / Negro",
           "precio": 68324.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -14953,7 +14953,7 @@
           "talle": "39 / Negro",
           "precio": 68324.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -17443,7 +17443,7 @@
           "talle": "40 / Marrón",
           "precio": 75924.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -18742,7 +18742,7 @@
           "talle": "35 / Marrón",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -20567,7 +20567,7 @@
           "talle": "36 / Azul",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -24280,7 +24280,7 @@
           "talle": "36 / Marrón",
           "precio": 77940.0,
           "precio_tachado": 129900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
