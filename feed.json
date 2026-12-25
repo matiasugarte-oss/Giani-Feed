@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-25T16:33:09.444417+00:00",
-  "total": 400,
+  "generado": "2026-12-25T21:56:55.381798+00:00",
+  "total": 399,
   "productos": [
     {
       "product_id": 8113006903339,
@@ -267,7 +267,7 @@
           "talle": "37 / Beige",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -4304,7 +4304,7 @@
           "talle": "40 / Marrón",
           "precio": 83524.0,
           "precio_tachado": 109900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -5800,94 +5800,6 @@
           "variant_id": 68038614614059,
           "sku": "GDF-PV27-QUILACO-C8-40",
           "talle": "40 / Negro",
-          "precio": 75924.0,
-          "precio_tachado": 99900.0,
-          "disponible": true,
-          "imagen": null
-        }
-      ]
-    },
-    {
-      "product_id": 15451693809707,
-      "handle": "sandalia-mujer-quilaco-beige",
-      "url": "https://gianidafirenze.cl/products/sandalia-mujer-quilaco-beige",
-      "nombre": "Sandalia Mujer / Quilaco Beige",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "SANDALIAS",
-      "descripcion": "Pensada para estilizar la silueta con un toque moderno y atemporal, esta sandalia de cuero para mujer destaca por su suave tono beige, su distintiva punta cuadrada y un práctico cierre que garantiza un calce cómodo y rápido. De diseño bajo el tobillo, incorpora forro y plantilla en cuero natural que aseguran óptima respirabilidad, suavidad al contacto y confort durante toda la jornada.\n\nSu base se eleva sobre un estilizado taco de madera de 6 cm pintado a mano, acompañado por una suela de goma antiderrapante que brinda firmeza, estabilidad y un sello artesanal inconfundible. Un calzado femenino de cuero elaborado a mano en Chile, perfecto para combinar con tonos neutros, vestidos fluídos y atuendos formales en la temporada Primavera-Verano.\n\nTemp orada Primavera Verano 2027",
-      "caracteristicas": {
-        "Nombre": "Quilaco C9",
-        "Color": "Beige",
-        "Capellada (material exterior)": "Cuero",
-        "Forro (material interior)": "Cuero",
-        "Plantilla": "Cuero",
-        "Suela": "Goma",
-        "Taco": "Madera pintado a mano",
-        "Altura taco": "6 cm",
-        "Punta": "Cuadrada",
-        "Horma": "Normal",
-        "Cierre": "Cierre",
-        "Altura": "Bajo el tobillo",
-        "Estilo": "Sandalia",
-        "Procedencia": "Hecho en Chile"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-quilaco-beige-sandalias-giani-dafirenze-870904.jpg?v=1793121875",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-quilaco-beige-sandalias-giani-dafirenze-787931.jpg?v=1793121496",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-quilaco-beige-sandalias-giani-dafirenze-537032.jpg?v=1793121782",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-quilaco-beige-sandalias-giani-dafirenze-614932.jpg?v=1793121808",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-quilaco-beige-sandalias-giani-dafirenze-909486.jpg?v=1793121779"
-      ],
-      "variantes": [
-        {
-          "variant_id": 68038492946475,
-          "sku": "GDF-PV27-QUILACO-C9-35",
-          "talle": "35 / Beige",
-          "precio": 75924.0,
-          "precio_tachado": 99900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 68038639878187,
-          "sku": "GDF-PV27-QUILACO-C9-36",
-          "talle": "36 / Beige",
-          "precio": 75924.0,
-          "precio_tachado": 99900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 68038639910955,
-          "sku": "GDF-PV27-QUILACO-C9-37",
-          "talle": "37 / Beige",
-          "precio": 75924.0,
-          "precio_tachado": 99900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 68038639943723,
-          "sku": "GDF-PV27-QUILACO-C9-38",
-          "talle": "38 / Beige",
-          "precio": 75924.0,
-          "precio_tachado": 99900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 68038639976491,
-          "sku": "GDF-PV27-QUILACO-C9-39",
-          "talle": "39 / Beige",
-          "precio": 75924.0,
-          "precio_tachado": 99900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 68038640009259,
-          "sku": "GDF-PV27-QUILACO-C9-40",
-          "talle": "40 / Beige",
           "precio": 75924.0,
           "precio_tachado": 99900.0,
           "disponible": true,
@@ -11268,7 +11180,7 @@
           "talle": "37 / Marrón",
           "precio": 68324.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
