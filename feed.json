@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-26T16:20:15.643538+00:00",
+  "generado": "2026-12-26T20:50:49.553600+00:00",
   "total": 399,
   "productos": [
     {
@@ -67,7 +67,7 @@
           "talle": "38 / Beige",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -4089,7 +4089,7 @@
           "talle": "36 / Marrón",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -6066,7 +6066,7 @@
           "talle": "40 / Negro",
           "precio": 68324.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -8462,7 +8462,7 @@
           "talle": "40 / Negro",
           "precio": 75924.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -9865,7 +9865,7 @@
           "talle": "38 / Negro",
           "precio": 62930.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -11350,7 +11350,7 @@
           "talle": "36 / Beige",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -11386,7 +11386,7 @@
           "talle": "40 / Beige",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -12178,7 +12178,7 @@
           "talle": "39 / Marrón",
           "precio": 75924.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -14158,7 +14158,7 @@
           "talle": "39 / Marrón",
           "precio": 68324.0,
           "precio_tachado": 89900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -14689,7 +14689,7 @@
           "talle": "39 / Azul",
           "precio": 68324.0,
           "precio_tachado": 89900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -16360,7 +16360,7 @@
           "talle": "39 / Beige",
           "precio": 62930.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -16868,7 +16868,7 @@
           "talle": "36 / Marrón",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -17042,7 +17042,7 @@
           "talle": "35 / Marrón",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -17051,7 +17051,7 @@
           "talle": "36 / Marrón",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -18681,7 +18681,7 @@
           "talle": "38 / Marrón",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -20284,7 +20284,7 @@
           "talle": "35 / Beige",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -20376,7 +20376,7 @@
           "talle": "35 / Negro",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
