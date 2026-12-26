@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-26T09:52:36.867069+00:00",
+  "generado": "2026-12-26T16:20:15.643538+00:00",
   "total": 399,
   "productos": [
     {
@@ -2611,7 +2611,7 @@
           "talle": "36 / Marrón",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -8611,7 +8611,7 @@
           "talle": "37 / Marrón",
           "precio": 68324.0,
           "precio_tachado": 89900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -11031,7 +11031,7 @@
           "talle": "40 / Marrón",
           "precio": 68324.0,
           "precio_tachado": 89900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -12079,7 +12079,7 @@
           "talle": "38 / Marrón",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -13220,7 +13220,7 @@
           "talle": "39 / Beige",
           "precio": 75924.0,
           "precio_tachado": 99900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -14689,7 +14689,7 @@
           "talle": "39 / Azul",
           "precio": 68324.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -15050,7 +15050,7 @@
           "talle": "40 / Negro",
           "precio": 68324.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -16084,7 +16084,7 @@
           "talle": "37 / Negro",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -16713,7 +16713,7 @@
           "talle": "39 / Negro",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
