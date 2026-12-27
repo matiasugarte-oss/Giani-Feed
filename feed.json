@@ -1,7 +1,96 @@
 {
-  "generado": "2026-12-27T14:30:54.122413+00:00",
+  "generado": "2026-12-27T19:42:51.760906+00:00",
   "total": 399,
   "productos": [
+    {
+      "product_id": 8106192502827,
+      "handle": "zapato-mujer-rauli-print-negro",
+      "url": "https://gianidafirenze.cl/products/zapato-mujer-rauli-print-negro",
+      "nombre": "Zapato Mujer / Rauli Print Negro",
+      "marca": "Giani Dafirenze",
+      "tipo_shopify": "ZAPATOS",
+      "descripcion": "Diseñado para resolver la búsqueda de distinción y actitud en el vestuario diario, este zapato destalonado de cuero para mujer destaca por su llamativo acabado print negro confeccionado en cuero natural. Su diseño estilizado en punta incluye un práctico ajuste mediante hebilla, mientras que la plantilla y el forro interior en cuero garantizan un contacto fresco y cómodo para transitar los días de calor.\n\nLa suela de goma antiderrapante junto a un taco de madera de 3,5 cm pintado a mano ofrecen soporte, equilibrio y suavidad al caminar durante toda la jornada. Un calzado femenino de cuero elaborado artesanalmente en Chile, ideal para elevar conjuntos sencillos y aportar carácter a tu propuesta de Primavera-Verano.",
+      "caracteristicas": {
+        "Nombre": "Rauli C14",
+        "Color": "Print Negro",
+        "Capellada (material exterior)": "Cuero",
+        "Forro (material interior)": "Cuero",
+        "Plantilla": "Cuero",
+        "Suela": "Goma",
+        "Taco": "Madera pintado a mano",
+        "Altura taco": "3,5 cm",
+        "Punta": "En punta",
+        "Horma": "Normal",
+        "Cierre": "Hebilla",
+        "Altura": "Bajo el tobillo Zapato",
+        "Procedencia": "Hecho en Chile",
+        "Temporada": "Primavera Verano 2027"
+      },
+      "imagenes": [
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-rauli-print-negro-zapatos-giani-dafirenze-724556.jpg?v=1789431613",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-rauli-print-negro-zapatos-giani-dafirenze-509754.jpg?v=1789431787",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-rauli-print-negro-zapatos-giani-dafirenze-962578.jpg?v=1789431733",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-rauli-print-negro-zapatos-giani-dafirenze-111747.jpg?v=1790015577",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-rauli-print-negro-zapatos-giani-dafirenze-196078.jpg?v=1790015588",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-rauli-print-negro-zapatos-giani-dafirenze-736249.jpg?v=1789431935"
+      ],
+      "variantes": [
+        {
+          "variant_id": 45351005814827,
+          "sku": "GDF-PV27-RAULI-C14-35",
+          "talle": "35 / Negro",
+          "precio": 69930.0,
+          "precio_tachado": 99900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 45351008305195,
+          "sku": "GDF-PV27-RAULI-C14-36",
+          "talle": "36 / Negro",
+          "precio": 69930.0,
+          "precio_tachado": 99900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 45351008337963,
+          "sku": "GDF-PV27-RAULI-C14-37",
+          "talle": "37 / Negro",
+          "precio": 69930.0,
+          "precio_tachado": 99900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 45351008370731,
+          "sku": "GDF-PV27-RAULI-C14-38",
+          "talle": "38 / Negro",
+          "precio": 69930.0,
+          "precio_tachado": 99900.0,
+          "disponible": true,
+          "imagen": null
+        },
+        {
+          "variant_id": 45351008403499,
+          "sku": "GDF-PV27-RAULI-C14-39",
+          "talle": "39 / Negro",
+          "precio": 69930.0,
+          "precio_tachado": 99900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 45351008436267,
+          "sku": "GDF-PV27-RAULI-C14-40",
+          "talle": "40 / Negro",
+          "precio": 69930.0,
+          "precio_tachado": 99900.0,
+          "disponible": false,
+          "imagen": null
+        }
+      ]
+    },
     {
       "product_id": 8113006903339,
       "handle": "sandalia-mujer-halieto-beige",
@@ -11189,7 +11278,7 @@
           "talle": "38 / Marrón",
           "precio": 68324.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -11277,7 +11366,7 @@
           "talle": "38 / Negro",
           "precio": 68324.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -13717,7 +13806,7 @@
           "talle": "35 / Marrón",
           "precio": 68324.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -17596,7 +17685,7 @@
           "talle": "37 / Negro",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -29375,36 +29464,6 @@
           "talle": "Amarillo / Unica",
           "precio": 24900.0,
           "precio_tachado": null,
-          "disponible": true,
-          "imagen": null
-        }
-      ]
-    },
-    {
-      "product_id": 7744913702955,
-      "handle": "neceser-mujer-cibeles-verde-1",
-      "url": "https://gianidafirenze.cl/products/neceser-mujer-cibeles-verde-1",
-      "nombre": "Neceser Mujer / Cibeles Verde",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "NECESER",
-      "descripcion": "",
-      "caracteristicas": {
-        "Nombre del producto": "Cibeles C12",
-        "Material": "Cuero",
-        "Largo (Profundidad)": "11 cm",
-        "Ancho": "24 cm",
-        "Alto": "9 cm"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/neceser-mujer-cibeles-verde-neceser-giani-dafirenze-303360.jpg?v=1765829085"
-      ],
-      "variantes": [
-        {
-          "variant_id": 43268054482987,
-          "sku": "GDF-NECESER-CIBELES-C12-VERDE",
-          "talle": "Unica / Verde",
-          "precio": 32900.0,
-          "precio_tachado": 0.0,
           "disponible": true,
           "imagen": null
         }
