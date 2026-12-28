@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-28T06:20:06.998475+00:00",
-  "total": 398,
+  "generado": "2026-12-28T17:44:36.028515+00:00",
+  "total": 397,
   "productos": [
     {
       "product_id": 8113006903339,
@@ -173,39 +173,6 @@
           "talle": "40 / Negro",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
-          "imagen": null
-        }
-      ]
-    },
-    {
-      "product_id": 15442250039339,
-      "handle": "bandolera-mujer-alma-cafe-print",
-      "url": "https://gianidafirenze.cl/products/bandolera-mujer-alma-cafe-print",
-      "nombre": "Bandolera Mujer / Alma Café Print",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "BANDOLERA",
-      "descripcion": "Pensada para añadir dinamismo y distinción a tus atuendos estivales, esta bandolera de cuero reno para mujer resalta por su atrayente acabado en café print y la textura suave de sus materiales. Con unas dimensiones equilibradas para el uso diario (26 cm de altura, 25 cm de ancho y 8 cm de profundidad aproximados), te permite llevar tus pertenencias esenciales cruzadas al cuerpo con total comodidad, libertad y practicidad.\n\nSu confección artesanal en cuero reno de primera calidad garantiza resistencia y una apariencia sofisticada con sello de autor. Un accesorio femenino de cuero elaborado a mano en Chile, idóneo para transformar outfits neutros y elevar tus propuestas de Primavera-Verano con estilo y carácter.\n\nHecho en Chile",
-      "caracteristicas": {
-        "Nombre del producto": "Alma C5",
-        "Color": "Café Print",
-        "Material": "Cuero Reno",
-        "Profundidad": "8 cm aprox",
-        "Altura": "26 cm aprox",
-        "Ancho": "25 cm aprox",
-        "Temporada": "Primavera Verano 2027"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/bandolera-mujer-alma-cafe-print-bandolera-giani-dafirenze-719471.jpg?v=1793196364",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/bandolera-mujer-alma-cafe-print-bandolera-giani-dafirenze-770715.jpg?v=1793196325"
-      ],
-      "variantes": [
-        {
-          "variant_id": 67979126964267,
-          "sku": "GDF-PV27-BANDOLERA-ALMA-C5-CAFEPRINT",
-          "talle": "Marrón / Unico",
-          "precio": 139900.0,
-          "precio_tachado": 0.0,
           "disponible": true,
           "imagen": null
         }
@@ -462,7 +429,7 @@
           "talle": "39 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -764,9 +731,9 @@
         "Temporada": "Primavera Verano 2027"
       },
       "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-pixon-fucsia-naranjo-zapatos-giani-dafirenze-842972.jpg?v=1796825957",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-pixon-fucsia-naranjo-zapatos-giani-dafirenze-914679.jpg?v=1796825977",
         "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-pixon-fucsia-naranjo-zapatos-giani-dafirenze-744820.jpg?v=1796826050",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-pixon-fucsia-naranjo-zapatos-giani-dafirenze-914679.jpg?v=1796825977"
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-pixon-fucsia-naranjo-zapatos-giani-dafirenze-842972.jpg?v=1796825957"
       ],
       "variantes": [
         {
@@ -992,7 +959,7 @@
           "talle": "40 / Marrón",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -1251,7 +1218,7 @@
           "talle": "40 / Marrón",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -7784,7 +7751,6 @@
         "Procedencia": "Importado"
       },
       "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-claro-negro-sandalias-giani-dafirenze-403689.jpg?v=1791934169",
         "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-claro-negro-sandalias-giani-dafirenze-861380.jpg?v=1791934197",
         "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-claro-negro-sandalias-giani-dafirenze-457922.jpg?v=1791934096",
         "https://cdn.shopify.com/s/files/1/2596/0882/files/sandalia-mujer-claro-negro-sandalias-giani-dafirenze-592712.jpg?v=1791933974",
@@ -8153,7 +8119,7 @@
           "talle": "35 / Dorado",
           "precio": 44925.0,
           "precio_tachado": 59900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -8770,7 +8736,7 @@
           "talle": "35 / Celeste",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -8779,7 +8745,7 @@
           "talle": "36 / Celeste",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -8788,7 +8754,7 @@
           "talle": "37 / Celeste",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -8815,7 +8781,7 @@
           "talle": "40 / Celeste",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -9145,7 +9111,7 @@
           "talle": "37 / Marrón",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -13140,7 +13106,7 @@
           "talle": "40 / Negro",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -14061,7 +14027,7 @@
           "talle": "38 / Marrón",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -14167,7 +14133,7 @@
           "talle": "40 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -14600,7 +14566,7 @@
           "talle": "39 / Negro",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -15041,7 +15007,7 @@
           "talle": "39 / Negro",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -15758,7 +15724,7 @@
           "talle": "40 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -18672,7 +18638,7 @@
           "talle": "37 / Marrón",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
