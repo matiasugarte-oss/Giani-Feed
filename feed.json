@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-29T17:57:46.192821+00:00",
-  "total": 395,
+  "generado": "2026-12-29T23:33:01.679848+00:00",
+  "total": 394,
   "productos": [
     {
       "product_id": 15519121571883,
@@ -605,7 +605,7 @@
           "talle": "39 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -1457,7 +1457,7 @@
           "talle": "37 / Beige",
           "precio": 62930.0,
           "precio_tachado": 89900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -2131,7 +2131,7 @@
       "variantes": [
         {
           "variant_id": 68266091216939,
-          "sku": "GDF-PV27-PIBI-C57-35",
+          "sku": "GDF-PV27-PIBI-C60-35",
           "talle": "35 / Fucsia",
           "precio": 89900.0,
           "precio_tachado": null,
@@ -2140,7 +2140,7 @@
         },
         {
           "variant_id": 68266091642923,
-          "sku": "GDF-PV27-PIBI-C57-36",
+          "sku": "GDF-PV27-PIBI-C60-36",
           "talle": "36 / Fucsia",
           "precio": 89900.0,
           "precio_tachado": null,
@@ -2149,7 +2149,7 @@
         },
         {
           "variant_id": 68266091675691,
-          "sku": "GDF-PV27-PIBI-C57-37",
+          "sku": "GDF-PV27-PIBI-C60-37",
           "talle": "37 / Fucsia",
           "precio": 89900.0,
           "precio_tachado": null,
@@ -2158,7 +2158,7 @@
         },
         {
           "variant_id": 68266091708459,
-          "sku": "GDF-PV27-PIBI-C57-38",
+          "sku": "GDF-PV27-PIBI-C60-38",
           "talle": "38 / Fucsia",
           "precio": 89900.0,
           "precio_tachado": null,
@@ -2167,7 +2167,7 @@
         },
         {
           "variant_id": 68266091741227,
-          "sku": "GDF-PV27-PIBI-C57-39",
+          "sku": "GDF-PV27-PIBI-C60-39",
           "talle": "39 / Fucsia",
           "precio": 89900.0,
           "precio_tachado": null,
@@ -2176,7 +2176,7 @@
         },
         {
           "variant_id": 68266091773995,
-          "sku": "GDF-PV27-PIBI-C57-40",
+          "sku": "GDF-PV27-PIBI-C60-40",
           "talle": "40 / Fucsia",
           "precio": 89900.0,
           "precio_tachado": null,
@@ -2185,7 +2185,7 @@
         },
         {
           "variant_id": 68266091806763,
-          "sku": "GDF-PV27-PIBI-C57-41",
+          "sku": "GDF-PV27-PIBI-C60-41",
           "talle": "41 / Fucsia",
           "precio": 89900.0,
           "precio_tachado": null,
@@ -3461,7 +3461,7 @@
           "talle": "37 / Rojo",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -4351,7 +4351,7 @@
           "talle": "39 / Marrón",
           "precio": 109900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -6466,7 +6466,7 @@
           "talle": "39 / Negro",
           "precio": 74925.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -6881,7 +6881,7 @@
           "talle": "36 / Marrón",
           "precio": 79900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -12960,7 +12960,7 @@
           "talle": "37 / Beige",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -14381,7 +14381,7 @@
           "talle": "35 / Beige",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -14505,7 +14505,7 @@
           "talle": "39 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -14858,7 +14858,7 @@
           "talle": "39 / Negro",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -19763,7 +19763,7 @@
           "talle": "38 / Negro",
           "precio": 90930.0,
           "precio_tachado": 129900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -20752,7 +20752,7 @@
           "talle": "37 / Negro",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -29219,37 +29219,6 @@
           "precio": 53940.0,
           "precio_tachado": 89900.0,
           "disponible": false,
-          "imagen": null
-        }
-      ]
-    },
-    {
-      "product_id": 7719037567019,
-      "handle": "estuche-mujer-magnolia-celeste",
-      "url": "https://gianidafirenze.cl/products/estuche-mujer-magnolia-celeste",
-      "nombre": "Estuche Mujer / Magnolia Celeste",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "BILLETERA",
-      "descripcion": "Sutil, elegante y con carácter contemporáneo. El Estuche Magnolia Níquel fue hecho a mano en Chile con cuero natural de acabado metálico, ideal para acompañarte en la cartera o en tu escritorio. Su tono neutro ilumina y combina con todo, manteniendo el sello artesanal que distingue a Giani.",
-      "caracteristicas": {
-        "Nombre del producto": "Magnolia C86",
-        "Color": "Celeste",
-        "Material": "Cuero",
-        "Largo (Profundidad)": "2,5 cm",
-        "Ancho": "15 cm",
-        "Alto": "10 cm"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/estuche-mujer-magnolia-celeste-billetera-giani-dafirenze-160236.jpg?v=1765829158"
-      ],
-      "variantes": [
-        {
-          "variant_id": 43268101701675,
-          "sku": "GDF-ESTUCHE-MAGNOLIA-C86-CELESTE",
-          "talle": "Celeste / Unica",
-          "precio": 24900.0,
-          "precio_tachado": null,
-          "disponible": true,
           "imagen": null
         }
       ]
