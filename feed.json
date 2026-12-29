@@ -1,7 +1,96 @@
 {
-  "generado": "2026-12-28T17:44:36.028515+00:00",
-  "total": 397,
+  "generado": "2026-12-29T01:50:49.601217+00:00",
+  "total": 394,
   "productos": [
+    {
+      "product_id": 8106192502827,
+      "handle": "zapato-mujer-rauli-print-negro",
+      "url": "https://gianidafirenze.cl/products/zapato-mujer-rauli-print-negro",
+      "nombre": "Zapato Mujer / Rauli Print Negro",
+      "marca": "Giani Dafirenze",
+      "tipo_shopify": "ZAPATOS",
+      "descripcion": "Diseñado para resolver la búsqueda de distinción y actitud en el vestuario diario, este zapato destalonado de cuero para mujer destaca por su llamativo acabado print negro confeccionado en cuero natural. Su diseño estilizado en punta incluye un práctico ajuste mediante hebilla, mientras que la plantilla y el forro interior en cuero garantizan un contacto fresco y cómodo para transitar los días de calor.\n\nLa suela de goma antiderrapante junto a un taco de madera de 3,5 cm pintado a mano ofrecen soporte, equilibrio y suavidad al caminar durante toda la jornada. Un calzado femenino de cuero elaborado artesanalmente en Chile, ideal para elevar conjuntos sencillos y aportar carácter a tu propuesta de Primavera-Verano.",
+      "caracteristicas": {
+        "Nombre": "Rauli C14",
+        "Color": "Print Negro",
+        "Capellada (material exterior)": "Cuero",
+        "Forro (material interior)": "Cuero",
+        "Plantilla": "Cuero",
+        "Suela": "Goma",
+        "Taco": "Madera pintado a mano",
+        "Altura taco": "3,5 cm",
+        "Punta": "En punta",
+        "Horma": "Normal",
+        "Cierre": "Hebilla",
+        "Altura": "Bajo el tobillo Zapato",
+        "Procedencia": "Hecho en Chile",
+        "Temporada": "Primavera Verano 2027"
+      },
+      "imagenes": [
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-rauli-print-negro-zapatos-giani-dafirenze-724556.jpg?v=1789431613",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-rauli-print-negro-zapatos-giani-dafirenze-509754.jpg?v=1789431787",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-rauli-print-negro-zapatos-giani-dafirenze-962578.jpg?v=1789431733",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-rauli-print-negro-zapatos-giani-dafirenze-111747.jpg?v=1790015577",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-rauli-print-negro-zapatos-giani-dafirenze-196078.jpg?v=1790015588",
+        "https://cdn.shopify.com/s/files/1/2596/0882/files/zapato-mujer-rauli-print-negro-zapatos-giani-dafirenze-736249.jpg?v=1789431935"
+      ],
+      "variantes": [
+        {
+          "variant_id": 45351005814827,
+          "sku": "GDF-PV27-RAULI-C14-35",
+          "talle": "35 / Negro",
+          "precio": 69930.0,
+          "precio_tachado": 99900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 45351008305195,
+          "sku": "GDF-PV27-RAULI-C14-36",
+          "talle": "36 / Negro",
+          "precio": 69930.0,
+          "precio_tachado": 99900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 45351008337963,
+          "sku": "GDF-PV27-RAULI-C14-37",
+          "talle": "37 / Negro",
+          "precio": 69930.0,
+          "precio_tachado": 99900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 45351008370731,
+          "sku": "GDF-PV27-RAULI-C14-38",
+          "talle": "38 / Negro",
+          "precio": 69930.0,
+          "precio_tachado": 99900.0,
+          "disponible": true,
+          "imagen": null
+        },
+        {
+          "variant_id": 45351008403499,
+          "sku": "GDF-PV27-RAULI-C14-39",
+          "talle": "39 / Negro",
+          "precio": 69930.0,
+          "precio_tachado": 99900.0,
+          "disponible": false,
+          "imagen": null
+        },
+        {
+          "variant_id": 45351008436267,
+          "sku": "GDF-PV27-RAULI-C14-40",
+          "talle": "40 / Negro",
+          "precio": 69930.0,
+          "precio_tachado": 99900.0,
+          "disponible": false,
+          "imagen": null
+        }
+      ]
+    },
     {
       "product_id": 8113006903339,
       "handle": "sandalia-mujer-halieto-beige",
@@ -438,7 +527,7 @@
           "talle": "40 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -1351,7 +1440,7 @@
           "talle": "35 / Negro",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -1873,7 +1962,7 @@
           "talle": "35 / Amarillo",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -2526,93 +2615,6 @@
           "sku": "GDF-PV27-TURPIAL-C17-40",
           "talle": "40 / Marrón",
           "precio": 89900.0,
-          "precio_tachado": null,
-          "disponible": false,
-          "imagen": null
-        }
-      ]
-    },
-    {
-      "product_id": 15519121571883,
-      "handle": "mocasin-mujer-cumbres-leopardo",
-      "url": "https://gianidafirenze.cl/products/mocasin-mujer-cumbres-leopardo",
-      "nombre": "Mocasin Mujer / Cumbres Leopardo",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "MOCASINES",
-      "descripcion": "Una versión audaz y sofisticada de un clásico atemporal, este mocasín para mujer destaca por su capellada en cuero con estampado leopardo. Su silueta bajo el tobillo de punta redonda y práctico diseño slip on ofrece un calce cómodo y versátil, mientras que su forro y plantilla en cuero natural garantizan óptima respirabilidad, suavidad al contacto y confort durante todo el día.\n\nSu estructura flexible incorpora una suela de goma adherente y un sutil taco de madera de 1 cm pintado a mano, entregando ligereza al caminar y un acabado artesanal distintivo. Un calzado femenino de cuero elaborado a mano en Chile, ideal para llenar de carácter, estilo y elegancia tus conjuntos de la temporada Primavera-Verano.",
-      "caracteristicas": {
-        "Nombre": "Cumbres C4",
-        "Color": "Leopardo",
-        "Capellada (material exterior)": "Cuero",
-        "Forro (material interior)": "Cuero",
-        "Plantilla": "Cuero",
-        "Suela": "Goma",
-        "Taco": "Madera Pintado a mano",
-        "Altura taco": "1 cm",
-        "Punta": "Redonda",
-        "Horma": "Normal",
-        "Cierre": "Slip on",
-        "Altura": "Bajo el tobillo",
-        "Estilo": "Mocasin",
-        "Procedencia": "Hecho en Chile",
-        "Temporada": "Primavera Verano 2027"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/mocasin-mujer-cumbres-leopardo-mocasines-giani-dafirenze-623959.jpg?v=1795206171",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/mocasin-mujer-cumbres-leopardo-mocasines-giani-dafirenze-730792.jpg?v=1795206136",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/mocasin-mujer-cumbres-leopardo-mocasines-giani-dafirenze-636666.jpg?v=1795206214"
-      ],
-      "variantes": [
-        {
-          "variant_id": 68266133618731,
-          "sku": "GDF-PV27-CUMBRES-C4-35",
-          "talle": "35 / Marrón",
-          "precio": 99900.0,
-          "precio_tachado": null,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 68266133651499,
-          "sku": "GDF-PV27-CUMBRES-C4-36",
-          "talle": "36 / Marrón",
-          "precio": 99900.0,
-          "precio_tachado": null,
-          "disponible": true,
-          "imagen": null
-        },
-        {
-          "variant_id": 68266133684267,
-          "sku": "GDF-PV27-CUMBRES-C4-37",
-          "talle": "37 / Marrón",
-          "precio": 99900.0,
-          "precio_tachado": null,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 68266133717035,
-          "sku": "GDF-PV27-CUMBRES-C4-38",
-          "talle": "38 / Marrón",
-          "precio": 99900.0,
-          "precio_tachado": null,
-          "disponible": true,
-          "imagen": null
-        },
-        {
-          "variant_id": 68266133749803,
-          "sku": "GDF-PV27-CUMBRES-C4-39",
-          "talle": "39 / Marrón",
-          "precio": 99900.0,
-          "precio_tachado": null,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 68266133782571,
-          "sku": "GDF-PV27-CUMBRES-C4-40",
-          "talle": "40 / Marrón",
-          "precio": 99900.0,
           "precio_tachado": null,
           "disponible": false,
           "imagen": null
@@ -4056,7 +4058,7 @@
           "talle": "36 / Marrón",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -5027,7 +5029,7 @@
           "talle": "35 / Negro",
           "precio": 89925.0,
           "precio_tachado": 119900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         },
         {
@@ -5760,7 +5762,7 @@
           "talle": "39 / Negro",
           "precio": 74925.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -6553,7 +6555,7 @@
           "talle": "39 / Beige",
           "precio": 67425.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -6562,7 +6564,7 @@
           "talle": "40 / Beige",
           "precio": 67425.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -7512,7 +7514,7 @@
           "talle": "37 / Negro",
           "precio": 59925.0,
           "precio_tachado": 79900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -11967,7 +11969,7 @@
           "talle": "39 / Fucsia",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -12711,7 +12713,7 @@
           "talle": "39 / Dorado",
           "precio": 67425.0,
           "precio_tachado": 89900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -12808,36 +12810,6 @@
           "sku": "GDF-PV27-SOCAIRE-C15-40",
           "talle": "40 / Marrón",
           "precio": 89900.0,
-          "precio_tachado": null,
-          "disponible": true,
-          "imagen": null
-        }
-      ]
-    },
-    {
-      "product_id": 7115025088555,
-      "handle": "estuche-magnolia-c41",
-      "url": "https://gianidafirenze.cl/products/estuche-magnolia-c41",
-      "nombre": "Estuche Mujer / Magnolia Print",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "ESTUCHE",
-      "descripcion": "",
-      "caracteristicas": {
-        "Color": "Print",
-        "Material": "Cuero",
-        "Largo (Profundidad)": "2,5 cm",
-        "Ancho": "15 cm",
-        "Alto": "10 cm"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/estuche-mujer-magnolia-print-estuche-giani-dafirenze-727941.jpg?v=1733773910"
-      ],
-      "variantes": [
-        {
-          "variant_id": 43268152754219,
-          "sku": "GDF-MAGNOLIA-C61-PRINT",
-          "talle": "Talla única / Marrón",
-          "precio": 24900.0,
           "precio_tachado": null,
           "disponible": true,
           "imagen": null
@@ -13061,7 +13033,7 @@
           "talle": "35 / Negro",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -13070,7 +13042,7 @@
           "talle": "36 / Negro",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -13765,38 +13737,6 @@
       ]
     },
     {
-      "product_id": 6655032721451,
-      "handle": "estuche-magnolia-c25",
-      "url": "https://gianidafirenze.cl/products/estuche-magnolia-c25",
-      "nombre": "Estuche Mujer / Magnolia Damasco",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "BILLETERA",
-      "descripcion": "",
-      "caracteristicas": {
-        "Color": "Damasco",
-        "Material": "Cuero",
-        "Largo (Profundidad)": "2,5 cm",
-        "Ancho": "15 cm",
-        "Alto": "10 cm"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/estuche-magnolia-c25-billetera-giani-dafirenze-908540.jpg?v=1733773903",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/estuche-magnolia-c25-billetera-giani-dafirenze-717417.jpg?v=1733773926",
-        "https://cdn.shopify.com/s/files/1/2596/0882/products/estuche-magnolia-c25-billetera-giani-dafirenze-844633.jpg?v=1638366573"
-      ],
-      "variantes": [
-        {
-          "variant_id": 39596182274091,
-          "sku": "GDF-MAGNOLIA-C25-DAMASCO-UNICA",
-          "talle": "Talla única",
-          "precio": 24900.0,
-          "precio_tachado": null,
-          "disponible": true,
-          "imagen": null
-        }
-      ]
-    },
-    {
       "product_id": 7139436494891,
       "handle": "escobilla-limpieza-reno-y-gamuza",
       "url": "https://gianidafirenze.cl/products/escobilla-limpieza-reno-y-gamuza",
@@ -14399,7 +14339,7 @@
           "talle": "40 / Beige",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -14442,7 +14382,7 @@
           "talle": "35 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -14487,7 +14427,7 @@
           "talle": "40 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -15697,7 +15637,7 @@
           "talle": "37 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -15715,7 +15655,7 @@
           "talle": "39 / Marrón",
           "precio": 89900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -17374,7 +17314,7 @@
           "talle": "36 / Negro",
           "precio": 99900.0,
           "precio_tachado": null,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -18638,7 +18578,7 @@
           "talle": "37 / Marrón",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -23475,7 +23415,7 @@
           "talle": "38 / Marrón",
           "precio": 69930.0,
           "precio_tachado": 99900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         },
         {
@@ -25386,94 +25326,6 @@
       ]
     },
     {
-      "product_id": 7842204778539,
-      "handle": "bota-mujer-pudu-negro",
-      "url": "https://gianidafirenze.cl/products/bota-mujer-pudu-negro",
-      "nombre": "Bota Mujer / Pudu Negro",
-      "marca": "Giani Dafirenze",
-      "tipo_shopify": "BOTAS",
-      "descripcion": "La bota de cuero para mujer Pudu en color negro destaca por su diseño limpio y la textura suave del reno. Con forro y plantilla de cuero natural, ofrece un calce cómodo gracias a su horma normal y formato slip on, pensado para un uso práctico en la temporada otoño invierno 2026.\n\nSu punta semi puntiaguda estiliza la silueta, mientras el taco forrado de 2,5 cm aporta estabilidad y altura moderada. La suela de goma Amo Mis Giani acompaña la pisada con firmeza. Una bota hecha en Chile, diseñada para equilibrar materialidad, comodidad y estilo cotidiano.\n\n.\n\nTemporada Otoño Invierno 2026. Hecho en Chile",
-      "caracteristicas": {
-        "Nombre del producto": "Pudu C1",
-        "Color": "Negro",
-        "Capellada (material exterior)": "Reno",
-        "Forro (material interior)": "Cuero",
-        "Plantilla": "Cuero",
-        "Planta (suela)": "Goma Amo Mis Giani",
-        "Taco": "Taco forrado",
-        "Altura del taco": "2,5 cm aprox",
-        "Punta": "Semi puntiaguda",
-        "Horma": "Normal",
-        "Altura de la caña": "En la rodilla",
-        "Tipo de cierre": "Slip On",
-        "Estilo del calzado": "Bota"
-      },
-      "imagenes": [
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/bota-mujer-pudu-negro-botas-giani-dafirenze-837616.jpg?v=1776975348",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/bota-mujer-pudu-negro-botas-giani-dafirenze-405620.jpg?v=1776975329",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/bota-mujer-pudu-negro-botas-giani-dafirenze-538222.jpg?v=1776975315",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/bota-mujer-pudu-negro-botas-giani-dafirenze-138871.webp?v=1776975343",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/bota-mujer-pudu-negro-botas-giani-dafirenze-641643.webp?v=1776975313",
-        "https://cdn.shopify.com/s/files/1/2596/0882/files/bota-mujer-pudu-negro-botas-giani-dafirenze-234788.webp?v=1776975345"
-      ],
-      "variantes": [
-        {
-          "variant_id": 43285406973995,
-          "sku": "GDF-OI26-PUDU-C1-35",
-          "talle": "35 / Negro",
-          "precio": 135920.0,
-          "precio_tachado": 169900.0,
-          "disponible": true,
-          "imagen": null
-        },
-        {
-          "variant_id": 43285409595435,
-          "sku": "GDF-OI26-PUDU-C1-36",
-          "talle": "36 / Negro",
-          "precio": 135920.0,
-          "precio_tachado": 169900.0,
-          "disponible": true,
-          "imagen": null
-        },
-        {
-          "variant_id": 43285409628203,
-          "sku": "GDF-OI26-PUDU-C1-37",
-          "talle": "37 / Negro",
-          "precio": 135920.0,
-          "precio_tachado": 169900.0,
-          "disponible": true,
-          "imagen": null
-        },
-        {
-          "variant_id": 43285409660971,
-          "sku": "GDF-OI26-PUDU-C1-38",
-          "talle": "38 / Negro",
-          "precio": 135920.0,
-          "precio_tachado": 169900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43285409693739,
-          "sku": "GDF-OI26-PUDU-C1-39",
-          "talle": "39 / Negro",
-          "precio": 135920.0,
-          "precio_tachado": 169900.0,
-          "disponible": false,
-          "imagen": null
-        },
-        {
-          "variant_id": 43285409726507,
-          "sku": "GDF-OI26-PUDU-C1-40",
-          "talle": "40 / Negro",
-          "precio": 135920.0,
-          "precio_tachado": 169900.0,
-          "disponible": true,
-          "imagen": null
-        }
-      ]
-    },
-    {
       "product_id": 7841709654059,
       "handle": "bota-mujer-carpintero-negro",
       "url": "https://gianidafirenze.cl/products/bota-mujer-carpintero-negro",
@@ -25965,7 +25817,7 @@
           "variant_id": 43283744063531,
           "sku": "GDF-OI26-JADE-C4-35",
           "talle": "35 / Marrón",
-          "precio": 143920.0,
+          "precio": 125930.0,
           "precio_tachado": 179900.0,
           "disponible": true,
           "imagen": null
@@ -25974,7 +25826,7 @@
           "variant_id": 43283850362923,
           "sku": "GDF-OI26-JADE-C4-36",
           "talle": "36 / Marrón",
-          "precio": 143920.0,
+          "precio": 125930.0,
           "precio_tachado": 179900.0,
           "disponible": true,
           "imagen": null
@@ -25983,7 +25835,7 @@
           "variant_id": 43283850395691,
           "sku": "GDF-OI26-JADE-C4-37",
           "talle": "37 / Marrón",
-          "precio": 143920.0,
+          "precio": 125930.0,
           "precio_tachado": 179900.0,
           "disponible": true,
           "imagen": null
@@ -25992,7 +25844,7 @@
           "variant_id": 43283850428459,
           "sku": "GDF-OI26-JADE-C4-38",
           "talle": "38 / Marrón",
-          "precio": 143920.0,
+          "precio": 125930.0,
           "precio_tachado": 179900.0,
           "disponible": true,
           "imagen": null
@@ -26001,7 +25853,7 @@
           "variant_id": 43283850461227,
           "sku": "GDF-OI26-JADE-C4-39",
           "talle": "39 / Marrón",
-          "precio": 143920.0,
+          "precio": 125930.0,
           "precio_tachado": 179900.0,
           "disponible": false,
           "imagen": null
@@ -26010,7 +25862,7 @@
           "variant_id": 43283850493995,
           "sku": "GDF-OI26-JADE-C4-40",
           "talle": "40 / Marrón",
-          "precio": 143920.0,
+          "precio": 125930.0,
           "precio_tachado": 179900.0,
           "disponible": true,
           "imagen": null
